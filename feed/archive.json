@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 707,
+ "count": 727,
  "entries": [
   {
    "sait": "www",
@@ -19602,6 +19602,584 @@
    "img": "https://www.skene.info/pildid/varangnordlvvoicesoffreedomtour.webp",
    "img_src": "fb:954185394054254",
    "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Aircraft (UA/DE) + Gentle Ropes",
+   "a": "algus 19.00, lopp 23.00; Aircrafti live-set katab 15 aasta kataloogi, keskmes uus EP «Тигролови» („Tiger Hunters“, kuus lugu)",
+   "b": [
+    "Aircraft (UA/DE)",
+    "Gentle Ropes"
+   ],
+   "v": "Fort bar",
+   "c": "Tallinn",
+   "g": [
+    "post",
+    "punk",
+    "shoegaze",
+    "alt"
+   ],
+   "sn": "Fort bar FB events-tab",
+   "su": "https://www.facebook.com/fortbar.tallinn/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1625942459052921/",
+   "pu": "https://ra.co/events/2537589",
+   "lisatud": "2026-09-25",
+   "nb": "leitud sweepis 25.09.2026 Fort bari FB events-tabist. Kaks allikat: urituse FB event (korraldajad Aircraft + Fort bar) + RA ureituseleht (L 28.11.2026 19.00–23.00, Fort Bar, Pikk 43; promootor Danyil Merkulov = artist ise), kuupaev ja koosseis kattuvad. ⚠ SAIDIVALIK ON SILVERI OTSUS 25.09.2026 („laheb metali lehele“) — urituse FB-leht zanrit ei utle ja RA pani ta elektroonika-poolele, seega sweep kusis ule. ZANR tuleb RA ureituselehe kirjeldusest, mille kirjutas artist ise: RA sildid „New Wave, Post-Punk“ + tekst „dream pop, shoegaze, synth-driven melancholy and dark electronic textures“, „atmospheric guitars, synthesizers, drum machines“. Aircraft asutatud Kiievis 2011 (Danyil Merkulov), praegu Berliinis. Hinda RA lehel ei nimetata (piletiwidgeti taga).",
+   "img": "https://www.skene.info/pildid/aircraftuadegentleropes.webp",
+   "img_src": "fb:1625942459052921",
+   "vu": "https://www.facebook.com/fortbar.tallinn"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "Bar IDA — Saaremets plays house all night long",
+   "b": [
+    "Raul Saaremets"
+   ],
+   "v": "Bar IDA",
+   "c": "Tallinn",
+   "g": [
+    "house"
+   ],
+   "sn": "IDA Radio FB events-tab",
+   "su": "https://www.facebook.com/IDARadio/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2568854300262910/",
+   "a": "22.00–04.00",
+   "hind": {
+    "praegu": "5 €",
+    "allikas": "FB event, kontrollitud 20.11.2026"
+   },
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + IDA Radio FB events-tab.",
+   "lisatud": "2026-11-20",
+   "img": "https://klubi.skene.info/pildid/baridasaaremetsplayshouseallnightlong.webp",
+   "img_src": "fb:2568854300262910",
+   "vu": "https://www.facebook.com/IDARadio"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Burn Still XX Anniversary",
+   "a": "Damn.Loud Agency esitleb; Eesti hardcore'i uks nimekamaid bande tahistab 20. tegutsemisaastat erikulalistega. Lowfuture toob lavale albumi 'III' taies mahus",
+   "b": [
+    "Burn Still",
+    "Out of Breath (FIN)",
+    "Lowfuture",
+    "Nooseweight (LT)"
+   ],
+   "v": "Paavli Kultuurivabrik",
+   "c": "Tallinn",
+   "g": [
+    "core",
+    "metal",
+    "punk"
+   ],
+   "sn": "Paavli Kultuurivabrik",
+   "su": "https://paavli.ee/sundmused/",
+   "on_": "Paavli Kultuurivabrik",
+   "ou": "https://paavli.ee/sundmused/burn-still-xx-anniversary/",
+   "pu": "https://fienta.com/et/burn-still-xx-paavli",
+   "lisatud": "2026-09-09",
+   "nb": "leitud sweepis 09.09.2026. Kaks allikat: paavli.ee uritusleht (taiskoosseis 4 bandi) + Fienta piletileht. Taiskoosseisu reegel: lehel olid koik neli, mitte ainult peaesineja.",
+   "img": "https://www.skene.info/pildid/burnstillxxanniversary.webp",
+   "hind": {
+    "praegu": "20 €",
+    "allikas": "Fienta (automaatne), kontrollitud 13.09.2026"
+   },
+   "vu": "https://www.kultuurivabrik.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Eriti Pruun Sügistuur: Ans. Andur ja Ouu Tartus",
+   "a": "Ans. Andur + Ouu ühine sügistuur (13.11 Viljandi, 14.11 Tallinn, 27.11 Pärnu, 28.11 Tartu)",
+   "b": [
+    "Ans. Andur",
+    "Ouu"
+   ],
+   "v": "Armastuse saal",
+   "c": "Tartu",
+   "g": [
+    "indie",
+    "rock",
+    "alt"
+   ],
+   "sn": "Rada7.ee FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2197435884153881/",
+   "lisatud": "2026-10-09",
+   "nb": "lisatud 09.10.2026. FB event (Ouu + Ans. Andur kaaskorraldajad). Žanr googeldatud Silveri palvel 09.10.2026: Ans. Andur = Eesti indie rock'i ansambel (et.wikipedia), Ouu = indie-kollektiiv (Spotify bio). Tallinna kontserdi pilet Fienta 204809.",
+   "img": "https://www.skene.info/pildid/eritipruunsugistuuransandurjaouutartus.webp",
+   "img_src": "fb:2197435884153881"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Folk Metal Saturday: VARANG NORD (LV) + RUNAOJA",
+   "b": [
+    "VARANG NORD (LV)",
+    "RUNAOJA"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "folk",
+    "pagan",
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%ad%f0%9d%92%90%f0%9d%92%8d%f0%9d%92%8c-%f0%9d%91%b4%f0%9d%92%86%f0%9d%92%95%f0%9d%92%82%f0%9d%92%8d-%f0%9d%91%ba%f0%9d%92%82%f0%9d%92%95%f0%9d%92%96%f0%9d%92%93%f0%9d%92%85%f0%9d%92%82/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1580850257171741/",
+   "vu": "https://www.thekrypt.ee/",
+   "a": "uksed 20.00, show 22.00, 00.00 tasuta afterparty; Varang Nord = 'Viking/Folk/Death Metal band from Latvia'",
+   "pu": "https://fienta.com/varangnord-runaoja-thekrypt",
+   "hind": {
+    "praegu": "alates 13 €",
+    "allikas": "Fienta (API), kontrollitud 23.10.2026"
+   },
+   "nb": "RIKASTUS sweepis 23.10.2026 (thekrypt.ee auto-kirje peale): FB event (The Krypt, Rada7.ee, Varang Nord, Sügis Productions jt) + Fienta. Varang Nordi tuuri Viljandi kuupäev 27.11 eraldi kirjena.",
+   "img": "https://www.skene.info/pildid/folkmetalsaturdayvarangnordlvrunaoja.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "G5 Speziale @ D3",
+   "a": "23.00–04.00; house; 18+",
+   "b": [
+    "kaarel",
+    "sass",
+    "nurk",
+    "tømi",
+    "kreis",
+    "noyze"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "house"
+   ],
+   "sn": "D3",
+   "su": "https://www.d-3.ee/events/g5-speziale/",
+   "pu": "https://gateme.com/et/D3Tallinn/104573-g5-speziale-i-2811-i-d3/",
+   "hind": {
+    "praegu": "eelmüük 11 €, Priority 15 €",
+    "mark": "uksel FB Going kuni 00.00 7 €, tavapilet 11 €",
+    "allikas": "ürituse leht (GateMe), kontrollitud 20.11.2026"
+   },
+   "lisatud": "2026-11-20",
+   "nb": "Silveri otsus 20.11.2026 (vestluses: „mõlemad sisse“), oid 2026-11-20-g5-speziale-d3. Kaks allikat: D3 ürituseleht + GateMe (L 28.11 kl 23.00–04.00, korraldaja Maalritsehh OÜ). Koosseis, žanr (house) ja hinnad ürituse kirjeldusest. G5 on Studio klubi sari; varasemad G5-peod olid rap-saidil.",
+   "img": "https://klubi.skene.info/pildid/g5spezialed3.webp",
+   "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "HU? + EiK @ Kultuurikatel",
+   "a": "uksed 19.00; EiK 21.00, HU? 22.15; DJ-d Inga Vatsk-Laasner ja Paul Oja; VÄLJA MÜÜDUD",
+   "b": [
+    "HU?",
+    "EiK"
+   ],
+   "v": "Kultuurikatel",
+   "c": "Tallinn",
+   "g": [
+    "alt",
+    "rock"
+   ],
+   "sn": "Rada7.ee FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2357104215115220/",
+   "nb": "lisatud 13.11.2026. Kaks allikat: FB event (HU?, Kultuurikatel jt) + Rada7 events-tab. Üritus on välja müüdud. Silveri otsus 13.11.2026 vastuses ülevaatusmeilile.",
+   "lisatud": "2026-11-13",
+   "img": "https://www.skene.info/pildid/hueikkultuurikatel.webp",
+   "img_src": "fb:2357104215115220",
+   "vu": "https://kultuurikatel.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Jimi Hendrix 84 III kontsert: Ukaredad, Vaiglad, Lillepea",
+   "a": "algus 21.00; Hendrixi-kava: Raul Ukareda, Raul Vaigla, Andrus Lillepea + erikülalised Carlos Ukareda ja Marie Vaigla",
+   "b": [
+    "Raul Ukareda",
+    "Raul Vaigla",
+    "Andrus Lillepea",
+    "Carlos Ukareda",
+    "Marie Vaigla"
+   ],
+   "v": "Philly Joe's",
+   "c": "Tallinn",
+   "g": [
+    "rock",
+    "bluus"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/fc55c82b-8f86-4762-b631-ade8dac54eb9",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1102718975805273",
+   "pu": "https://piletikeskus.ee/et/e/g4sqqa",
+   "hind": {
+    "praegu": "eelmüük 20 € (BEBOP, piiratud) / 25 € (SWING) / 30 € (COOL JAZZ), soodus 20 €; kohapeal 35 € / soodus 25 €; toetajapilet 50 €",
+    "allikas": "Piletikeskus + FB event, kontrollitud 22.11.2026"
+   },
+   "lisatud": "2026-11-22",
+   "nb": "lisatud postkastijooksus 22.11.2026 (samm 2c). Allikad: kluub.ee + FB event + Piletikeskus (kuupäev/kellaaeg kontrollitud piletilehelt). Bluusrokk-Hendrixi-kava; pretsedent: Jimi Hendrix 84 — CryBaby 10.10 / 31.10 (rock+bluus).",
+   "img": "https://www.skene.info/pildid/jimihendrix84iiikontsertukaredadvaigladlillepea.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "Jungle Beat Impact",
+   "a": "kolm korrust, kolm lava; erikülaline Lu:k (Eesti jungle'i pioneer); algus 21.00",
+   "b": [
+    "Lu:k",
+    "Street J",
+    "Killing Sinatra",
+    "Reglok",
+    "Marko & Ulme Tolm",
+    "Mardus Guru",
+    "Antti Mäss"
+   ],
+   "v": "Karja 1a",
+   "c": "mujal",
+   "linn": "Haapsalu",
+   "g": [
+    "jungle",
+    "dnb"
+   ],
+   "sn": "Reglok FB events-tab",
+   "su": "https://www.facebook.com/djreglok/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1367138398654760/",
+   "nb": "lisatud sweepis 06.11.2026",
+   "lisatud": "2026-11-06",
+   "img": "https://klubi.skene.info/pildid/junglebeatimpact.webp",
+   "img_src": "fb:1367138398654760"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Kehad Leges",
+   "a": "algus 21.00; omalooming, punk / pop / bluus",
+   "b": [
+    "Kehad"
+   ],
+   "v": "LEGE - bar & stage",
+   "c": "Tartu",
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "sn": "LEGE FB events-tab",
+   "su": "https://www.facebook.com/legevaib/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1498109135547984/",
+   "nb": "lisatud sweepis 27.11.2026; FB event (Kehad + LEGE)",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/kehadleges.webp",
+   "img_src": "fb:1498109135547984"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Laine Live: Sonic Death",
+   "a": "garage rock / noise rock duo (Pariis, algselt Peterburi)",
+   "b": [
+    "Sonic Death"
+   ],
+   "v": "Uus Laine",
+   "c": "Tallinn",
+   "g": [
+    "garage",
+    "punk",
+    "noise"
+   ],
+   "sn": "Uus Laine FB events-tab",
+   "su": "https://www.facebook.com/uuslaine/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/4700564973523748/",
+   "pu": "https://fienta.com/et/laine-live-sonic-death",
+   "nb": "lisatud sweepis 06.11.2026; 2. allikas Fienta",
+   "lisatud": "2026-11-06",
+   "img": "https://www.skene.info/pildid/lainelivesonicdeath.webp",
+   "vu": "https://uuslaine.com/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Lasten Hautausmaa Duo (FIN) + Nova Lux + Riste @ Anemon12",
+   "a": "uksed 19.00; 20.00 Riste, 21.00 Lasten Hautausmaa Duo, 22.00 Nova Lux",
+   "b": [
+    "Lasten Hautausmaa Duo (FIN)",
+    "Nova Lux",
+    "Riste"
+   ],
+   "v": "Anemon12",
+   "c": "Tallinn",
+   "g": [
+    "alt",
+    "rock"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/9752fe8a-4819-4f24-bb9d-1eb2a86e1914",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1627019615418994",
+   "hind": {
+    "praegu": "5 / 8 €",
+    "mark": "uksel",
+    "allikas": "FB event (kluub.ee peegel), kontrollitud 22.11.2026"
+   },
+   "lisatud": "2026-11-22",
+   "nb": "lisatud postkastijooksus 22.11.2026 (samm 2c). Allikad: kluub.ee + FB event (Anemon12, Ülase 12). Silveri otsus 22.11.2026 (vastus vestluses). Sildid Nova Luxi järgi (Bandcamp: alternative/depressive rock); Lasten Hautausmaa = death pop, Riste = lo-fi tweepop.",
+   "img": "https://www.skene.info/pildid/lastenhautausmaaduofinnovaluxristeanemon12.webp",
+   "img_src": "fb:1627019615418994"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Metsatöll Viljandi Konservatooriumis",
+   "a": "uksed 19.00, bänd 21.00",
+   "b": [
+    "Metsatöll"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "linn": "Viljandi",
+   "g": [
+    "folk",
+    "metal"
+   ],
+   "sn": "Konservatoorium FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2976397672698687/",
+   "pu": "https://www.piletilevi.ee/piletid/OYIKIZAM4R/metsatoll",
+   "hind": {
+    "praegu": "eelmüük 20 €, uksel 25 €",
+    "allikas": "FB event, 06.11.2026"
+   },
+   "nb": "lisatud sweepis 06.11.2026; 2. allikas Piletilevi",
+   "lisatud": "2026-11-06",
+   "img": "https://www.skene.info/pildid/metsatollviljandikonservatooriumis.webp",
+   "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "MÜRK Limited @ HALL",
+   "a": "algus 23.59; „proper techno all-night-long“",
+   "b": [
+    "Artur Lääts",
+    "Harbinmoths",
+    "Hugo Mesi"
+   ],
+   "v": "HALL",
+   "c": "Tallinn",
+   "g": [
+    "techno"
+   ],
+   "sn": "HALL FB events-tab",
+   "su": "https://www.facebook.com/halltallinn/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1108302332110044/",
+   "nb": "lisatud sweepis 13.11.2026. Kaks allikat: FB event (MÜRK, HALL, Hugo Mesi) + RA snapshot (koosseis). Pilet/hind avaldamata.",
+   "lisatud": "2026-11-13",
+   "img": "https://klubi.skene.info/pildid/murklimitedhall.webp",
+   "img_src": "fb:1108302332110044",
+   "vu": "https://www.facebook.com/halltallinn"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "Parallel Dreams #4 @ Club NINE",
+   "a": "23.00–07.00; Tauno Laasme, melodic house & techno",
+   "b": [
+    "Tauno Laasme"
+   ],
+   "v": "Club NINE",
+   "c": "Tallinn",
+   "g": [
+    "house",
+    "techno"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/1882f1ef-e38c-4714-8366-99e3e70c056a",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2150733589140114",
+   "hind": {
+    "praegu": "10 €",
+    "allikas": "FB event, kontrollitud 25.11.2026"
+   },
+   "nb": "lisatud postkastijooksus 25.11.2026 (samm 2c). Kaks allikat: kluub.ee + FB event (Club NINE). Žanr ürituse tekstist ('Music: Melodic House & Techno').",
+   "lisatud": "2026-11-25",
+   "img": "https://klubi.skene.info/pildid/paralleldreams4clubnine.webp",
+   "img_src": "fb:2150733589140114"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "Pulsation Estonia 2026: Metrik (UK) + Subsonic (UK)",
+   "a": "White Noise Events x Slovakkia Pulsation; 22.00–06.00, Helitehas (kuni 1500 in, L'Acoustics)",
+   "b": [
+    "Metrik (UK)",
+    "Subsonic (UK)",
+    "PMDR (SK)",
+    "SIIMI",
+    "K&M",
+    "Chulo",
+    "Pulse Crew"
+   ],
+   "v": "Helitehas",
+   "c": "Tallinn",
+   "g": [
+    "dnb",
+    "bass"
+   ],
+   "pu": "https://fienta.com/et/pulsation-estonia-2026-metrik-subsonic",
+   "sn": "White Noise Events / Fienta",
+   "su": "https://fienta.com/et/pulsation-estonia-2026-metrik-subsonic",
+   "lisatud": "2026-09-18",
+   "nb": "lisatud sweepis 18.09.2026. Kaks allikat: Fienta üritusleht (täiskoosseis, ajakava) + huvi.tallinn.ee ürituseleht ja korraldaja Instagrami teade. Metrik on Hospital Recordsi artist (album «AWAKE»). ⚠ OTSELINK: ürituse enda FB event ID-d ei õnnestunud kinnitada — `ou` teadlikult tühi (piletimüüja ei tohi `ou`-l olla, REEGLID §3). Hinda Fienta lehel tekstina ei paista (ostuvoos); VIP-lauad 300–740 € ei ole piletihind. | 16.10.2026 sweep: rikastatud (ou).",
+   "img": "https://klubi.skene.info/pildid/pulsationestonia2026metrikuksubsonicuk.webp",
+   "ou": "https://www.facebook.com/events/1818048599199392/",
+   "on_": "Facebook event",
+   "vu": "https://helitehas.ee/"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Räpikas: LIVE Maxtract & Don Pedro",
+   "a": "algus 23.00",
+   "b": [
+    "Maxtract",
+    "Don Pedro",
+    "DJ Masta Robusta"
+   ],
+   "v": "Kära Kants",
+   "c": "mujal",
+   "linn": "Rakvere",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Masta Robusta FB events-tab",
+   "su": "https://www.facebook.com/MastaRobusta/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/28996549440001940/",
+   "hind": {
+    "praegu": "10 €, Kära Kantsi liige 8 €",
+    "allikas": "FB event, 06.11.2026"
+   },
+   "nb": "lisatud sweepis 06.11.2026",
+   "lisatud": "2026-11-06",
+   "img": "https://rap.skene.info/pildid/rapikaslivemaxtractdonpedro.webp",
+   "img_src": "fb:28996549440001940"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-28",
+   "t": "kontsert",
+   "n": "Tomorrow Was The War + The Primer + Shatter Me Whole",
+   "a": "19.00–23.00; uksed 19, Shatter Me Whole 20, The Primer 21, Tomorrow Was The War 22",
+   "b": [
+    "Tomorrow Was The War",
+    "The Primer",
+    "Shatter Me Whole"
+   ],
+   "v": "SAAR CULT",
+   "c": "Tallinn",
+   "g": [
+    "core",
+    "death",
+    "metal"
+   ],
+   "sn": "Fienta räpp-otsing",
+   "su": "https://fienta.com/et?q=r%C3%A4pp",
+   "on_": "Facebook event",
+   "ou": "https://fb.me/e/82eJJlXX8",
+   "pu": "https://fienta.com/et/twtw-saar-cult",
+   "hind": {
+    "praegu": "early bird 7 €, tavapilet 10 €, uksel 15 €",
+    "allikas": "Fienta, 06.11.2026"
+   },
+   "nb": "lisatud sweepis 06.11.2026; 2. allikas Metal Storm (Eesti üritused)",
+   "lisatud": "2026-11-06",
+   "img": "https://www.skene.info/pildid/tomorrowwasthewartheprimershattermewhole.webp",
+   "vu": "https://www.facebook.com/saarcult"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "madeleine3000 @ Kohvik Tops",
+   "a": "21.00-03.00; rhythm & bass DJ-õhtu",
+   "b": [
+    "madeleine3000"
+   ],
+   "v": "TOPS",
+   "c": "Tallinn",
+   "g": [
+    "bass"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/30d25735-8833-4334-84f9-4d1587cb0097",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1678627377016856",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee, kontrollitud 21.11.2026"
+   },
+   "lisatud": "2026-11-21",
+   "nb": "lisatud postkastijooksus 21.11.2026 (samm 2c). Allikad: kluub.ee (žanrisilt Bass) + FB event (TOPS, Soo 15; L 28.11 kell 21). Žanr ürituse tekstist (rhythm&bass).",
+   "img": "https://klubi.skene.info/pildid/madeleine3000kohviktops.webp",
+   "img_src": "fb:1678627377016856"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-28",
+   "t": "klubi",
+   "n": "Äfters @ Klubi Neli",
+   "b": [
+    "QSLAP",
+    "24K (LV)"
+   ],
+   "v": "Klubi Neli",
+   "c": "Tartu",
+   "g": [
+    "house"
+   ],
+   "sn": "Klubi Neli GateMe",
+   "su": "https://gateme.com/et/klubineli/",
+   "a": "21.00–05.00; QSLAP (Living room, gruuv ja hüpnootilised rütmid), 24K (Club side)",
+   "pu": "https://gateme.com/et/klubineli/104583-afters-i-klubi-neli-i-2811/",
+   "hind": {
+    "praegu": "21–23 tasuta, 23–01 5 €, 01–05 9 €, Fast Track 15 €",
+    "allikas": "ürituse leht, kontrollitud 20.11.2026"
+   },
+   "nb": "lisatud sweepi ülekontrollis 20.11.2026. Piletimüüja leht (REEGLID §3 erand) + Klubi Neli GateMe-koondleht.",
+   "lisatud": "2026-11-20",
+   "img": "https://klubi.skene.info/pildid/aftersklubineli.webp"
   }
  ]
 }
