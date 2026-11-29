@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 174,
+ "count": 177,
  "entries": [
   {
    "sait": "rap",
@@ -900,6 +900,34 @@
    "tba": 1
   },
   {
+   "sait": "klubi",
+   "d": "2026-12-04",
+   "t": "klubi",
+   "n": "4PLAY | Klubi Neli",
+   "b": [
+    "dj Shore Road (Tanel M?tt)",
+    "Nikolajev",
+    "PM2AM (LV)"
+   ],
+   "v": "Klubi Neli",
+   "c": "Tartu",
+   "g": [
+    "ambient"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/bd89b874-0ac9-43ab-add4-4891103ccbed",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1506743764651359",
+   "pu": "https://gateme.com/et/klubineli/104612-4play-klubi-neli-0412/",
+   "a": "21.00?05.00; 20+; living room + club side; Nikolajev (IDA) liigub tumedast ambient'ist j?ulise klubimuusikani, Tanel M?tt on HALLi resident",
+   "hind": {
+    "praegu": "21.00?23.00 tasuta, 23.00?01.00 5 ?, 01.00?? 9 ?, Fast Track 15 ?",
+    "allikas": "GateMe ?rituse leht, kontrollitud 29.11.2026"
+   },
+   "nb": "lisatud postkastijooksus 29.11.2026 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event ja GateMe piletileht. Silt ambient kluub.ee ?anrisildist ja ?rituse kirjeldusest; muud alam?anri lehel pole.",
+   "lisatud": "2026-11-29"
+  },
+  {
    "sait": "www",
    "d": "2026-12-04",
    "t": "kontsert",
@@ -1340,6 +1368,33 @@
    "vu": "https://www.facebook.com/halltallinn"
   },
   {
+   "sait": "klubi",
+   "d": "2026-12-04",
+   "t": "klubi",
+   "n": "Tube & Berger (DE) @ Maasikas",
+   "b": [
+    "Tube & Berger (DE)",
+    "DJ Andres Aljaste"
+   ],
+   "v": "Maasikas",
+   "c": "Tartu",
+   "g": [
+    "house"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/de9635c2-c70a-41b9-af57-7bbcce11cd56",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1141505841930755",
+   "pu": "https://fienta.com/et/tubeberger",
+   "a": "23.00?05.00; 21+; Saksa house-DJ/produtsendipaar esmakordselt Tartus",
+   "hind": {
+    "praegu": "15?25 ?",
+    "allikas": "kluub.ee ?rituse leht, kontrollitud 29.11.2026 (Fienta leht hinda tekstina ei n?idanud)"
+   },
+   "nb": "lisatud postkastijooksus 29.11.2026 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event ja Fienta piletileht (kuup?ev/kellaaeg Fienta j?rgi). Silt house ?rituse enda kirjeldusest. Maasikas on peavoolu-??klubi (Bomfunk MC's 20.11 j?i v?lja), aga v?lismaine house-artist l?heb sisse Fatboy Slim / Lane 8 / Jan Blomqvist pretsedendil.",
+   "lisatud": "2026-11-29"
+  },
+  {
    "sait": "www",
    "d": "2026-12-05",
    "t": "kontsert",
@@ -1423,6 +1478,34 @@
    "lisatud": "2026-11-27",
    "img": "https://www.skene.info/pildid/hingerahuinfrapuna.webp",
    "img_src": "fb:1190803453514225"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "LOVEBUG @ Kivi baar",
+   "b": [
+    "Lovebug"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "techno",
+    "melodic",
+    "afro"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/822a2393-8a11-4e54-8499-67dd8337c7ac",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/986625057426809",
+   "a": "uksed 20.00, Lovebug 22.00?04.00; melodic house/techno, bass house, tech house, afro house",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ja FB event, kontrollitud 29.11.2026"
+   },
+   "nb": "lisatud postkastijooksus 29.11.2026 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event. ?anr ?rituse enda kirjeldusest (melodic house & techno, bass/tech/afro house).",
+   "lisatud": "2026-11-29"
   },
   {
    "sait": "www",
