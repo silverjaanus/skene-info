@@ -120,5 +120,10 @@
   "d": "2026-12-05",
   "n": "Bar IDA: Mava & Nebukat",
   "nb": "SILVERI OTSUS 25.11.2026: VALJA (meilivastus 2 ei). Ürituse lehel zanrisilt puudub (ainult hypnotic club gear & rhythm structures). https://www.facebook.com/events/2528443057644791 / https://www.kluub.ee/et/events/tallinn/37cf74f1-f365-4154-b459-e892bd44fd54 . Blokk hoiab kluub.ee/IDA Radio kaudu tagasitulekut eemal."
+ },
+ {
+  "d": "2026-12-11",
+  "n": "IDA Carousel — Robert Bergman (Brew, Amsterdam)",
+  "nb": "KUMMITUS 30.11.2026: postkastijooks 30.11 kell 11 lisas kirje ekslikult (26.11 juba välja jäetud: kirjeldus 'disregard for genre', Mava & Nebukat pretsedent) ja eemaldas selle manual.json-ist, aga fetch jäi jooksutamata -> data.json-i jäi kummitus ja Kontrollid läks punaseks. Blokk kustutab kummituse ja hoiab kluub.ee kaudu tagasitulekut eemal. https://www.kluub.ee/et/events/tallinn/24e6f005-3630-46ef-8518-0f74063ec9d4"
  }
 ]
