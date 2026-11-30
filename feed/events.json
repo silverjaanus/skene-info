@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "_meta": {
   "info": "skene.info avalik API - tulevased + varsked kirjed. Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 177,
+ "count": 172,
  "entries": [
   {
    "sait": "rap",
@@ -57,45 +57,6 @@
    "nb": "lisatud sweepis 13.11.2026. Bandcamp: released October 9, 2026; asukoht Tartu; sildid lyrical hip-hop, boombap, estonian.",
    "lisatud": "2026-11-13",
    "img": "https://rap.skene.info/pildid/emaj6eflowtuhktolmlp.webp"
-  },
-  {
-   "sait": "klubi",
-   "rel": 1,
-   "d": "2026-10-16",
-   "lisatud": "2026-10-30",
-   "t": "reliis",
-   "n": "Vaibonite — «Binary EP»",
-   "a": "tech house / techno, instrumentaalne",
-   "b": [
-    "Vaibonite"
-   ],
-   "g": [
-    "techno",
-    "house"
-   ],
-   "sn": "Bandcamp",
-   "su": "https://vaibonite.bandcamp.com/album/binary-ep",
-   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti techno-tag, released October 16, 2026).",
-   "img": "https://klubi.skene.info/pildid/vaibonitebinaryep.webp"
-  },
-  {
-   "sait": "www",
-   "rel": 1,
-   "d": "2026-10-18",
-   "lisatud": "2026-10-30",
-   "t": "reliis",
-   "n": "Joodikud ja Narkarid — «Joodikud ja Disa ja Narkarid ja VP»",
-   "a": "punk / folk punk / hardcore punk",
-   "b": [
-    "Joodikud ja Narkarid"
-   ],
-   "g": [
-    "punk"
-   ],
-   "sn": "Bandcamp",
-   "su": "https://joodikudjanarkarid.bandcamp.com/album/joodikud-ja-disa-ja-narkarid-ja-vp",
-   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti punk-tag, released October 18, 2026). Teist allikat ei otsinud.",
-   "img": "https://www.skene.info/pildid/joodikudjanarkaridjoodikudjadisajanarkaridjavp.webp"
   },
   {
    "sait": "www",
@@ -170,46 +131,6 @@
    "lisatud": "2026-11-18",
    "nb": "lisatud 18.11.2026 Silveri palvel: bänd (Ed / Pi21) kirjutas ise skene.info Instagrami. Ilmumiskuupäev 22.10.2026 Spotify albumilehelt; teine allikas bändi IG @pi21band 22.10 postitus + reel „Plastic Girl EP is officially out“ (https://www.instagram.com/pi21band/). Žanr bändi enda IG-biost („Alternative Rock | Tallinn“). Spotify märgib selle Single'iks (3 lugu, 10:59), bänd nimetab EP-ks; bändi ainus reliis. Lood: Plastic Girl, Her Name In The Glass, Static Halo. ©/℗ 2026 PEMS Records.",
    "img": "https://www.skene.info/pildid/pi21plasticgirl.webp"
-  },
-  {
-   "sait": "www",
-   "rel": 1,
-   "d": "2026-10-23",
-   "lisatud": "2026-10-30",
-   "t": "reliis",
-   "n": "Tumeaine — «Kõik või mitte midagi»",
-   "a": "debüütalbum, 7 lugu, vinüül + digi; instrumentaalne doom-rock trio + neli külalislauljat",
-   "b": [
-    "Tumeaine"
-   ],
-   "g": [
-    "doom",
-    "stoner",
-    "rock"
-   ],
-   "sn": "Bandcamp",
-   "su": "https://tumeaine.bandcamp.com/album/k-ik-v-i-mitte-midagi",
-   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti metal-tag). Kaks allikat: Bandcamp (released October 23, 2026) + esitluskontserdi FB event 21.11 („ilmus 23. oktoobril 2026 vinüülil ja digitaalselt“).",
-   "img": "https://www.skene.info/pildid/tumeainekoikvoimittemidagi.webp"
-  },
-  {
-   "sait": "rap",
-   "rel": 1,
-   "d": "2026-10-28",
-   "lisatud": "2026-10-30",
-   "t": "reliis",
-   "n": "PRODIGYBOYS — «MOOSEKANDID»",
-   "a": "teine täispikk album, 13 lugu (~33 min); külalised Kermo Murel, triibupasta, Legend, maria kallastu; liigub universaalsema popmuusika suunas",
-   "b": [
-    "PRODIGYBOYS"
-   ],
-   "g": [
-    "räpp"
-   ],
-   "sn": "MuusikaPlaneet",
-   "su": "https://muusikaplaneet.ee/2026/10/28/moosekandid/",
-   "nb": "lisatud sweepis 30.10.2026. Allikas MuusikaPlaneet (avaldati 28.10.2026). ⚠ Album liigub popi suunas — kui Silver leiab, et see on peavool, eemalda.",
-   "img": "https://rap.skene.info/pildid/prodigyboysmoosekandid.webp"
   },
   {
    "sait": "www",
@@ -744,27 +665,6 @@
    "nb": "lisatud sweepis 27.11.2026. Ilmumiskuupäev 27.11 Tartu Massive FB eventi tekstist; Spotify eelsalvestus; esitlus 11.12 D3 ja 19.12 Gutenberg.",
    "lisatud": "2026-11-27",
    "img": "https://klubi.skene.info/pildid/planeetkosmosessekaasa.webp"
-  },
-  {
-   "sait": "klubi",
-   "rel": 1,
-   "d": "2026-11-27",
-   "lisatud": "2026-10-30",
-   "t": "reliis",
-   "n": "Squash — «Big Motion» (HEALER003)",
-   "a": "Healer Records; progressive / minimal / tech house; eeltellimus",
-   "b": [
-    "Squash"
-   ],
-   "g": [
-    "house",
-    "techno",
-    "minimal"
-   ],
-   "sn": "Bandcamp",
-   "su": "https://healerrecords.bandcamp.com/album/big-motion-healer003",
-   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti house-tag, „releases November 27, 2026“). Kontrolli väljalaskel.",
-   "img": "https://klubi.skene.info/pildid/squashbigmotionhealer003.webp"
   },
   {
    "sait": "www",

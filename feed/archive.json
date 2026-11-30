@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 727,
+ "count": 732,
  "entries": [
   {
    "sait": "www",
@@ -12962,6 +12962,26 @@
   },
   {
    "sait": "klubi",
+   "rel": 1,
+   "d": "2026-10-16",
+   "lisatud": "2026-10-30",
+   "t": "reliis",
+   "n": "Vaibonite — «Binary EP»",
+   "a": "tech house / techno, instrumentaalne",
+   "b": [
+    "Vaibonite"
+   ],
+   "g": [
+    "techno",
+    "house"
+   ],
+   "sn": "Bandcamp",
+   "su": "https://vaibonite.bandcamp.com/album/binary-ep",
+   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti techno-tag, released October 16, 2026).",
+   "img": "https://klubi.skene.info/pildid/vaibonitebinaryep.webp"
+  },
+  {
+   "sait": "klubi",
    "d": "2026-10-16",
    "t": "klubi",
    "n": "WAVE · HIGHER TOGETHER",
@@ -13364,6 +13384,25 @@
    "nb": "kontaktivormi sisend (Artist & Music Factory), esitatud skene.info vormi kaudu, žanri järgi (süntpop = elektrooniline baasžanr) klubi; kinnitatud Bandsintown/Hypebot tuurigraafiku (P 18.10 Tartu, Vanemuise kontserdimaja) + helitehas.ee ürituselehe («esmakordselt Tartus») vastu 19.07.2026; pilet Piletitasku (hinda lehelt kätte ei tulnud, ei märgitud)",
    "img": "https://klubi.skene.info/pildid/camouflagede.webp",
    "vu": "https://concert.ee/en/teenus/vanemuise-kontserdisaal/"
+  },
+  {
+   "sait": "www",
+   "rel": 1,
+   "d": "2026-10-18",
+   "lisatud": "2026-10-30",
+   "t": "reliis",
+   "n": "Joodikud ja Narkarid — «Joodikud ja Disa ja Narkarid ja VP»",
+   "a": "punk / folk punk / hardcore punk",
+   "b": [
+    "Joodikud ja Narkarid"
+   ],
+   "g": [
+    "punk"
+   ],
+   "sn": "Bandcamp",
+   "su": "https://joodikudjanarkarid.bandcamp.com/album/joodikud-ja-disa-ja-narkarid-ja-vp",
+   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti punk-tag, released October 18, 2026). Teist allikat ei otsinud.",
+   "img": "https://www.skene.info/pildid/joodikudjanarkaridjoodikudjadisajanarkaridjavp.webp"
   },
   {
    "sait": "www",
@@ -13867,6 +13906,27 @@
    "vu": "https://fonoteek.ee/"
   },
   {
+   "sait": "www",
+   "rel": 1,
+   "d": "2026-10-23",
+   "lisatud": "2026-10-30",
+   "t": "reliis",
+   "n": "Tumeaine — «Kõik või mitte midagi»",
+   "a": "debüütalbum, 7 lugu, vinüül + digi; instrumentaalne doom-rock trio + neli külalislauljat",
+   "b": [
+    "Tumeaine"
+   ],
+   "g": [
+    "doom",
+    "stoner",
+    "rock"
+   ],
+   "sn": "Bandcamp",
+   "su": "https://tumeaine.bandcamp.com/album/k-ik-v-i-mitte-midagi",
+   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti metal-tag). Kaks allikat: Bandcamp (released October 23, 2026) + esitluskontserdi FB event 21.11 („ilmus 23. oktoobril 2026 vinüülil ja digitaalselt“).",
+   "img": "https://www.skene.info/pildid/tumeainekoikvoimittemidagi.webp"
+  },
+  {
    "sait": "klubi",
    "d": "2026-10-23",
    "t": "klubi",
@@ -14235,6 +14295,25 @@
    "on_": "Facebook event",
    "ou": "https://www.facebook.com/events/1562195731457255/",
    "vu": "https://unibetarena.ee/"
+  },
+  {
+   "sait": "rap",
+   "rel": 1,
+   "d": "2026-10-28",
+   "lisatud": "2026-10-30",
+   "t": "reliis",
+   "n": "PRODIGYBOYS — «MOOSEKANDID»",
+   "a": "teine täispikk album, 13 lugu (~33 min); külalised Kermo Murel, triibupasta, Legend, maria kallastu; liigub universaalsema popmuusika suunas",
+   "b": [
+    "PRODIGYBOYS"
+   ],
+   "g": [
+    "räpp"
+   ],
+   "sn": "MuusikaPlaneet",
+   "su": "https://muusikaplaneet.ee/2026/10/28/moosekandid/",
+   "nb": "lisatud sweepis 30.10.2026. Allikas MuusikaPlaneet (avaldati 28.10.2026). ⚠ Album liigub popi suunas — kui Silver leiab, et see on peavool, eemalda.",
+   "img": "https://rap.skene.info/pildid/prodigyboysmoosekandid.webp"
   },
   {
    "sait": "klubi",
@@ -19437,6 +19516,27 @@
    "nb": "lisatud sweepis 27.11.2026; FB event (Musaklubi + Estonianmetal.com) + Piletilevi",
    "lisatud": "2026-11-27",
    "img": "https://www.skene.info/pildid/roosidpapalegunnargraps75juubelikontsert.webp"
+  },
+  {
+   "sait": "klubi",
+   "rel": 1,
+   "d": "2026-11-27",
+   "lisatud": "2026-10-30",
+   "t": "reliis",
+   "n": "Squash — «Big Motion» (HEALER003)",
+   "a": "Healer Records; progressive / minimal / tech house; eeltellimus",
+   "b": [
+    "Squash"
+   ],
+   "g": [
+    "house",
+    "techno",
+    "minimal"
+   ],
+   "sn": "Bandcamp",
+   "su": "https://healerrecords.bandcamp.com/album/big-motion-healer003",
+   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti house-tag, „releases November 27, 2026“). Kontrolli väljalaskel.",
+   "img": "https://klubi.skene.info/pildid/squashbigmotionhealer003.webp"
   },
   {
    "sait": "klubi",

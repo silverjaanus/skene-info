@@ -5262,6 +5262,25 @@
    "nb": "lisatud postkastijooksu kluub.ee kontrollis (samm 2c) 14.10.2026. Kaks allikat: FB event (korraldaja TOPS, Soo 15) + kluub.ee. Žanr ürituse enda tekstist (amapiano, afrobeats, latin)."
   },
   {
+   "rel": 1,
+   "d": "2026-10-16",
+   "lisatud": "2026-10-30",
+   "t": "reliis",
+   "n": "Vaibonite — «Binary EP»",
+   "a": "tech house / techno, instrumentaalne",
+   "b": [
+    "Vaibonite"
+   ],
+   "g": [
+    "techno",
+    "house"
+   ],
+   "sn": "Bandcamp",
+   "su": "https://vaibonite.bandcamp.com/album/binary-ep",
+   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti techno-tag, released October 16, 2026).",
+   "img": "pildid/vaibonitebinaryep.webp"
+  },
+  {
    "d": "2026-10-17",
    "t": "kontsert",
    "n": "Camouflage (DE)",
@@ -7700,6 +7719,26 @@
    "lisatud": "2026-11-27",
    "img": "pildid/diskotasandvol2.webp",
    "img_src": "fb:30044886795112274"
+  },
+  {
+   "rel": 1,
+   "d": "2026-11-27",
+   "lisatud": "2026-10-30",
+   "t": "reliis",
+   "n": "Squash — «Big Motion» (HEALER003)",
+   "a": "Healer Records; progressive / minimal / tech house; eeltellimus",
+   "b": [
+    "Squash"
+   ],
+   "g": [
+    "house",
+    "techno",
+    "minimal"
+   ],
+   "sn": "Bandcamp",
+   "su": "https://healerrecords.bandcamp.com/album/big-motion-healer003",
+   "nb": "lisatud sweepis 30.10.2026 (Bandcampi Eesti house-tag, „releases November 27, 2026“). Kontrolli väljalaskel.",
+   "img": "pildid/squashbigmotionhealer003.webp"
   },
   {
    "d": "2026-11-28",
