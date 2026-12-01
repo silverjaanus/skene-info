@@ -6,7 +6,7 @@
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 17,
+ "kirjeid": 19,
  "kirjed": [
   {
    "d": "2026-12-03",
@@ -126,6 +126,20 @@
    "pilet": false
   },
   {
+   "d": "2026-12-05",
+   "n": "Paul Oja & Möls - Fonoteek",
+   "algus": "2026-12-05T23:00:00.000",
+   "v": "Fonoteek",
+   "ala": "Tallinn",
+   "b": [],
+   "g": [
+    "House",
+    "Hip-Hop"
+   ],
+   "url": "https://ra.co/events/2597859",
+   "pilet": false
+  },
+  {
    "d": "2026-12-11",
    "n": "Laine Klubiöö: State OFFF (NL/ZW)",
    "algus": "2026-12-11T23:00:00.000",
@@ -173,6 +187,22 @@
    "b": [],
    "g": [],
    "url": "https://ra.co/events/2597040",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-18",
+   "n": "Machine Nation",
+   "algus": "2026-12-18T23:59:00.000",
+   "v": "Hall",
+   "ala": "Tallinn",
+   "b": [
+    "Merimell"
+   ],
+   "g": [
+    "Drum & Bass",
+    "Techno"
+   ],
+   "url": "https://ra.co/events/2598361",
    "pilet": false
   },
   {

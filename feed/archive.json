@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 733,
+ "count": 734,
  "entries": [
   {
    "sait": "www",
@@ -20309,6 +20309,33 @@
    "on_": "Facebook event",
    "ou": "https://www.facebook.com/events/1417151690272218/",
    "vu": "https://helitehas.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-01",
+   "t": "kontsert",
+   "n": "Master Boot Record + Fulci + Arottenbit",
+   "b": [
+    "Master Boot Record",
+    "Fulci",
+    "Arottenbit"
+   ],
+   "v": "Rockclub Tapper",
+   "c": "Tallinn",
+   "g": [
+    "metal",
+    "death",
+    "industrial",
+    "electro"
+   ],
+   "sn": "Metal Storm",
+   "su": "https://metalstorm.net/events/event.php?event_id=232956",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2108837996557550/",
+   "nb": "27.07.2026: rikastatud Rockclub Tapperi enda ürituselehelt (Silveri viide) — kirjeldus, žanrid (oli ainult industrial+electro, tegelikult ka death metal), vanusepiirang 0+. KORRALDAJA on tapperi lehe järgi UCE Agency, mitte Tapper ise; UCE-l puudub ürituse URL, seetõttu on 'korraldaja' väljal venue enda ürituseleht (sama muster nagu helitehas.ee kirjetel). Piletilinki lehel EI OLE. | 16.10.2026 sweep: rikastatud (ou).",
+   "a": "Itaalia elektroonilise metali projekt (chiptune + sünteesitud heavy metal), täiskoosseis kitarride, trummide ja CRT-monitoridega; Fulci = Lucio Fulci õudusfilmidele pühendatud death metal; arottenbit = Game Boy'ga tehtud sludge/hardcore/techno",
+   "img": "https://www.skene.info/pildid/masterbootrecordfulciarottenbit.webp",
+   "vu": "https://www.tapper.ee/"
   }
  ]
 }
