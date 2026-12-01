@@ -354,7 +354,9 @@ aside{position:sticky;top:16px;padding-top:16px;max-height:calc(100vh - 32px);ov
 .archnote{font-family:var(--mono);font-size:11px;color:var(--hall);margin:20px 0 0;text-align:center}
 @media(max-width:900px){
   .relbox{margin-bottom:18px}
-  .rel-strip{margin:0 -24px;padding:2px 24px 10px}
+  /* scroll-padding (01.12.2026): ilma selleta joondas scroll-snap `start` 1. kaardi kerimisala
+     SERVA (mis on -24px margini tottu ekraani serv) ja riba oli laadimisel 24px keritud. */
+  .rel-strip{margin:0 -24px;padding:2px 24px 10px;scroll-padding-inline:24px}
   .relc{flex-basis:104px}
   .relc img,.relc .relph{width:104px;height:104px}
 }
@@ -1006,18 +1008,17 @@ function render(){
     if(!st.past&&past)return false;
     return true;
   }).sort((a,b)=>{
-    // Reliisivaates on jarjestus varskeim enne (lisamise, muidu valjalaske kuupaev).
+    // Reliisivaates on jarjestus varskeim enne VALJALASKE kuupaeva (d) jargi, viik lisamise
+    // jargi - sama mis "Uued reliisid" ribal (Silveri otsus 01.12.2026; varem lisamise jargi).
     // Mujal on nimekiri puhas ajajoon: iga kirje oma kuupaeval, midagi ei kinnitata etteotsa.
     if(st.type==="reliis"){
-      const ka=a.lisatud||a.d||"", kb=b.lisatud||b.d||"";
-      if(ka!==kb)return kb.localeCompare(ka);
-      return (b.d||"").localeCompare(a.d||"");
+      return (b.d||"").localeCompare(a.d||"")||(b.lisatud||"").localeCompare(a.lisatud||"");
     }
     // Kaimasolev mitmepaevane kirje seisab TANASEL kohal, mitte oma alguskuupaeval.
     return effIso(a).localeCompare(effIso(b));
   });
   // Sama paeva sees sega saidid labisegi, alustades oma saidist. Reliisivaates MITTE:
-  // seal on jarjestus lisamise kuupaeva jargi ja segamine lohuks selle.
+  // seal on jarjestus valjalaske kuupaeva jargi ja segamine lohuks selle.
   if(st.type!=="reliis")rows=interleaveSaidid(rows);
   document.getElementById("count").textContent=rows.length+" "+t('entries')
     +(st.aeg?" · "+t('aeg_'+(st.aeg==='7p'?'7p':st.aeg)).toLowerCase():"")
