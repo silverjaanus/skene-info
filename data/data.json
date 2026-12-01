@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "entries": [
   {
    "d": "2026-10-18",
@@ -314,34 +314,6 @@
    "lisatud": "2026-11-22",
    "nb": "LISATUD 22.11.2026 check_bandcamp.py alerti peale. Silveri otsus 22.11.2026 (vastus vestluses). Allikas: labeli enda Bandcampi albumileht (\"releases November 25, 2026\", datePublished 25 Nov 2026); seksound.com on sama Bandcampi peegel, mitte sõltumatu allikas. Bandcampi sildid: dreampop, indie pop, indie rock, shoegaze. Kuupäev kontrolli üle väljalaskel (REEGLID §6 Bandcampi-lõks).",
    "img": "pildid/reinfuksmateginjunalja.webp"
-  },
-  {
-   "d": "2026-11-30",
-   "t": "kontsert",
-   "n": "Chelsea Wolfe + A.A Williams",
-   "a": "+ A.A Williams (UK); lineup täienes 11.07.2026 (Damn.Loud FB)",
-   "b": [
-    "Chelsea Wolfe",
-    "A.A Williams"
-   ],
-   "v": "Helitehas",
-   "c": "Tallinn",
-   "g": [
-    "darkwave",
-    "doom"
-   ],
-   "sn": "Bandsintown",
-   "su": "https://www.bandsintown.com/e/108569164-chelsea-wolfe-at-helitehas",
-   "img": "pildid/chelseawolfeaawilliams.webp",
-   "pu": "https://fienta.com/et/chelsea-wolfe-aa-william-helitehas-tallinn",
-   "nb": "10.08.2026 sweep: piletilink lisatud (Fienta) | 02.10.2026 sweep: lisatud ürituse FB event `ou`-sse (korraldaja FB events-tabist); agregaator jääb `su`-le.",
-   "hind": {
-    "praegu": "39–49 €",
-    "allikas": "Fienta (automaatne), kontrollitud 13.09.2026"
-   },
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1417151690272218/",
-   "vu": "https://helitehas.ee/"
   },
   {
    "d": "2026-12-01",

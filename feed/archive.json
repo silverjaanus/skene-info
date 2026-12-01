@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 732,
+ "count": 733,
  "entries": [
   {
    "sait": "www",
@@ -20280,6 +20280,35 @@
    "nb": "lisatud sweepi ülekontrollis 20.11.2026. Piletimüüja leht (REEGLID §3 erand) + Klubi Neli GateMe-koondleht.",
    "lisatud": "2026-11-20",
    "img": "https://klubi.skene.info/pildid/aftersklubineli.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-30",
+   "t": "kontsert",
+   "n": "Chelsea Wolfe + A.A Williams",
+   "a": "+ A.A Williams (UK); lineup täienes 11.07.2026 (Damn.Loud FB)",
+   "b": [
+    "Chelsea Wolfe",
+    "A.A Williams"
+   ],
+   "v": "Helitehas",
+   "c": "Tallinn",
+   "g": [
+    "darkwave",
+    "doom"
+   ],
+   "sn": "Bandsintown",
+   "su": "https://www.bandsintown.com/e/108569164-chelsea-wolfe-at-helitehas",
+   "img": "https://www.skene.info/pildid/chelseawolfeaawilliams.webp",
+   "pu": "https://fienta.com/et/chelsea-wolfe-aa-william-helitehas-tallinn",
+   "nb": "10.08.2026 sweep: piletilink lisatud (Fienta) | 02.10.2026 sweep: lisatud ürituse FB event `ou`-sse (korraldaja FB events-tabist); agregaator jääb `su`-le.",
+   "hind": {
+    "praegu": "39–49 €",
+    "allikas": "Fienta (automaatne), kontrollitud 13.09.2026"
+   },
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1417151690272218/",
+   "vu": "https://helitehas.ee/"
   }
  ]
 }
