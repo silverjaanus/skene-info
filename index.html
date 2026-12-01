@@ -369,8 +369,8 @@ aside{position:sticky;top:16px;padding-top:16px;max-height:calc(100vh - 32px);ov
 .fbban button:hover{color:var(--tint)}
 @media(max-width:560px){.fbban a{font-size:13px}}
 /* --- UUED RELIISID: oma riba nimekirja kohal. Nimekiri ise on puhas ajajoon,
-   reliis ei hupa enam kuupaevast ette. Riba pikkus on fikseeritud (RELN), seega
-   see ei kasva ka siis, kui reliise on palju. --- */
+   reliis ei hupa enam kuupaevast ette. Riba on uks kulgsuunas keritav rida, seega
+   see ei lahe korgemaks ka siis, kui reliise on palju (01.12.2026: koik 30 p reliisid). --- */
 /* ⚠ EI OLE border-bottom'i (16.08.2026, Silveri märkus). Kohe allpool on `.count`, millel on
    oma `border-top` — kaks joont 22px vahega, mille vahel EI OLE MIDAGI. Üks eraldaja piisab.
    Sama põhimõte kehtib igale uuele plokile siin voos: kui plokk ise on peidus, ei tohi tema
@@ -1579,36 +1579,21 @@ function fbBanner(){
 }
 
 // ---------- UUED RELIISID ----------
-// Riba naitab RELN kirjet: 1. on ALATI koige varskem (nii tahendab "uus" endiselt midagi),
-// ulejaanud loositakse -> ukski reliis ei saa pusivat eelistust. Valik salvestatakse
-// sessionStorage'isse, et sirvimise ajal (refresh, tagasi-nupp, filtri klikk) kaardid ei hupaks;
-// jargmisel kulastusel loositakse uuesti.
-const RELN=6;
+// Riba naitab KOIKI 30-paeva aknas olevaid reliise (featured = lisatud viimase 30 p jooksul),
+// VALJALASKE kuupaeva (d) jargi, uusim ees; sama kuupaeva sees hiljem lisatu ees.
+// Silveri otsus 01.12.2026 (variant B1). Varem: 6 kaarti, 1. = viimati LISATUD, ulejaanud
+// loositi -> 27.11 ilmunud Planeet polnud klubis ees, 14.11 plaat oli; metalis jai 25.11
+// Rein Fuks 19.11 Riivo taha. Hiljem lisatud vanem plaat on ribal oma 30 paeva, aga oma
+// ilmumiskuupaeva kohal. Riba on uks kulgsuunas keritav rida, kaartide arv korgust ei muuda.
 const relUid=e=>(e.d||"")+"|"+(e.n||"");
 let ARCHREL=[], ARCHON=false, ARCHBUSY=false;
 function relPool(){
   // Riba jargib skoopi: kui kasutaja lisas klubi juurde, on ka klubi reliisid ribal.
   // (Arhiivinupp jaab oma saidi arhiivi juurde - data/archive/ on saidipohine.)
-  return scoped().filter(featured).sort((a,b)=>(b.lisatud||"").localeCompare(a.lisatud||""));
+  return scoped().filter(featured).sort((a,b)=>
+    (b.d||"").localeCompare(a.d||"")||(b.lisatud||"").localeCompare(a.lisatud||""));
 }
-function relPick(){
-  const pool=relPool();
-  if(!pool.length)return [];
-  const ids=pool.map(relUid), key='skene_rel_'+SELF;
-  let saved=null;
-  try{saved=JSON.parse(sessionStorage.getItem(key)||"null");}catch(e){}
-  // Salvestatud valik kolbab ainult siis, kui varskeim pole vahepeal muutunud JA
-  // koik valitud on ikka veel 30-paevases aknas.
-  if(saved&&saved.pin===ids[0]&&Array.isArray(saved.pick)&&saved.pick.length
-     &&saved.pick.every(u=>ids.indexOf(u)!==-1)){
-    return saved.pick.map(u=>pool[ids.indexOf(u)]);
-  }
-  const rest=pool.slice(1);
-  for(let i=rest.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const x=rest[i];rest[i]=rest[j];rest[j]=x;}
-  const pick=[pool[0]].concat(rest.slice(0,RELN-1));
-  try{sessionStorage.setItem(key,JSON.stringify({pin:ids[0],pick:pick.map(relUid)}));}catch(e){}
-  return pick;
-}
+function relPick(){return relPool();}
 function relCard(e){
   const u=purl(e.img), link=surl(e.ou||e.su);
   const pilt=u?`<img src="${u}" alt="" loading="lazy" decoding="async">`
