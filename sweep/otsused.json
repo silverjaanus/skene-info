@@ -21,5 +21,50 @@
   ],
   "kontekst": "kluub.ee Tartu 02.12 (samm 2c). kluub.ee sildid REGGAE, COUNTRY, DUB. Üritusel on nii DJ-sett (reggae, cumbia, dub, ska, bassimuusika) kui live-bänd; põhižanr on pigem reggae/ladina kui elektrooniline. Teist allikat peale FB eventi (kluub.ee link) ei avatud.",
   "lisatud": "2026-12-02"
+ },
+ {
+  "oid": "2026-12-03-paul-oja-mols-fonoteek",
+  "kysimus": "Paul Oja & Möls all night long — L 05.12 kl 23–04, Fonoteek, Tallinn, 5/7/10 €. Eesti hip-hop-pidude DJ-d, aga kava on segu: räpp, house, R&B, disco (kluub.ee sildid HIP-HOP / HOUSE / R&B). Kas lisame rap-saidile?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa rap-saidile sildiga hiphop (FOMO ja Check One Two pretsedent – hip-hop DJ-pidu)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (segakava, põhižanr pole selgelt räpp)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-05",
+  "lingid": [
+   "https://www.facebook.com/events/1125435070309985",
+   "https://gateme.com/fonoteek/104637-paul-oja-mols-0512-fonoteek/",
+   "https://www.kluub.ee/et/events/tallinn/12127614-47b9-4a05-ade3-cac889266de5"
+  ],
+  "kontekst": "kluub.ee Tallinn 03.12 (samm 2c). Ürituse tekst: „Paul Oja ja Möls on Eesti hip-hop'i pidudel mänginud pea niikaua, kui neid pidusid on olnud. Muusika räpist hausini, rnb'st disconi.“ Allikad olemas (kluub.ee + FB event + GateMe), küsimus on ainult žanris. Tähtaeg = ürituse päev, sest üritus möödub enne tavalist 5 päeva.",
+  "lisatud": "2026-12-03"
+ },
+ {
+  "oid": "2026-12-03-trip-hop-night-terminal",
+  "kysimus": "Trip Hop Night w/ DJ Bandit — L 05.12 kl 21–01, Terminal Records&Bar, Tallinn, tasuta. Terve õhtu trip-hop/downtempo DJ-sett. Kas trip-hop/downtempo käib klubi-saidi skoopi?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa klubi-saidile (trip-hop = elektrooniline põhižanr; sildid nt breaks, dub, ambient)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (downtempo baariõhtu, mitte klubimuusika)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-05",
+  "lingid": [
+   "https://www.facebook.com/events/1145039668392770",
+   "https://www.kluub.ee/et/events/tallinn/dd2cbcf7-551b-4e47-be38-d7be044fb92e"
+  ],
+  "kontekst": "kluub.ee Tallinn 03.12 (samm 2c). kluub.ee sildid TRIP HOP / DOWNTEMPO / HIP-HOP. Ürituse tekst: Bristoli trip-hop, „seob hip-hopi rütmid, elektroonilise muusika sügavuse ja jazzi ning souli soojuse. Downtempo goodness all night long!“ Žanr on selge, küsimus on skoobis (klubi = techno/house/dnb/bass/breaks/eksperimentaalne elektroonika). Teine allikas FB event (kluub.ee lingitud). Tähtaeg = ürituse päev.",
+  "lisatud": "2026-12-03"
  }
 ]

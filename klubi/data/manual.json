@@ -483,9 +483,13 @@
   "d": "2026-12-11",
   "t": "klubi",
   "n": "PLANEET uue albumi esitlus",
-  "a": "Planeedi kolmanda albumi esitlus; 22.00–04.00",
+  "a": "Planeedi kolmanda albumi «Kosmosesse Kaasa» esitlus; 22.00–04.00, 18+; lisaks NEURA (live), HOWTO174 (Mhkl x Javû x Yohan x Majestim), Typeline, Samo",
   "b": [
-   "Planeet"
+   "Planeet",
+   "NEURA",
+   "HOWTO174",
+   "Typeline",
+   "Samo"
   ],
   "v": "D3",
   "c": "Tallinn",
@@ -499,8 +503,13 @@
   "ou": "https://www.facebook.com/events/1009597548850557/",
   "pu": "https://gateme.com/et/D3Tallinn/104415-planeet-uue-albumi-esitlus-i-d3-i-1112",
   "lisatud": "2026-10-23",
-  "nb": "lisatud sweepis 23.10.2026. Kaks allikat: FB event (korraldajad D3 + Planeet) + GateMe piletileht. Žanr: Planeet = Eesti DnB (pretsedent Minituumareiv 10.10, klubi arhiiv).",
-  "img": "pildid/planeetuuealbumiesitlus.webp"
+  "nb": "lisatud sweepis 23.10.2026. Kaks allikat: FB event (korraldajad D3 + Planeet) + GateMe piletileht. Žanr: Planeet = Eesti DnB (pretsedent Minituumareiv 10.10, klubi arhiiv). Rikastatud 03.12.2026 (postkastijooks, kluub.ee + GateMe): line-up ja hind.",
+  "img": "pildid/planeetuuealbumiesitlus.webp",
+  "hind": {
+   "praegu": "teine lend 15 € / Priority 25 € (rõdu)",
+   "mark": "esimene lend 12 € välja müüdud",
+   "allikas": "GateMe, kontrollitud 03.12.2026"
+  }
  },
  {
   "d": "2027-04-09",

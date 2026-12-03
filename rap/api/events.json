@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 171,
+ "count": 172,
  "entries": [
   {
    "sait": "rap",
@@ -1706,6 +1706,34 @@
    "vu": "https://www.facebook.com/konservatoorium"
   },
   {
+   "sait": "rap",
+   "d": "2026-12-11",
+   "t": "klubi",
+   "n": "Check One Two @ Legendaarne Raadio",
+   "a": "22.00–02.00; aasta viimane Check One Two pidu, scratch-show; plaadimängijatel Critikal, Quest, Paul Oja",
+   "b": [
+    "Critikal",
+    "Quest",
+    "Paul Oja"
+   ],
+   "v": "Legendaarne Raadio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/382b4cdf-ab23-43f3-8378-c1088622fbd9",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/4626763404307966",
+   "hind": {
+    "praegu": "10 €",
+    "allikas": "FB event + kluub.ee, 03.12.2026"
+   },
+   "nb": "lisatud postkastijooksus 03.12.2026 kell 11 (samm 2c). Kaks allikat: kluub.ee (žanrisilt HIP-HOP) + FB event (R 11.12 22:00, korraldajad Legendaarne Raadio, Check One Two, Paul Oja). Hip-hop DJ-/scratch-pidu, FOMO pretsedent.",
+   "lisatud": "2026-12-03",
+   "vu": "https://www.facebook.com/LegendaarneRaadio"
+  },
+  {
    "sait": "www",
    "d": "2026-12-11",
    "t": "kontsert",
@@ -1847,9 +1875,13 @@
    "d": "2026-12-11",
    "t": "klubi",
    "n": "PLANEET uue albumi esitlus",
-   "a": "Planeedi kolmanda albumi esitlus; 22.00–04.00",
+   "a": "Planeedi kolmanda albumi «Kosmosesse Kaasa» esitlus; 22.00–04.00, 18+; lisaks NEURA (live), HOWTO174 (Mhkl x Javû x Yohan x Majestim), Typeline, Samo",
    "b": [
-    "Planeet"
+    "Planeet",
+    "NEURA",
+    "HOWTO174",
+    "Typeline",
+    "Samo"
    ],
    "v": "D3",
    "c": "Tallinn",
@@ -1863,8 +1895,13 @@
    "ou": "https://www.facebook.com/events/1009597548850557/",
    "pu": "https://gateme.com/et/D3Tallinn/104415-planeet-uue-albumi-esitlus-i-d3-i-1112",
    "lisatud": "2026-10-23",
-   "nb": "lisatud sweepis 23.10.2026. Kaks allikat: FB event (korraldajad D3 + Planeet) + GateMe piletileht. Žanr: Planeet = Eesti DnB (pretsedent Minituumareiv 10.10, klubi arhiiv).",
+   "nb": "lisatud sweepis 23.10.2026. Kaks allikat: FB event (korraldajad D3 + Planeet) + GateMe piletileht. Žanr: Planeet = Eesti DnB (pretsedent Minituumareiv 10.10, klubi arhiiv). Rikastatud 03.12.2026 (postkastijooks, kluub.ee + GateMe): line-up ja hind.",
    "img": "https://klubi.skene.info/pildid/planeetuuealbumiesitlus.webp",
+   "hind": {
+    "praegu": "teine lend 15 € / Priority 25 € (rõdu)",
+    "mark": "esimene lend 12 € välja müüdud",
+    "allikas": "GateMe, kontrollitud 03.12.2026"
+   },
    "vu": "https://www.d-3.ee/"
   },
   {
