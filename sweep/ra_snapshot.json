@@ -1,12 +1,12 @@
 {
- "tommatud": "2026-12-02",
+ "tommatud": "2026-12-03",
  "aken": {
-  "algus": "2026-12-02",
-  "lopp": "2027-01-31"
+  "algus": "2026-12-03",
+  "lopp": "2027-02-01"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 19,
+ "kirjeid": 21,
  "kirjed": [
   {
    "d": "2026-12-03",
@@ -58,20 +58,6 @@
   },
   {
    "d": "2026-12-04",
-   "n": "SKY PLUS AFTERPARTY",
-   "algus": "2026-12-04T23:00:00.000",
-   "v": "TBA - Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Pop",
-    "Club"
-   ],
-   "url": "https://ra.co/events/2593765",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-04",
    "n": "JÕULUFÖPP I LENNUSADAM",
    "algus": "2026-12-04T22:00:00.000",
    "v": "Seaplane Harbour",
@@ -82,6 +68,20 @@
     "Disco"
    ],
    "url": "https://ra.co/events/2595869",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-04",
+   "n": "SKY PLUS AFTERPARTY",
+   "algus": "2026-12-04T23:00:00.000",
+   "v": "TBA - Venus Club",
+   "ala": "Tallinn",
+   "b": [],
+   "g": [
+    "Pop",
+    "Club"
+   ],
+   "url": "https://ra.co/events/2593765",
    "pilet": false
   },
   {
@@ -152,6 +152,41 @@
     "Gqom"
    ],
    "url": "https://ra.co/events/2494777",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-11",
+   "n": "Souleance (FR) - Pamela Audiobar 1st b-day",
+   "algus": "2026-12-11T19:00:00.000",
+   "v": "Pamela Audiobar",
+   "ala": "Tallinn",
+   "b": [
+    "Fulgeance",
+    "Soulist",
+    "Erkin Antov"
+   ],
+   "g": [
+    "Disco",
+    "Funk / Soul"
+   ],
+   "url": "https://ra.co/events/2598602",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-11",
+   "n": "B-saali avamine - 11.12 - Fonoteek",
+   "algus": "2026-12-11T23:00:00.000",
+   "v": "Fonoteek",
+   "ala": "Tallinn",
+   "b": [
+    "Tanel Mütt",
+    "Lill"
+   ],
+   "g": [
+    "House",
+    "Disco"
+   ],
+   "url": "https://ra.co/events/2599767",
    "pilet": false
   },
   {
