@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 172,
+ "count": 174,
  "entries": [
   {
    "sait": "rap",
@@ -1437,6 +1437,34 @@
    "vu": "https://www.d-3.ee/"
   },
   {
+   "sait": "rap",
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "Paul Oja & Möls all night long @ Fonoteek",
+   "a": "DJ-d 23.00–04.00 (maja avatud 19.00), 20+; Eesti hip-hop-pidude veteranid, kava räpist hausini, R&B-st disconi",
+   "b": [
+    "Paul Oja",
+    "Möls"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/12127614-47b9-4a05-ade3-cac889266de5",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1125435070309985",
+   "pu": "https://gateme.com/fonoteek/104637-paul-oja-mols-0512-fonoteek/",
+   "hind": {
+    "praegu": "FB Going kuni 00:00 / terve öö 5 € / 7 €; tavapilet 10 €",
+    "allikas": "kluub.ee ürituse tekst, 03.12.2026"
+   },
+   "nb": "SILVERI OTSUS 03.12.2026 (vastus vestluses: „Paul Oja ja Möls läheb sisse“) — otsustuspunkt 2026-12-03-paul-oja-mols-fonoteek (a). Allikad: kluub.ee + FB event + GateMe.",
+   "lisatud": "2026-12-03",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
    "sait": "klubi",
    "d": "2026-12-05",
    "t": "kontsert",
@@ -1623,6 +1651,32 @@
    "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Fienta (q=rock otsing).",
    "lisatud": "2026-11-20",
    "img": "https://www.skene.info/pildid/tallinnindieshufflearoundthesunblixbeidmuster.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "Trip Hop Night w/ DJ Bandit @ Terminal",
+   "a": "21.00–01.00; terve õhtu Bristoli trip-hop ja downtempo (DJ Bandit)",
+   "b": [
+    "DJ Bandit"
+   ],
+   "v": "Terminal Records&Bar",
+   "c": "Tallinn",
+   "g": [
+    "breaks",
+    "ambient"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/dd2cbcf7-551b-4e47-be38-d7be044fb92e",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1145039668392770",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ürituse tekst, 03.12.2026"
+   },
+   "nb": "SILVERI OTSUS 03.12.2026 (vastus vestluses: „Trip-Hop Night läheb sisse“) — otsustuspunkt 2026-12-03-trip-hop-night-terminal (a): trip-hop/downtempo kuulub klubi skoopi. Sildid breaks + ambient on lähimad olemasolevad (trip-hop sildi puudumisel).",
+   "lisatud": "2026-12-03"
   },
   {
    "sait": "www",
