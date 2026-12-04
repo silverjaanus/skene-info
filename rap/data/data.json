@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "entries": [
   {
    "d": "2026-10-09",
@@ -39,7 +39,28 @@
    "on_": "YouTube",
    "ou": "https://www.youtube.com/watch?v=ZAZK-gPanVE",
    "nb": "lisatud postkastijooksus 03.12.2026: Legendaarne Records uudiskiri 03.12 + MuusikaPlaneet 02.12 (https://muusikaplaneet.ee/2026/12/02/mured/) + Postimees Elu24 (https://elu24.postimees.ee/8594509/sobrad-tegid-varalahkunud-rappar-lil-nilile-sunniaastapaeva-puhul-kingituse); video Legendaarne Recordsi YouTube-kanalil. d = MuusikaPlaneeti avaldamiskuupäev 02.12.2026. Salvestatud 2022 talvel koos boipepperoniga, master Janno Vainikk, režii Christopher Ditmann.",
-   "lisatud": "2026-12-03"
+   "lisatud": "2026-12-03",
+   "img": "pildid/lilnilmuredvideo.webp"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Paul Oja — «The Blue Light»",
+   "a": "eksperimentaalne hip-hop / trip-hop, Tallinn",
+   "b": [
+    "Paul Oja"
+   ],
+   "g": [
+    "räpp"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://pauloja.bandcamp.com/album/the-blue-light-2",
+   "on_": "Bandcamp",
+   "ou": "https://pauloja.bandcamp.com/album/the-blue-light-2",
+   "nb": "lisatud sweepis 04.12.2026. Kuupäev Bandcampi albumilehelt (released December 2, 2026).",
+   "lisatud": "2026-12-04",
+   "img": "pildid/paulojathebluelight.webp"
   },
   {
    "d": "2026-12-04",
@@ -97,6 +118,28 @@
    "img_src": "fb:2201746170729629"
   },
   {
+   "d": "2026-12-04",
+   "t": "klubi",
+   "n": "Legendaarne Raadio 2 — sünnipäevapidu",
+   "a": "algus 21.00; Eesti esimese räpiraadio 2. sünnipäev raadio baaris",
+   "b": [],
+   "koosseis_tba": 1,
+   "v": "Legendaarne Raadio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Rada7.ee FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2592698091225071/",
+   "nb": "lisatud sweepis 04.12.2026; FB event (Legendaarne Raadio) + Mood (musicofourdesire) kava",
+   "lisatud": "2026-12-04",
+   "img": "pildid/legendaarneraadio2sunnipaevapidu.webp",
+   "img_src": "fb:2592698091225071",
+   "vu": "https://www.facebook.com/LegendaarneRaadio"
+  },
+  {
    "d": "2026-12-05",
    "t": "kontsert",
    "n": "PRODIGYBOYS «Moosekandid» albumi esitluskontsert",
@@ -144,6 +187,7 @@
    },
    "nb": "SILVERI OTSUS 03.12.2026 (vastus vestluses: „Paul Oja ja Möls läheb sisse“) — otsustuspunkt 2026-12-03-paul-oja-mols-fonoteek (a). Allikad: kluub.ee + FB event + GateMe.",
    "lisatud": "2026-12-03",
+   "img": "pildid/paulojamolsallnightlongfonoteek.webp",
    "vu": "https://fonoteek.ee/"
   },
   {
@@ -194,6 +238,7 @@
    },
    "nb": "lisatud postkastijooksus 03.12.2026 kell 11 (samm 2c). Kaks allikat: kluub.ee (žanrisilt HIP-HOP) + FB event (R 11.12 22:00, korraldajad Legendaarne Raadio, Check One Two, Paul Oja). Hip-hop DJ-/scratch-pidu, FOMO pretsedent.",
    "lisatud": "2026-12-03",
+   "img": "pildid/checkonetwolegendaarneraadio.webp",
    "vu": "https://www.facebook.com/LegendaarneRaadio"
   },
   {
@@ -293,6 +338,33 @@
    "img": "pildid/hiphophangoutkultuuriklubitempel.webp",
    "img_src": "fb:3132941123719775",
    "vu": "https://www.klubitempel.ee/"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "rämmar jõulud",
+   "a": "23.00–04.00, 18+; 5MIINUSTi jõulupidu, DJ-puldis kollektiivi omad + üllatus",
+   "b": [
+    "5MIINUST"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "5MIINUST FB events-tab",
+   "su": "https://www.facebook.com/5miinust/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1462207746122452/",
+   "pu": "https://gateme.com/D3Tallinn/104644-rammar-joulud-i-1812-i-d3",
+   "hind": {
+    "praegu": "10 € (eelmüük)",
+    "allikas": "FB event, 04.12.2026"
+   },
+   "nb": "lisatud sweepis 04.12.2026; FB event (5MIINUST + D3) + GateMe",
+   "lisatud": "2026-12-04",
+   "img": "pildid/rammarjoulud.webp",
+   "vu": "https://www.d-3.ee/"
   },
   {
    "d": "2026-12-19",

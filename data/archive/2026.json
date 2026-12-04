@@ -9043,7 +9043,8 @@
     "allikas": "Piletitasku ürituse leht, kontrollitud 27.11.2026"
    },
    "nb": "lisatud 27.11.2026 Silveri otsusega (vastus vestluses: „Kriminaalne Elevant läheb sisse. alt žanr“). Kaks allikat: FB event (Kuku-Kinomaja, Kriminaalne Elevant jt) + Piletitasku. Avastatud Rada7.ee uudiskirjast 26.11. Žanrisilt alt = Silveri otsus.",
-   "lisatud": "2026-11-27"
+   "lisatud": "2026-11-27",
+   "img": "pildid/kriminaalneelevanttallinnakinomajas.webp"
   },
   {
    "d": "2026-11-27",
@@ -9608,7 +9609,38 @@
     "allikas": "Piletikeskus + kluub.ee (FB eventi tekst), kontrollitud 28.11.2026"
    },
    "lisatud": "2026-11-28",
-   "nb": "lisatud postkastijooksus 28.11.2026 (samm 2c). Allikad: kluub.ee + Piletikeskus (kuupäev K 02.12.2026 kell 20:00 kontrollitud piletilehelt); FB event kluub.ee lingist. Bluus = www 8. metafilter; pretsedent: Jimi Hendrix 84 I-III (Ukareda, Philly Joe's, 26.-28.11)."
+   "nb": "lisatud postkastijooksus 28.11.2026 (samm 2c). Allikad: kluub.ee + Piletikeskus (kuupäev K 02.12.2026 kell 20:00 kontrollitud piletilehelt); FB event kluub.ee lingist. Bluus = www 8. metafilter; pretsedent: Jimi Hendrix 84 I-III (Ukareda, Philly Joe's, 26.-28.11).",
+   "img": "pildid/t40ukaredakrigultoomelahven.webp"
+  },
+  {
+   "d": "2026-12-03",
+   "t": "kontsert",
+   "n": "Frankie Animal «Hearts» albumiesitlus",
+   "a": "uksed 19.00, Supervaikne 20.00, Frankie Animal 21.00; kolmas täispikk album ilmus 11.11",
+   "b": [
+    "Frankie Animal",
+    "Supervaikne"
+   ],
+   "v": "Paavli Kultuurivabrik",
+   "c": "Tallinn",
+   "g": [
+    "alt",
+    "rock"
+   ],
+   "sn": "Rada7.ee FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1292189716366338/",
+   "pu": "https://sviby.com/et/e/9bdofd",
+   "nb": "lisatud 13.11.2026. Allikad: FB event (Frankie Animal + Paavli) + Sviby piletileht + Rada7 events-tab. Silveri otsus 13.11.2026 vastuses ülevaatusmeilile. 02.12.2026: uste aeg 19.00 ja soojendus Supervaikne parandatud Sviby lehe järgi (Paavli uudiskiri 02.12 sama).",
+   "lisatud": "2026-11-13",
+   "img": "pildid/frankieanimalheartsalbumiesitlus.webp",
+   "img_src": "fb:1292189716366338",
+   "hind": {
+    "praegu": "20.90–57.40 €",
+    "allikas": "Sviby, 02.12.2026"
+   },
+   "vu": "https://www.kultuurivabrik.ee/"
   }
  ]
 }
