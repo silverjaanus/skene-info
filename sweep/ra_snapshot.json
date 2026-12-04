@@ -58,20 +58,6 @@
   },
   {
    "d": "2026-12-04",
-   "n": "SKY PLUS AFTERPARTY",
-   "algus": "2026-12-04T23:00:00.000",
-   "v": "TBA - Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Pop",
-    "Club"
-   ],
-   "url": "https://ra.co/events/2593765",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-04",
    "n": "Rulers Of The Deep",
    "algus": "2026-12-04T23:00:00.000",
    "v": "Fonoteek",
@@ -84,6 +70,20 @@
     "Deep House"
    ],
    "url": "https://ra.co/events/2597044",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-04",
+   "n": "SKY PLUS AFTERPARTY",
+   "algus": "2026-12-04T23:00:00.000",
+   "v": "TBA - Venus Club",
+   "ala": "Tallinn",
+   "b": [],
+   "g": [
+    "Pop",
+    "Club"
+   ],
+   "url": "https://ra.co/events/2593765",
    "pilet": false
   },
   {
