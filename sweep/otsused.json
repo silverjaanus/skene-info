@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "oid": "2026-12-04-tortured-soul-kultuurikatel",
+  "lisatud": "2026-12-04",
+  "kysimus": "Tortured Soul (US) — N 10.12.2026 kl 20.00 (uksed 19.00), Kultuurikatel, Tallinn, 25 € (alates 10.12 ja uksel 30 €). New Yorgi live-house bänd (laulev trummar John-Christian Urich), Fienta kirjeldus: soul, groove, tantsumuusika. Kas lisame klubi-saidile?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa klubi sildiga house (live-house, baasžanr house)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (soul/live-bänd, mitte klubiskoop; Funk Embassy: Soul Train pretsedent)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-09",
+  "lingid": [
+   "https://fienta.com/et/tortured-soul-kultuurikatel-10-12-202",
+   "https://www.kluub.ee/et/events/tallinn (04.12 esilehel veel ei olnud)"
+  ],
+  "kontekst": "Allikas: Fienta uudiskiri 04.12.2026 (info@nl.fienta.com). Fienta ürituseleht (piletimüüja, REEGLID §3 09.10 erand -> üks allikas piisab kuupäeva/koha jaoks): N 10.12.2026, uksed 19.00, algus 20.00, Kultuurikatel (Kursi 3), early bird 25 € kuni 09.12, late bird/uksel 30 €; korraldaja Art Koor OÜ / livekontsert.ee. Žanr piletilehel: 'live-house', 'soul, groove, dance music' — baasžanr piiripealne (house vs soul/live-bänd), seetõttu REEGLID §1 järgi küsimus, mitte oletus. Pretsedendid: Tube & Berger (house) sisse; Funk Embassy: Soul Train 19.12 Fonoteek (funk/soul/disco) välja. FB eventi ei otsinud (Fienta piisab). Vaikeotsus b (välja) rakendub hiljemalt 09.12 (üritus 10.12)."
+ }
+]
