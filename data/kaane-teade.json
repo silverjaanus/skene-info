@@ -1,0 +1,12 @@
+{
+  "_abi": [
+    "Nadalapildi (IG karussell) KAANE teateriba. make_weekly_image.py paneb selle kaane tumeda osa alla.",
+    "aktiivne=false VOI kuni-kuupaev moodas -> riba ei tule (aegub ise).",
+    "pealkiri = suur rida (Anton), tekst = kuni 2 rida."
+  ],
+  "_markus": "Silveri soov 04.12.2026: Bandcamp Friday kaanel. Ainult 04.12 pilt.",
+  "aktiivne": true,
+  "kuni": "2026-12-04",
+  "pealkiri": "TÄNA ON BANDCAMP FRIDAY",
+  "tekst": "Bandcamp ei võta täna oma vahendustasu: sinu ostust jõuab artistile ja plaadifirmale tavalisest rohkem raha. Kehtib laupäeva kella 10-ni."
+}

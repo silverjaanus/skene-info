@@ -6,37 +6,24 @@
     "tekst = loend loikudest; lihtne HTML (<b>, <a>, <i>) on lubatud.",
     "nupp = valikuline; jata null-iks kui nuppu pole vaja."
   ],
-  "_markus": "Silveri soov 05.11.2026: 06.11 kirjas Synghuse albumi ilmumine Fairmusis + Fairmusi promo. Ainult see uks kiri (kuni 2026-11-06).",
+  "_markus": "Silveri soov 04.12.2026: Bandcamp Friday 04.12 kirjas. Ainult see uks kiri (kuni 2026-12-04).",
   "aktiivne": true,
-  "kuni": "2026-11-06",
-  "pilt": {
-    "url": "https://www.skene.info/ig/esile/synghus-naljatooja-480.jpg",
-    "link": "https://fairmus.com/app/releases/yryg7yfkrztn7eadctcr44ceby3dx4p3uz9bjkzrl9ws",
-    "alt": "Synghus – Näljatooja",
-    "laius": 240
-  },
+  "kuni": "2026-12-04",
+  "pilt": null,
   "et": {
-    "pealkiri": "Uus album Fairmusis: Synghus „Näljatooja“",
+    "pealkiri": "Täna on Bandcamp Friday",
     "tekst": [
-      "Eesti muusika voogedastusplatvormil <b>Fairmus</b> ilmus sel nädalal Synghuse album <b>„Näljatooja“</b>: seitse eestikeelset lugu, kus doom'i raskus kohtub elektroonika, elektrioreli ja tenorsaksofoniga.",
-      "Fairmusis jagatakse sinu tellimustasu ainult nende artistide vahel, keda sa päriselt kuulad. See on hea viis kohalikku muusikat toetada."
+      "Täna ei võta Bandcamp muusika ja merchi müügilt oma tavalist vahendustasu (digimüügilt 15 %, plaatidelt ja muult füüsiliselt kaubalt 10 %). Peale maksetasude jõuab kogu raha artistile ja plaadifirmale.",
+      "Pakkumine kehtib Eesti aja järgi reede kella 10-st laupäeva kella 10-ni. See on selle aasta viimane Bandcamp Friday, nii et kui mõni Eesti bändi plaat või särk on sul ammu ostunimekirjas olnud, on täna hea päev see ära osta."
     ],
-    "nupp": {
-      "tekst": "Kuula Fairmusis &rarr;",
-      "url": "https://fairmus.com/app/releases/yryg7yfkrztn7eadctcr44ceby3dx4p3uz9bjkzrl9ws",
-      "saatetekst": "Album on ka teistel platvormidel, lingid leiad lehelt <a href=\"https://synghus.band/\">synghus.band</a>."
-    }
+    "nupp": null
   },
   "en": {
-    "pealkiri": "New album on Fairmus: Synghus – “Näljatooja”",
+    "pealkiri": "Today is Bandcamp Friday",
     "tekst": [
-      "<b>“Näljatooja”</b> by Synghus came out this week on <b>Fairmus</b>, the Estonian music streaming platform: seven songs in Estonian where doom heaviness meets electronics, electric organ and tenor saxophone.",
-      "On Fairmus, your subscription is shared only among the artists you actually listen to. It's a good way to support local music."
+      "Today Bandcamp waives its usual cut on music and merch sales (15% on digital, 10% on records and other physical goods). Apart from payment processing fees, all the money goes to the artist and label.",
+      "It runs from 10:00 on Friday to 10:00 on Saturday, Estonian time. This is the last Bandcamp Friday of the year, so if an Estonian band's record or shirt has been on your list for a while, today is a good day to buy it."
     ],
-    "nupp": {
-      "tekst": "Listen on Fairmus &rarr;",
-      "url": "https://fairmus.com/app/releases/yryg7yfkrztn7eadctcr44ceby3dx4p3uz9bjkzrl9ws",
-      "saatetekst": "The album is on other platforms too, links at <a href=\"https://synghus.band/\">synghus.band</a>."
-    }
+    "nupp": null
   }
 }

@@ -351,6 +351,8 @@ def render_page(rows, ws, we, total_n, page_no, n_pages, logo_path, out_path,
     if kaas:
         row_start = COVER_START_Y
         _cover_hook(d, fonts, kaas, ws, we)
+        if TEADE:
+            _draw_teade(d, fonts, TEADE, COVER_HEAD_H - teade_height(d, fonts, TEADE))
     else:
         row_start = START_Y
         # pealkiri vaheldub nadalati -- ainus allikas common.nadala_pealkiri()
@@ -480,6 +482,58 @@ COVER_HEAD_H = 406                 # kaane tumeda osa korgus (tavaleht: HEAD_H)
 COVER_START_Y = COVER_HEAD_H + 20  # kaane ridade algus
 
 
+# ---- kaane teateriba (Silveri soov 04.12.2026: Bandcamp Friday kaanel) ----
+# data/kaane-teade.json: {aktiivne, kuni, pealkiri, tekst}. Aegub ise (kuni-kuupaev),
+# nagu uudiskirja intro-plokk. Riba tuleb kaane tumeda osa alla, kirjed nihkuvad allapoole.
+TEADE = None
+TEADE_PAD = 20
+
+
+def load_teade(repo):
+    p = os.path.join(repo, "data", "kaane-teade.json")
+    if not os.path.exists(p):
+        return None
+    try:
+        t = json.load(open(p, encoding="utf-8"))
+    except Exception as ex:
+        print(f"HOIATUS: {p} pole loetav ({ex}) -> kaane teadet ei tule.")
+        return None
+    if not t.get("aktiivne"):
+        return None
+    kuni = t.get("kuni")
+    if kuni and parse_d(kuni) < today_local():
+        print(f"MARKUS: kaane teade aegus {kuni} -> ei panda.")
+        return None
+    if not (t.get("pealkiri") or t.get("tekst")):
+        return None
+    return t
+
+
+def teade_lines(d, fonts, t):
+    return wrap(d, t.get("tekst") or "", fonts["venue"], W - 2 * MARGIN, 2) if t.get("tekst") else []
+
+
+def teade_height(d, fonts, t):
+    h = TEADE_PAD * 2
+    if t.get("pealkiri"):
+        h += 58
+    h += len(teade_lines(d, fonts, t)) * 32
+    return h
+
+
+def _draw_teade(d, fonts, t, y0):
+    bh = teade_height(d, fonts, t)
+    d.rectangle([0, y0, W, y0 + bh], fill=PAATINA)
+    y = y0 + TEADE_PAD
+    if t.get("pealkiri"):
+        gb = fonts["gword"].getbbox(t["pealkiri"])
+        d.text((MARGIN, y - gb[1]), t["pealkiri"], font=fonts["gword"], fill=PABER)
+        y += 58
+    for ln in teade_lines(d, fonts, t):
+        d.text((MARGIN, y), ln, font=fonts["venue"], fill=PABER)
+        y += 32
+
+
 def _rng_text(ws, we):
     if ws.month == we.month:
         return f"{ws.day}.–{we.day}. {KUUD_GEN[ws.month]}"
@@ -600,6 +654,13 @@ def main():
 
     fonts = load_fonts()
     d0 = ImageDraw.Draw(Image.new("RGB", (W, H), PABER))  # ainult mootmiseks
+    global TEADE, COVER_HEAD_H, COVER_START_Y
+    TEADE = load_teade(args.repo)
+    if TEADE:
+        th_ = teade_height(d0, fonts, TEADE)
+        COVER_HEAD_H += th_
+        COVER_START_Y += th_
+        print(f"MARKUS: kaane teade aktiivne (kuni {TEADE.get('kuni') or '-'}), +{th_}px")
     pages = paginate(d0, fonts, sel, start_first=COVER_START_Y)
 
     overflow = 0
