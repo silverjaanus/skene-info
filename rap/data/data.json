@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "entries": [
   {
    "d": "2026-10-09",
@@ -61,83 +61,6 @@
    "nb": "lisatud sweepis 04.12.2026. Kuupäev Bandcampi albumilehelt (released December 2, 2026).",
    "lisatud": "2026-12-04",
    "img": "pildid/paulojathebluelight.webp"
-  },
-  {
-   "d": "2026-12-04",
-   "t": "kontsert",
-   "n": "FOMO: Real Hip-Hop Is Back",
-   "b": [
-    "Shaggy (LV)",
-    "Bassofsky",
-    "Da Crew"
-   ],
-   "v": "Paavli Kultuurivabrik",
-   "c": "Tallinn",
-   "g": [
-    "räpp"
-   ],
-   "sn": "Rada7.ee FB events-tab",
-   "su": "https://www.facebook.com/rada7.ee/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1877428257035480/",
-   "a": "algus 23.00; hip-hop / rap / RnB klubiõhtu; 18+",
-   "pu": "https://gateme.com/Paavlikultuurivabrik-stellar/104574-fomo-real-hip-hop-is-back",
-   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (FOMO + Paavli) + GateMe piletileht.",
-   "lisatud": "2026-11-20",
-   "img": "pildid/fomorealhiphopisback.webp",
-   "vu": "https://www.kultuurivabrik.ee/"
-  },
-  {
-   "d": "2026-12-04",
-   "t": "klubi",
-   "n": "Taastusravila 3.0",
-   "a": "22.00–05.00, tasuta; Loodikud live kell 00.00",
-   "b": [
-    "Loodikud",
-    "Emaj6e Diskoh",
-    "Sänk",
-    "Loodikud DJ Krew",
-    "Condrad"
-   ],
-   "v": "Kivi baar",
-   "c": "Tartu",
-   "g": [
-    "räpp"
-   ],
-   "sn": "Kivi baar FB events-tab",
-   "su": "https://www.facebook.com/kivibaar/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/2201746170729629/",
-   "hind": {
-    "praegu": "tasuta",
-    "allikas": "FB event, 27.11.2026"
-   },
-   "nb": "lisatud sweepis 27.11.2026; FB event (Loodikud + Kivi baar); Loodikud = Tartu räpikollektiiv (rap-allikas sources.json-is), Eesti räppari peaesinetud pidu → rap",
-   "lisatud": "2026-11-27",
-   "img": "pildid/taastusravila30.webp",
-   "img_src": "fb:2201746170729629"
-  },
-  {
-   "d": "2026-12-04",
-   "t": "klubi",
-   "n": "Legendaarne Raadio 2 — sünnipäevapidu",
-   "a": "algus 21.00; Eesti esimese räpiraadio 2. sünnipäev raadio baaris",
-   "b": [],
-   "koosseis_tba": 1,
-   "v": "Legendaarne Raadio",
-   "c": "Tallinn",
-   "g": [
-    "räpp"
-   ],
-   "sn": "Rada7.ee FB events-tab",
-   "su": "https://www.facebook.com/rada7.ee/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/2592698091225071/",
-   "nb": "lisatud sweepis 04.12.2026; FB event (Legendaarne Raadio) + Mood (musicofourdesire) kava",
-   "lisatud": "2026-12-04",
-   "img": "pildid/legendaarneraadio2sunnipaevapidu.webp",
-   "img_src": "fb:2592698091225071",
-   "vu": "https://www.facebook.com/LegendaarneRaadio"
   },
   {
    "d": "2026-12-05",
