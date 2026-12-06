@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 757,
+ "count": 774,
  "entries": [
   {
    "sait": "www",
@@ -15392,6 +15392,29 @@
   },
   {
    "sait": "www",
+   "d": "2026-11-04",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Synghus — «Näljatooja»",
+   "a": "album, 7 eestikeelset lugu; eksperimentaalne doom / rituaalmetal (elektroonika, elektriorel, tenorsaksofon)",
+   "b": [
+    "Synghus"
+   ],
+   "g": [
+    "doom",
+    "metal"
+   ],
+   "sn": "Fairmus",
+   "su": "https://fairmus.com/app/releases/yryg7yfkrztn7eadctcr44ceby3dx4p3uz9bjkzrl9ws",
+   "on_": "synghus.band",
+   "ou": "https://synghus.band/",
+   "lisatud": "2026-11-05",
+   "nb": "Silveri soov 05.11.2026 (Silveri enda bänd; Silver töötab Fairmusis). Ilmumiskuupäev 04.11 Apple Musicu järgi; Fairmusi nädalakiri #45 (05.11) nimetab seda selle nädala uueks albumiks. Esile tõstetud uudiskirja intros (06.11) ja story's (07.11).",
+   "img": "https://www.skene.info/pildid/synghusnaljatooja.webp",
+   "esile_kuni": "2026-11-06"
+  },
+  {
+   "sait": "www",
    "d": "2026-11-05",
    "t": "kontsert",
    "n": "Dead Shape Figure (FI) + Surrogoat + Morbitech",
@@ -21012,6 +21035,478 @@
    "nb": "lisatud postkastijooksus 29.11.2026 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event ja Fienta piletileht (kuup?ev/kellaaeg Fienta j?rgi). Silt house ?rituse enda kirjeldusest. Maasikas on peavoolu-??klubi (Bomfunk MC's 20.11 j?i v?lja), aga v?lismaine house-artist l?heb sisse Fatboy Slim / Lane 8 / Jan Blomqvist pretsedendil.",
    "lisatud": "2026-11-29",
    "img": "https://klubi.skene.info/pildid/tubebergerdemaasikas.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Cosmic Cowboyz",
+   "a": "uksed 21.00, live 22.30; Eesti/Soome rokk-trio",
+   "b": [
+    "Cosmic Cowboyz"
+   ],
+   "v": "Kidrakuur",
+   "c": "Tallinn",
+   "g": [
+    "rock"
+   ],
+   "sn": "Kidrakuur FB events-tab",
+   "su": "https://www.facebook.com/KidrakuurKultuuriklubi/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1498310045519670/",
+   "hind": {
+    "praegu": "15 € (uksel, ainult sularaha)",
+    "allikas": "FB event, 27.11.2026"
+   },
+   "nb": "lisatud sweepis 27.11.2026; FB event (Kidrakuur + Cosmic Cowboyz Band)",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/cosmiccowboyz.webp",
+   "img_src": "fb:1498310045519670",
+   "vu": "https://kidrakuur.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Don Brass — «Borsch» albumi esitluspidu",
+   "a": "uksed 20.00, Don Brass live 21.00, seejärel DJ-set ja afterparty; Tallinna alternatiivrokkbändi debüütalbumi esitlus",
+   "b": [
+    "Don Brass"
+   ],
+   "v": "SAAR CULT",
+   "c": "Tallinn",
+   "g": [
+    "alt",
+    "punk",
+    "rock"
+   ],
+   "sn": "SAAR CULT FB events-tab",
+   "su": "https://www.facebook.com/saarcult/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1942223466742399/",
+   "pu": "https://fienta.com/et/don-brass-borsch-album-release-party",
+   "hind": {
+    "praegu": "eelmüük 10 €, kohapeal 15 €",
+    "allikas": "FB event, 27.11.2026"
+   },
+   "nb": "lisatud sweepis 27.11.2026; 2. allikas Fienta; žanr (alt-rokk, punk, ska) ürituse lehelt",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/donbrassborschalbumiesitluspidu.webp",
+   "vu": "https://www.facebook.com/saarcult"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Hingerahu + Infrapuna",
+   "a": "uksed 20.00, algus 21.30; Eesti rocki, pungi ja grunge’i õhtu (vanakooli hevi, doom, punk, grunge)",
+   "b": [
+    "Hingerahu",
+    "Infrapuna"
+   ],
+   "v": "BH Pub",
+   "c": "Tallinn",
+   "g": [
+    "heavy",
+    "doom",
+    "punk",
+    "rock"
+   ],
+   "sn": "BH Pub FB events-tab",
+   "su": "https://www.facebook.com/bh.pub.tallinn/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1190803453514225/",
+   "nb": "lisatud sweepis 27.11.2026; FB event (BH Pub + Hingerahu); 2. allikas Fienta rock-otsing | 04.12.2026 sweep: lisatud pu, hind",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/hingerahuinfrapuna.webp",
+   "img_src": "fb:1190803453514225",
+   "pu": "https://fienta.com/et/05-12-hingerahu-infrapuna-live-at-bh-pub",
+   "hind": {
+    "praegu": "10 €",
+    "allikas": "Fienta, 04.12.2026"
+   }
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "LOVEBUG @ Kivi baar",
+   "b": [
+    "Lovebug"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "techno",
+    "melodic",
+    "afro"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/822a2393-8a11-4e54-8499-67dd8337c7ac",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/986625057426809",
+   "a": "uksed 20.00, Lovebug 22.00?04.00; melodic house/techno, bass house, tech house, afro house",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ja FB event, kontrollitud 29.11.2026"
+   },
+   "nb": "lisatud postkastijooksus 29.11.2026 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event. ?anr ?rituse enda kirjeldusest (melodic house & techno, bass/tech/afro house).",
+   "lisatud": "2026-11-29"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Laine Live: Vaiko Eplik & Eliit",
+   "a": "kell 19.00; iga-aastane detsembrikontsert Uues Laines",
+   "b": [
+    "Vaiko Eplik",
+    "Eliit"
+   ],
+   "v": "Uus Laine",
+   "c": "Tallinn",
+   "g": [
+    "rock",
+    "alt",
+    "indie"
+   ],
+   "sn": "Uus Laine FB events-tab",
+   "su": "https://www.facebook.com/uuslaine/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/787445144463361/",
+   "pu": "https://fienta.com/et/o/17330",
+   "nb": "lisatud 30.10.2026 Silveri otsusega (sweepi ülevaatus). Silver: „läheb sisse“. Ürituse tekst nimetab seda „Eesti parimaks popmuusikaks“ — skoobiotsus on Silveri oma. Pilet Uue Laine Fienta korraldajalehel. | 04.12.2026 sweep: lisatud hind",
+   "lisatud": "2026-10-30",
+   "img": "https://www.skene.info/pildid/lainelivevaikoeplikeliit.webp",
+   "img_src": "fb:787445144463361",
+   "hind": {
+    "praegu": "20–35 €",
+    "allikas": "Fienta, 04.12.2026"
+   },
+   "vu": "https://uuslaine.com/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Legendide Õhtu: Propeller, Singer Vinger & Pretty Affair (FI)",
+   "a": "õhtujuht Vahur Kersna; Propeller (punk-rock), Singer Vinger (rock), Pretty Affair (Soome rock)",
+   "b": [
+    "Propeller",
+    "Singer Vinger",
+    "Pretty Affair (FI)"
+   ],
+   "v": "Linda rahvamaja",
+   "c": "mujal",
+   "linn": "Kobela",
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "sn": "Fienta avalik API (EE)",
+   "su": "https://fienta.com/legendide-ohtu-propeller-singer-vinger-pretty-affair-fi-ja-vahur-kersnalinda-rahvamajas",
+   "pu": "https://fienta.com/legendide-ohtu-propeller-singer-vinger-pretty-affair-fi-ja-vahur-kersnalinda-rahvamajas",
+   "hind": {
+    "praegu": "alates 23 €",
+    "allikas": "Fienta, kontrollitud 16.10.2026"
+   },
+   "lisatud": "2026-10-16",
+   "nb": "lisatud sweepis 16.10.2026. Fienta piletileht (piletimüüja-erand); žanr Fienta tekstist („Eesti punk-roki elav legend“, „rokkansambel“). ⚠ Piiripealne nostalgiaõhtu — kui peavoolu-telg, eemalda.",
+   "img": "https://www.skene.info/pildid/legendideohtupropellersingervingerprettyaffairfi.webp"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "PRODIGYBOYS «Moosekandid» albumi esitluskontsert",
+   "b": [
+    "PRODIGYBOYS"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "D3 kava",
+   "su": "https://www.d-3.ee/events/",
+   "on_": "D3",
+   "ou": "https://www.d-3.ee/events/prodigyboys-moosekandid-albumi-esitluskontsert/",
+   "a": "19.00–22.00 esitluskontsert (0+), 23.00–04.00 afterparty (18+)",
+   "pu": "https://gateme.com/et/D3Tallinn/104540-prodigyboys-moosekandid-albumi-esitluskontsert-i-d3-i-0512/",
+   "nb": "lisatud sweepi ülekontrollis 20.11.2026. Kaks allikat: D3 ürituseleht + GateMe. Seotud reliisikirje PRODIGYBOYS «MOOSEKANDID» (28.10).",
+   "lisatud": "2026-11-20",
+   "img": "https://rap.skene.info/pildid/prodigyboysmoosekandidalbumiesitluskontsert.webp",
+   "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "Paul Oja & Möls all night long @ Fonoteek",
+   "a": "DJ-d 23.00–04.00 (maja avatud 19.00), 20+; Eesti hip-hop-pidude veteranid, kava räpist hausini, R&B-st disconi",
+   "b": [
+    "Paul Oja",
+    "Möls"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/12127614-47b9-4a05-ade3-cac889266de5",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1125435070309985",
+   "pu": "https://gateme.com/fonoteek/104637-paul-oja-mols-0512-fonoteek/",
+   "hind": {
+    "praegu": "FB Going kuni 00:00 / terve öö 5 € / 7 €; tavapilet 10 €",
+    "allikas": "kluub.ee ürituse tekst, 03.12.2026"
+   },
+   "nb": "SILVERI OTSUS 03.12.2026 (vastus vestluses: „Paul Oja ja Möls läheb sisse“) — otsustuspunkt 2026-12-03-paul-oja-mols-fonoteek (a). Allikad: kluub.ee + FB event + GateMe.",
+   "lisatud": "2026-12-03",
+   "img": "https://rap.skene.info/pildid/paulojamolsallnightlongfonoteek.webp",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Provincial Beat I",
+   "a": "20.00–02.00; alternatiivmuusikapoe Provincial Beat uute ruumide avapidu. Kirikmäe (sünt-popp ja elektrooniline post-punk), Aare Ermus (luule helide taustal), Robert Linnard & Raffamaja (debüüt), Riia vinüüli-DJ-d Unkle Sampl3 & Unkle Rodion",
+   "b": [
+    "Kirikmäe",
+    "Aare Ermus",
+    "Robert Linnard & Raffamaja",
+    "Unkle Sampl3 & Unkle Rodion (LV)"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "linn": "Viljandi",
+   "g": [
+    "electronic"
+   ],
+   "sn": "Konservatoorium FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1137378655683585/",
+   "hind": {
+    "praegu": "uksel 5 € sularahas, 7 € kaardiga",
+    "allikas": "ürituse FB event, kontrollitud 20.11.2026"
+   },
+   "lisatud": "2026-11-20",
+   "nb": "Silveri otsus 20.11.2026 (meilivastus 4b): klubi saidile (sünt / elektrooniline), oid 2026-11-20-provincial-beat-viljandi. Kaks allikat: FB event (Provincial Beat + Konservatoorium; L 05.12 kl 20.00–02.00) + Konservatooriumi FB events-tab. Täiskoosseis ja hind ürituse kirjeldusest. Žanri nimetab leht ainult Kirikmäe kohta.",
+   "img": "https://klubi.skene.info/pildid/provincialbeati.webp",
+   "img_src": "fb:1137378655683585",
+   "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "ROCK TO RAVE",
+   "a": "„kontsert muutub klubiks“: live-raskemuusikast elektroonilise järelpeoni; uksed 20.00, 18+, mahutavus 150",
+   "b": [
+    "Aurora Astra",
+    "FNQ",
+    "Sheseva",
+    "Lana Dushe"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "sn": "Fienta",
+   "su": "https://fienta.com/et/rock-to-rave",
+   "pu": "https://fienta.com/et/rock-to-rave",
+   "hind": {
+    "praegu": "12 € early bird / 15 € / 20 € uksel",
+    "allikas": "Fienta tekst, kontrollitud 02.10.2026"
+   },
+   "lisatud": "2026-10-02",
+   "nb": "lisatud 02.10.2026 Silveri otsusega („jah“ — lisada mõlemale saidile, kuigi ainus allikas on Fienta piletileht; Mood ainult peegeldab Fientat). ⚠ MITMEŽANRI-ÜRITUS (REEGLID §1): kirje on teadlikult NII data/manual.json KUI klubi/data/manual.json failis — hoia n, d, pu mõlemas identsed. Kava Fienta tekstist: 20.30 Aurora Astra (progressiivne meloodiline metal, live), 21.30 FNQ (industriaalrokk + live-elektroonika), 22.30 Sheseva (tume techno-kabaree), 22.45 Lana Dushe (techno/industriaal-rave). FB eventi ei leidnud → ou tühi; järgmises sweepis otsi.",
+   "g": [
+    "metal",
+    "industrial",
+    "electro"
+   ],
+   "img": "https://www.skene.info/pildid/rocktorave.webp",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "ROCK TO RAVE",
+   "a": "„kontsert muutub klubiks“: live-raskemuusikast elektroonilise järelpeoni; uksed 20.00, 18+, mahutavus 150",
+   "b": [
+    "Aurora Astra",
+    "FNQ",
+    "Sheseva",
+    "Lana Dushe"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "sn": "Fienta",
+   "su": "https://fienta.com/et/rock-to-rave",
+   "pu": "https://fienta.com/et/rock-to-rave",
+   "hind": {
+    "praegu": "12 € early bird / 15 € / 20 € uksel",
+    "allikas": "Fienta tekst, kontrollitud 02.10.2026"
+   },
+   "lisatud": "2026-10-02",
+   "nb": "lisatud 02.10.2026 Silveri otsusega („jah“ — lisada mõlemale saidile, kuigi ainus allikas on Fienta piletileht; Mood ainult peegeldab Fientat). ⚠ MITMEŽANRI-ÜRITUS (REEGLID §1): kirje on teadlikult NII data/manual.json KUI klubi/data/manual.json failis — hoia n, d, pu mõlemas identsed. Kava Fienta tekstist: 20.30 Aurora Astra (progressiivne meloodiline metal, live), 21.30 FNQ (industriaalrokk + live-elektroonika), 22.30 Sheseva (tume techno-kabaree), 22.45 Lana Dushe (techno/industriaal-rave). FB eventi ei leidnud → ou tühi; järgmises sweepis otsi.",
+   "g": [
+    "techno",
+    "industrial"
+   ],
+   "img": "https://klubi.skene.info/pildid/rocktorave.webp",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Rapla Karge Pakane 2026",
+   "a": "uksed 19.00, kava 20.00–00.00; Wasted Events, Wasteland Six esitleb plaati «The Toxic Birth»",
+   "b": [
+    "Veriora Raudvara",
+    "Rakulka",
+    "Theoretik",
+    "Wasteland Six"
+   ],
+   "v": "Rapla Kultuurikeskus",
+   "c": "mujal",
+   "linn": "Rapla",
+   "g": [
+    "thrash",
+    "metal",
+    "heavy",
+    "punk"
+   ],
+   "sn": "Fienta (metal-otsing)",
+   "su": "https://fienta.com/et/rapla-karge-pakane-2026",
+   "pu": "https://fienta.com/et/rapla-karge-pakane-2026",
+   "hind": {
+    "praegu": "10 € (tavapilet ja kohapeal)",
+    "mark": "eelmüük 8 € kuni 20.11",
+    "allikas": "Fienta, 27.11.2026"
+   },
+   "nb": "lisatud sweepis 27.11.2026; piletimüüja leht annab kuupäeva, koha, koosseisu ja žanrid (REEGLID §3 erand)",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/raplakargepakane2026.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Sibyl Vane LIVE @ Pubi Juudas",
+   "a": "algus 21.00",
+   "b": [
+    "Sibyl Vane"
+   ],
+   "v": "Pubi Juudas",
+   "c": "mujal",
+   "linn": "Tõrva",
+   "g": [
+    "rock",
+    "alt"
+   ],
+   "sn": "Pubi Juudas FB",
+   "su": "https://www.facebook.com/pubijuudas/events?locale=et_EE",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2860307484338732/",
+   "lisatud": "2026-09-04",
+   "nb": "leitud sweepis 04.09.2026. Kaks allikat: Pubi Juuda FB events-tab (venue) + FB event, mille korraldaja on band ise (Sibyl Vane band, EST). Pilet avaldamata. | 02.10.2026 järelkontroll (samm 2b): FB eventist pilet Piletitaskus, eelmüük 20 € / uksel 25 €.",
+   "pu": "https://www.piletitasku.ee/et/event/10344",
+   "hind": {
+    "praegu": "20 € eelmüük / 25 € uksel",
+    "allikas": "FB event, kontrollitud 02.10.2026"
+   },
+   "img": "https://www.skene.info/pildid/sibylvanelivepubijuudas.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Tallinn Indie Shuffle: Around The Sun, Blix, Beid, Muster",
+   "b": [
+    "Muster",
+    "Beid",
+    "Around The Sun",
+    "Blix"
+   ],
+   "v": "Privé Live Club",
+   "c": "Tallinn",
+   "g": [
+    "indie",
+    "rock",
+    "alt"
+   ],
+   "sn": "Privé Live Club FB events-tab",
+   "su": "https://www.facebook.com/clubprive/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1772952327294205/",
+   "a": "uksed 19.00; Muster 20.00 (pop rock), Beid 21.00 (rap rock), Around The Sun 22.00 (indie rock), Blix 23.20 (pop); 17+",
+   "pu": "https://fienta.com/213746",
+   "hind": {
+    "praegu": "5 €",
+    "mark": "early bird",
+    "allikas": "FB event, kontrollitud 20.11.2026"
+   },
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Fienta (q=rock otsing).",
+   "lisatud": "2026-11-20",
+   "img": "https://www.skene.info/pildid/tallinnindieshufflearoundthesunblixbeidmuster.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "Trip Hop Night w/ DJ Bandit @ Terminal",
+   "a": "21.00–01.00; terve õhtu Bristoli trip-hop ja downtempo (DJ Bandit)",
+   "b": [
+    "DJ Bandit"
+   ],
+   "v": "Terminal Records&Bar",
+   "c": "Tallinn",
+   "g": [
+    "breaks",
+    "ambient"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/dd2cbcf7-551b-4e47-be38-d7be044fb92e",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1145039668392770",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ürituse tekst, 03.12.2026"
+   },
+   "nb": "SILVERI OTSUS 03.12.2026 (vastus vestluses: „Trip-Hop Night läheb sisse“) — otsustuspunkt 2026-12-03-trip-hop-night-terminal (a): trip-hop/downtempo kuulub klubi skoopi. Sildid breaks + ambient on lähimad olemasolevad (trip-hop sildi puudumisel).",
+   "lisatud": "2026-12-03",
+   "img": "https://klubi.skene.info/pildid/triphopnightwdjbanditterminal.webp",
+   "img_src": "fb:1145039668392770"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "ajuokse shoegaze(-ish) jõuluöö",
+   "a": "21.00–00.00; maa-aluse kunstilaada järelhäng Aparaaditehase jõululaupäeval",
+   "b": [
+    "Buzhold",
+    "Akusakura"
+   ],
+   "v": "KETT galerii ja pood",
+   "c": "Tartu",
+   "g": [
+    "shoegaze",
+    "post",
+    "alt"
+   ],
+   "sn": "Fienta (rock-otsing)",
+   "su": "https://fienta.com/et/ajuokse-shoegaze-ish-jouluoo",
+   "pu": "https://fienta.com/et/ajuokse-shoegaze-ish-jouluoo",
+   "nb": "lisatud sweepis 27.11.2026; piletimüüja leht (REEGLID §3 erand); žanrid (grunge/shoegaze/post-rock, post-punk/noise) lehelt",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/ajuokseshoegazeishjouluoo.webp"
   }
  ]
 }

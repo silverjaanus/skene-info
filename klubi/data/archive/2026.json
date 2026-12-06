@@ -8187,6 +8187,120 @@
    "lisatud": "2026-12-04",
    "img": "pildid/rulersofthedeepfonoteek.webp",
    "vu": "https://fonoteek.ee/"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "ROCK TO RAVE",
+   "a": "„kontsert muutub klubiks“: live-raskemuusikast elektroonilise järelpeoni; uksed 20.00, 18+, mahutavus 150",
+   "b": [
+    "Aurora Astra",
+    "FNQ",
+    "Sheseva",
+    "Lana Dushe"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "sn": "Fienta",
+   "su": "https://fienta.com/et/rock-to-rave",
+   "pu": "https://fienta.com/et/rock-to-rave",
+   "hind": {
+    "praegu": "12 € early bird / 15 € / 20 € uksel",
+    "allikas": "Fienta tekst, kontrollitud 02.10.2026"
+   },
+   "lisatud": "2026-10-02",
+   "nb": "lisatud 02.10.2026 Silveri otsusega („jah“ — lisada mõlemale saidile, kuigi ainus allikas on Fienta piletileht; Mood ainult peegeldab Fientat). ⚠ MITMEŽANRI-ÜRITUS (REEGLID §1): kirje on teadlikult NII data/manual.json KUI klubi/data/manual.json failis — hoia n, d, pu mõlemas identsed. Kava Fienta tekstist: 20.30 Aurora Astra (progressiivne meloodiline metal, live), 21.30 FNQ (industriaalrokk + live-elektroonika), 22.30 Sheseva (tume techno-kabaree), 22.45 Lana Dushe (techno/industriaal-rave). FB eventi ei leidnud → ou tühi; järgmises sweepis otsi.",
+   "g": [
+    "techno",
+    "industrial"
+   ],
+   "img": "pildid/rocktorave.webp",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "kontsert",
+   "n": "Provincial Beat I",
+   "a": "20.00–02.00; alternatiivmuusikapoe Provincial Beat uute ruumide avapidu. Kirikmäe (sünt-popp ja elektrooniline post-punk), Aare Ermus (luule helide taustal), Robert Linnard & Raffamaja (debüüt), Riia vinüüli-DJ-d Unkle Sampl3 & Unkle Rodion",
+   "b": [
+    "Kirikmäe",
+    "Aare Ermus",
+    "Robert Linnard & Raffamaja",
+    "Unkle Sampl3 & Unkle Rodion (LV)"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "linn": "Viljandi",
+   "g": [
+    "electronic"
+   ],
+   "sn": "Konservatoorium FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1137378655683585/",
+   "hind": {
+    "praegu": "uksel 5 € sularahas, 7 € kaardiga",
+    "allikas": "ürituse FB event, kontrollitud 20.11.2026"
+   },
+   "lisatud": "2026-11-20",
+   "nb": "Silveri otsus 20.11.2026 (meilivastus 4b): klubi saidile (sünt / elektrooniline), oid 2026-11-20-provincial-beat-viljandi. Kaks allikat: FB event (Provincial Beat + Konservatoorium; L 05.12 kl 20.00–02.00) + Konservatooriumi FB events-tab. Täiskoosseis ja hind ürituse kirjeldusest. Žanri nimetab leht ainult Kirikmäe kohta.",
+   "img": "pildid/provincialbeati.webp",
+   "img_src": "fb:1137378655683585",
+   "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "LOVEBUG @ Kivi baar",
+   "b": [
+    "Lovebug"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "techno",
+    "melodic",
+    "afro"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/822a2393-8a11-4e54-8499-67dd8337c7ac",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/986625057426809",
+   "a": "uksed 20.00, Lovebug 22.00?04.00; melodic house/techno, bass house, tech house, afro house",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ja FB event, kontrollitud 29.11.2026"
+   },
+   "nb": "lisatud postkastijooksus 29.11.2026 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event. ?anr ?rituse enda kirjeldusest (melodic house & techno, bass/tech/afro house).",
+   "lisatud": "2026-11-29"
+  },
+  {
+   "d": "2026-12-05",
+   "t": "klubi",
+   "n": "Trip Hop Night w/ DJ Bandit @ Terminal",
+   "a": "21.00–01.00; terve õhtu Bristoli trip-hop ja downtempo (DJ Bandit)",
+   "b": [
+    "DJ Bandit"
+   ],
+   "v": "Terminal Records&Bar",
+   "c": "Tallinn",
+   "g": [
+    "breaks",
+    "ambient"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/dd2cbcf7-551b-4e47-be38-d7be044fb92e",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1145039668392770",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ürituse tekst, 03.12.2026"
+   },
+   "nb": "SILVERI OTSUS 03.12.2026 (vastus vestluses: „Trip-Hop Night läheb sisse“) — otsustuspunkt 2026-12-03-trip-hop-night-terminal (a): trip-hop/downtempo kuulub klubi skoopi. Sildid breaks + ambient on lähimad olemasolevad (trip-hop sildi puudumisel).",
+   "lisatud": "2026-12-03",
+   "img": "pildid/triphopnightwdjbanditterminal.webp",
+   "img_src": "fb:1145039668392770"
   }
  ]
 }
