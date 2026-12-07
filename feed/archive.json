@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 774,
+ "count": 778,
  "entries": [
   {
    "sait": "www",
@@ -13406,6 +13406,28 @@
   },
   {
    "sait": "www",
+   "d": "2026-10-18",
+   "t": "reliis",
+   "rel": 1,
+   "n": "The Living Dead — «The Sacred and the Profane: Satanism's Rebellion Against Christian Faith»",
+   "a": "album, 6 lugu; black metal / DSBM",
+   "b": [
+    "The Living Dead"
+   ],
+   "g": [
+    "black",
+    "metal"
+   ],
+   "sn": "Bandcamp discover (Eesti)",
+   "su": "https://bandcamp.com/discover/estonia?tags=black-metal&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://thelivingdead2.bandcamp.com/album/the-sacred-and-the-profane-satanism-s-rebellion-against-christian-faith-tsatp",
+   "nb": "lisatud sweepis 06.11.2026; Bandcamp: released October 18, 2026; asukoht Estonia",
+   "lisatud": "2026-11-06",
+   "img": "https://www.skene.info/pildid/thelivingdeadthesacredandtheprofanesatanismsrebellionagainstchristianfaith.webp"
+  },
+  {
+   "sait": "www",
    "d": "2026-10-20",
    "t": "reliis",
    "rel": 1,
@@ -14368,6 +14390,29 @@
    "nb": "lisatud 02.08.2026 Silveri otsusel. Tallinna kuupäev tuli välja alles bändi enda tuurikalendrist — sweep nägi ainult Tartu oma. Žanr indie-pop/rock, piiripealne, Silver otsustas 'läheb'.",
    "img": "https://www.skene.info/pildid/suddenlightslv.webp",
    "vu": "https://tallinn.fotografiska.com/et"
+  },
+  {
+   "sait": "www",
+   "d": "2026-10-29",
+   "t": "reliis",
+   "rel": 1,
+   "n": "The 9:52 — «Long Division»",
+   "a": "album, 13 lugu; alt / pop-rock / punk rock (Tallinn)",
+   "b": [
+    "The 9:52"
+   ],
+   "g": [
+    "alt",
+    "rock",
+    "punk"
+   ],
+   "sn": "Bandcamp discover (Eesti)",
+   "su": "https://bandcamp.com/discover/estonia?tags=rock&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://952music952.bandcamp.com/album/long-division",
+   "nb": "lisatud sweepis 06.11.2026; Bandcamp: released October 29, 2026",
+   "lisatud": "2026-11-06",
+   "img": "https://www.skene.info/pildid/the952longdivision.webp"
   },
   {
    "sait": "klubi",
@@ -16164,6 +16209,28 @@
    "ou": "https://www.facebook.com/events/2283695502469248/",
    "on_": "Facebook event",
    "vu": "https://www.tapper.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-06",
+   "t": "reliis",
+   "rel": 1,
+   "n": "dream1x — «Freedom / Aerospring»",
+   "a": "2-looline singel/EP",
+   "b": [
+    "dream1x"
+   ],
+   "g": [
+    "house",
+    "garage"
+   ],
+   "sn": "Bandcamp discover (Eesti)",
+   "su": "https://bandcamp.com/discover/estonia?tags=house&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://dream1x.bandcamp.com/album/freedom-aerospring-2",
+   "nb": "lisatud sweepis 06.11.2026; Bandcamp: released November 6, 2026; sildid deep house, minimal house, garage, ukg",
+   "lisatud": "2026-11-06",
+   "img": "https://klubi.skene.info/pildid/dream1xfreedomaerospring.webp"
   },
   {
    "sait": "www",
@@ -21507,6 +21574,30 @@
    "nb": "lisatud sweepis 27.11.2026; piletimüüja leht (REEGLID §3 erand); žanrid (grunge/shoegaze/post-rock, post-punk/noise) lehelt",
    "lisatud": "2026-11-27",
    "img": "https://www.skene.info/pildid/ajuokseshoegazeishjouluoo.webp"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-06",
+   "t": "kontsert",
+   "n": "EiK | elav muusika & luulekogu esitlus",
+   "b": [
+    "EiK"
+   ],
+   "v": "Von Krahl",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Rada7.ee FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/4539907379620619/",
+   "a": "20.00–22.00; bändiga, luulekogu „mis edasi, see alles selgineb“ esitlus",
+   "pu": "https://piletikeskus.ee/et/e/iff52a",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Piletikeskus; Bandsintown liigitab hip-hopiks; EiK on räpisaidil ka varem (EiK LIVE 26.09).",
+   "lisatud": "2026-11-20",
+   "img": "https://rap.skene.info/pildid/eikelavmuusikaluulekoguesitlus.webp",
+   "vu": "https://vonkrahl.ee/"
   }
  ]
 }

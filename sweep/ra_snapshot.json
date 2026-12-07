@@ -1,12 +1,12 @@
 {
- "tommatud": "2026-12-06",
+ "tommatud": "2026-12-07",
  "aken": {
-  "algus": "2026-12-06",
-  "lopp": "2027-02-04"
+  "algus": "2026-12-07",
+  "lopp": "2027-02-05"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 17,
+ "kirjeid": 18,
  "kirjed": [
   {
    "d": "2026-12-10",
@@ -141,6 +141,21 @@
     "Club"
    ],
    "url": "https://ra.co/events/2601882",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-12",
+   "n": "ÖÖTjuunINg",
+   "algus": "2026-12-12T23:00:00.000",
+   "v": "Fonoteek",
+   "ala": "Tallinn",
+   "b": [
+    "QBA"
+   ],
+   "g": [
+    "Drum & Bass"
+   ],
+   "url": "https://ra.co/events/2602591",
    "pilet": false
   },
   {
