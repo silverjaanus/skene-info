@@ -1,1 +1,25 @@
-[]
+[
+ {
+  "oid": "2026-12-09-splash-4th-bday-studio",
+  "kysimus": "SPLASH! 4TH B-DAY at Studio — L 19.12.2026 kl 23.00–04.00, Studio (Sauna 1), Tallinn, 7–20 € (naistele FB Going alusel kuni 00.00 tasuta). Studio oma hip-hop-klubiõhtute sari, 4. sünnipäev; puldis KALAMEES, BELOFF ja TRAPM (Eesti räppar), kluub.ee žanrisildid Hip-Hop + Pop. Kas lisame rap-saidile?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa rap-saidile sildiga hiphop (Eesti hip-hop-klubiõhtu, TRAPM koosseisus; rämmar jõulud D3 18.12 pretsedent)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (Studio peavoolu-klubiõhtu, hip-hop/pop segamini; sources.json Studio märge: skoobis ainult house/techno lavad)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-14",
+  "lingid": [
+   "https://www.kluub.ee/et/events/tallinn/17648aab-d8a3-4be9-9c72-616e59aeda26",
+   "https://www.facebook.com/events/1442279751039027",
+   "https://gateme.com/studio/104609-splash-4th-b-day-at-studio-1912/"
+  ],
+  "kontekst": "Allikas: kluub.ee Tallinn (samm 2c, 09.12.2026 kell 17). Kaks allikat olemas (kluub.ee + FB event + GateMe piletileht). Žanr: kluub.ee sildid Hip-Hop/Pop; ürituse tekst nimetab DJ-d KALAMEES ja BELOFF ning räppari TRAPM ('hiilib Eesti räpiedetabelites'). Piiripealne: hip-hop baasžanr sobiks rap-saidile, aga tegu on peavoolu-klubi Studio enda sarjaga ja silt Pop viitab segakavale (REEGLID §1 peavoolu-filter). Rap-saidil seni ühtegi Studio õhtut pole. Vaikeotsus b (välja) rakendub 14.12.",
+  "lisatud": "2026-12-09"
+ }
+]
