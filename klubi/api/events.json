@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 181,
+ "count": 184,
  "entries": [
   {
    "sait": "rap",
@@ -2027,6 +2027,30 @@
    "vu": "https://www.klubitempel.ee/"
   },
   {
+   "sait": "rap",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Legendaarne Live: VK «Tiiser» albumiesitlus",
+   "a": "20.00–23.00; VK teise täispika albumi „Tiiser“ esitlus",
+   "b": [
+    "VK"
+   ],
+   "v": "Legendaarne Raadio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Legendaarne Raadio FB events-tab",
+   "su": "https://www.facebook.com/LegendaarneRaadio/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1912243573242552/",
+   "pu": "https://fienta.com/et/vk-tiiser",
+   "nb": "lisatud 11.12.2026 Silveri otsusega 1a (otsus 2026-12-11-vk-tiiser-legendaarne). FB event (Legendaarne Raadio + Kalev Villem) + Fienta.",
+   "lisatud": "2026-12-11",
+   "img": "https://rap.skene.info/pildid/legendaarnelivevktiiseralbumiesitlus.webp",
+   "vu": "https://www.facebook.com/LegendaarneRaadio"
+  },
+  {
    "sait": "www",
    "d": "2026-12-18",
    "t": "kontsert",
@@ -2575,6 +2599,35 @@
    "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
    "img": "https://www.skene.info/pildid/metalsaturdayyomilvinnerspell.webp",
    "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "SPLASH! 4TH B-DAY at Studio",
+   "a": "23.00–04.00; Studio hip-hop-klubiõhtute sarja 4. sünnipäev",
+   "b": [
+    "KALAMEES",
+    "BELOFF",
+    "TRAPM"
+   ],
+   "v": "Studio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "kluub.ee Tallinn",
+   "su": "https://www.kluub.ee/et/events/tallinn/17648aab-d8a3-4be9-9c72-616e59aeda26",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1442279751039027",
+   "pu": "https://gateme.com/studio/104609-splash-4th-b-day-at-studio-1912/",
+   "hind": {
+    "praegu": "7–20 € (naistele FB Going alusel kuni 00.00 tasuta)",
+    "allikas": "kluub.ee / GateMe, 09.12.2026"
+   },
+   "nb": "lisatud 11.12.2026 Silveri otsusega 3a (otsus 2026-12-09-splash-4th-bday-studio). kluub.ee + FB event + GateMe.",
+   "lisatud": "2026-12-11",
+   "img": "https://rap.skene.info/pildid/splash4thbdayatstudio.webp"
   },
   {
    "sait": "klubi",
@@ -4717,6 +4770,31 @@
    "ou": "https://www.summer-breeze.de/en/",
    "nb": "lisatud 17.08.2026: kuupäev 18.–21.08.2027 ametlikult lehelt + Nuclear Blasti uudis; välisfestival → teadlik headliner-valik",
    "img": "https://www.skene.info/pildid/summerbreeze2027.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2027-08-29",
+   "t": "kontsert",
+   "n": "Sounds Good Tartu: Nick Cave with Colin Greenwood",
+   "a": "algus 20.30",
+   "b": [
+    "Nick Cave",
+    "Colin Greenwood"
+   ],
+   "v": "Tartu Lauluväljak",
+   "c": "Tartu",
+   "g": [
+    "alt",
+    "rock"
+   ],
+   "sn": "L Tips Agency Estonia FB events-tab",
+   "su": "https://www.facebook.com/events/2107474519909037/",
+   "on_": "Piletilevi",
+   "ou": "https://www.piletilevi.ee/piletid/J62I3UZTES/sounds-good-tartu-nick-cave-with-colin-greenwood",
+   "pu": "https://www.piletilevi.ee/piletid/J62I3UZTES/sounds-good-tartu-nick-cave-with-colin-greenwood",
+   "nb": "lisatud 11.12.2026 Silveri otsusega 2a (otsus 2026-12-11-nick-cave-sounds-good-tartu). FB event (L Tips Agency) + Piletilevi.",
+   "lisatud": "2026-12-11",
+   "img": "https://www.skene.info/pildid/soundsgoodtartunickcavewithcolingreenwood.webp"
   },
   {
    "sait": "klubi",
