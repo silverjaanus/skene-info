@@ -4008,5 +4008,46 @@
   "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released December 8, 2026).",
   "lisatud": "2026-12-11",
   "img": "pildid/maikajuly.webp"
+ },
+ {
+  "d": "2026-12-19",
+  "t": "kontsert",
+  "n": "Metal Saturday: YOMI (LV) + INNERSPELL",
+  "b": [
+   "YOMI (LV)",
+   "INNERSPELL"
+  ],
+  "v": "The Krypt",
+  "c": "Tallinn",
+  "g": [
+   "metal"
+  ],
+  "sn": "thekrypt.ee",
+  "su": "https://www.thekrypt.ee/event/%f0%9d%91%b4%f0%9d%92%86%f0%9d%92%95%f0%9d%92%82%f0%9d%92%8d-%f0%9d%91%ba%f0%9d%92%82%f0%9d%92%95%f0%9d%92%96%f0%9d%92%93%f0%9d%92%85%f0%9d%92%82%f0%9d%92%9a-yomi-lv-innerspell/",
+  "ou": "https://www.facebook.com/events/1619036785941201/",
+  "on_": "Facebook event",
+  "pu": "https://fienta.com/yomi-innerspell-thekrypt",
+  "lisatud": "2026-12-11",
+  "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
+  "img": "pildid/metalsaturdayyomilvinnerspell.webp"
+ },
+ {
+  "d": "2026-12-20",
+  "t": "kontsert",
+  "n": "Dark Christmas Market",
+  "b": [],
+  "v": "The Krypt",
+  "c": "Tallinn",
+  "g": [
+   "metal"
+  ],
+  "sn": "thekrypt.ee",
+  "su": "https://www.thekrypt.ee/event/dark-christmas-market/",
+  "ou": "https://www.facebook.com/events/1112579141396257/",
+  "on_": "Facebook event",
+  "pu": "https://fienta.com/dark-christmas-market-thekrypt",
+  "lisatud": "2026-12-11",
+  "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
+  "img": "pildid/darkchristmasmarket.webp"
  }
 ]
