@@ -100,6 +100,12 @@
         "britannique"
       ]
     },
+    "35maffia": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "360 residendid": {
       "checked": "2026-09-25",
       "domain": "rap",
@@ -321,6 +327,16 @@
         "swedish",
         "female vocalists",
         "pop rock"
+      ]
+    },
+    "ARGY": {
+      "checked": "2026-12-11",
+      "domain": "klubi",
+      "src": "musicbrainz",
+      "tags": [
+        "tech house",
+        "minimal house",
+        "melodic techno"
       ]
     },
     "ARTM": {
@@ -734,6 +750,12 @@
         "psychedelic rock"
       ]
     },
+    "Amanda Mussi": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Amon Amarth": {
       "checked": "2026-07-13",
       "domain": "www",
@@ -1094,6 +1116,12 @@
         "estonian estonia",
         "estonia"
       ]
+    },
+    "Art Imitation": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
     },
     "Art imitation": {
       "checked": "2026-09-09",
@@ -1630,6 +1658,12 @@
       "src": "none",
       "tags": []
     },
+    "Billy Idol": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Birddy": {
       "checked": "2026-10-16",
       "domain": "unknown",
@@ -1798,6 +1832,12 @@
         "country rock",
         "southern rock"
       ]
+    },
+    "Bondi": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
     },
     "Boomphunkz": {
       "checked": "2026-10-02",
@@ -3232,6 +3272,12 @@
         "alternative-rock"
       ]
     },
+    "Deep Purple": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Def Leppard": {
       "checked": "2026-07-13",
       "domain": "www",
@@ -4552,6 +4598,12 @@
         "ambient"
       ]
     },
+    "Funk Embassy": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Funkomatik": {
       "checked": "2026-08-28",
       "domain": "unknown",
@@ -4598,6 +4650,14 @@
       "src": "lastfm",
       "tags": [
         "electronic"
+      ]
+    },
+    "GUDIT ZAVOD": {
+      "checked": "2026-12-11",
+      "domain": "www",
+      "src": "musicbrainz",
+      "tags": [
+        "industrial metal"
       ]
     },
     "Galaktlan": {
@@ -4704,6 +4764,12 @@
     },
     "Glitch Korts": {
       "checked": "2026-08-28",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
+    "Glitch Korts x Tuulikki Bartosik": {
+      "checked": "2026-12-11",
       "domain": "unknown",
       "src": "none",
       "tags": []
@@ -5345,6 +5411,12 @@
       "src": "none",
       "tags": []
     },
+    "Hereesia": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Heta Bilaletdin": {
       "checked": "2026-08-17",
       "domain": "klubi",
@@ -5736,6 +5808,19 @@
       "src": "lastfm",
       "tags": [
         "death metal"
+      ]
+    },
+    "In Slaughter Natives": {
+      "checked": "2026-12-11",
+      "domain": "klubi",
+      "src": "musicbrainz",
+      "tags": [
+        "industrial",
+        "electro-industrial",
+        "dark ambient",
+        "martial industrial",
+        "ritual ambient",
+        "death industrial"
       ]
     },
     "Indemon": {
@@ -6233,6 +6318,12 @@
     },
     "KAD VISS BEIDZAS": {
       "checked": "2026-07-19",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
+    "KARJAKOER": {
+      "checked": "2026-12-11",
       "domain": "unknown",
       "src": "none",
       "tags": []
@@ -7244,6 +7335,12 @@
         "spotify"
       ]
     },
+    "Kännukas": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Käptör": {
       "checked": "2026-11-06",
       "domain": "unknown",
@@ -7264,6 +7361,12 @@
     },
     "Kättemaksucvntor": {
       "checked": "2026-07-13",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
+    "Käärkäsi": {
+      "checked": "2026-12-11",
       "domain": "unknown",
       "src": "none",
       "tags": []
@@ -7972,6 +8075,12 @@
         "electronic"
       ]
     },
+    "Löukii": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "MAD": {
       "checked": "2026-08-21",
       "domain": "unclear",
@@ -8085,6 +8194,12 @@
         "electronic"
       ]
     },
+    "MERI": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "MERIMELL": {
       "checked": "2026-09-25",
       "domain": "klubi",
@@ -8095,11 +8210,32 @@
         "acid"
       ]
     },
+    "METRO_0": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "MHKL": {
       "checked": "2026-09-09",
       "domain": "unknown",
       "src": "none",
       "tags": []
+    },
+    "MIA": {
+      "checked": "2026-12-11",
+      "domain": "klubi",
+      "src": "musicbrainz",
+      "tags": [
+        "electronic",
+        "pop",
+        "dance",
+        "hip-hop",
+        "experimental",
+        "british",
+        "idm",
+        "hip hop"
+      ]
     },
     "MINERVA": {
       "checked": "2026-07-28",
@@ -8122,6 +8258,18 @@
         "anime",
         "super robot"
       ]
+    },
+    "MODULSHTEIN": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
+    "MUUDU": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
     },
     "MVP": {
       "checked": "2026-10-30",
@@ -8494,6 +8642,12 @@
       "src": "none",
       "tags": []
     },
+    "Marta Püssa": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Marti Tärn": {
       "checked": "2026-11-06",
       "domain": "unknown",
@@ -8525,6 +8679,12 @@
         "estonian",
         "psyprog"
       ]
+    },
+    "Martin Jõela": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
     },
     "Martin Mänd": {
       "checked": "2026-11-27",
@@ -9014,6 +9174,12 @@
         "jungle"
       ]
     },
+    "Milpak": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Mindswitch": {
       "checked": "2026-08-22",
       "domain": "unclear",
@@ -9088,6 +9254,12 @@
       "tags": [
         "southern rock"
       ]
+    },
+    "Modulshtein": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
     },
     "Molbo": {
       "checked": "2026-07-13",
@@ -9711,6 +9883,12 @@
     },
     "Norty": {
       "checked": "2026-10-02",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
+    "Nosheim": {
+      "checked": "2026-12-11",
       "domain": "unknown",
       "src": "none",
       "tags": []
@@ -12404,6 +12582,12 @@
         "singer songwriter"
       ]
     },
+    "Silverstein": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Silvia Kastel": {
       "checked": "2026-10-09",
       "domain": "klubi",
@@ -12842,6 +13026,12 @@
       "src": "none",
       "tags": []
     },
+    "Stenisluv": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Stepdog": {
       "checked": "2026-07-28",
       "domain": "unknown",
@@ -12909,6 +13099,12 @@
     },
     "Studios": {
       "checked": "2026-10-23",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
+    "Stunfisk": {
+      "checked": "2026-12-11",
       "domain": "unknown",
       "src": "none",
       "tags": []
@@ -13054,6 +13250,12 @@
     },
     "Sunkiller": {
       "checked": "2026-09-09",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
+    "Sunn O)))": {
+      "checked": "2026-12-11",
       "domain": "unknown",
       "src": "none",
       "tags": []
@@ -13420,6 +13622,12 @@
         "estonian"
       ]
     },
+    "Taavi Tulev": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
+    },
     "Tabloited": {
       "checked": "2026-09-25",
       "domain": "www",
@@ -13653,6 +13861,12 @@
         "eesti",
         "estonian punk"
       ]
+    },
+    "The Biiliks": {
+      "checked": "2026-12-11",
+      "domain": "unknown",
+      "src": "none",
+      "tags": []
     },
     "The Boondocks": {
       "checked": "2026-07-28",
@@ -15133,6 +15347,15 @@
       "src": "none",
       "tags": []
     },
+    "Will": {
+      "checked": "2026-12-11",
+      "domain": "unclear",
+      "src": "musicbrainz",
+      "tags": [
+        "levenslied",
+        "singer-songwriter"
+      ]
+    },
     "Will Hofbauer": {
       "checked": "2026-10-23",
       "domain": "klubi",
@@ -15772,6 +15995,17 @@
         "breakcore"
       ]
     },
+    "drug": {
+      "checked": "2026-12-11",
+      "domain": "www",
+      "src": "musicbrainz",
+      "tags": [
+        "alternative rock",
+        "punk",
+        "hardcore punk",
+        "post-hardcore"
+      ]
+    },
     "dšihhingo": {
       "checked": "2026-10-16",
       "domain": "unknown",
@@ -16116,6 +16350,21 @@
         "nature sounds"
       ]
     },
+    "noa": {
+      "checked": "2026-12-11",
+      "domain": "unclear",
+      "src": "musicbrainz",
+      "tags": [
+        "pop",
+        "jazz",
+        "hebrew",
+        "blues",
+        "singer-songwriter",
+        "world",
+        "female vocalists",
+        "israeli"
+      ]
+    },
     "nora": {
       "checked": "2026-08-28",
       "domain": "unclear",
@@ -16399,5 +16648,5 @@
       "tags": []
     }
   },
-  "updated": "2026-12-04"
+  "updated": "2026-12-11"
 }

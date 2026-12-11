@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "entries": [
   {
    "d": "2026-10-09",
@@ -236,6 +236,35 @@
    "nb": "lisatud sweepis 06.11.2026; 2. allikas Fienta",
    "lisatud": "2026-11-06",
    "img": "pildid/mastarobustareipaidridurezzidelradadelep12vinuuliesitluspidu.webp"
+  },
+  {
+   "d": "2027-01-08",
+   "t": "kontsert",
+   "n": "35maffia albumi esikas @ D3",
+   "a": "uksed 17.00, vanusepiiranguta; räpipundi esimese albumi esitlus",
+   "b": [
+    "35maffia",
+    "METRO_0",
+    "KARJAKOER"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "D3 kava",
+   "su": "https://www.d-3.ee/events/",
+   "on_": "D3",
+   "ou": "https://www.d-3.ee/events/35maffia-albumi-esikas/",
+   "pu": "https://gateme.com/D3Tallinn/",
+   "hind": {
+    "praegu": "8 € (super early bird) – 35 € (merch + pilet)",
+    "allikas": "d-3.ee, 11.12.2026"
+   },
+   "nb": "lisatud sweepis 11.12.2026. d-3.ee üritusleht + 35maffia TikTok („d3 08.01“); žanr: ERR Jupiter „räpipunt 35maffia“.",
+   "lisatud": "2026-12-11",
+   "img": "pildid/35maffiaalbumiesikasd3.webp",
+   "vu": "https://www.d-3.ee/"
   },
   {
    "d": "2027-02-26",

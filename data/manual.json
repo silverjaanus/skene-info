@@ -3630,9 +3630,14 @@
   "d": "2027-05-08",
   "t": "festival",
   "n": "Rock Pandeemia 2027",
-  "a": "uksed 15.00; raskema muusika festival, kolmas toimumine; koosseis avaldamata",
-  "b": [],
-  "koosseis_tba": 1,
+  "a": "uksed 15.00; raskema muusika festival, kolmas toimumine",
+  "b": [
+   "Hereesia",
+   "Wasteland Six",
+   "Rakulka",
+   "The Biiliks",
+   "Koer"
+  ],
   "v": "Jaama 1, vana viljakuivati",
   "c": "mujal",
   "linn": "Rapla",
@@ -3647,7 +3652,7 @@
    "praegu": "20 €",
    "allikas": "Fienta, 04.12.2026"
   },
-  "nb": "lisatud sweepis 04.12.2026; piletimüüja leht (REEGLID §3 erand)",
+  "nb": "lisatud sweepis 04.12.2026; piletimüüja leht (REEGLID §3 erand) | 11.12.2026 sweep: koosseis Fienta lehelt (5 bändi), koosseis_tba maha.",
   "lisatud": "2026-12-04",
   "img": "pildid/rockpandeemia2027.webp"
  },
@@ -3696,5 +3701,312 @@
   "nb": "lisatud sweepis 04.12.2026. Kuupäev Bandcampi albumilehelt (released November 27, 2026).",
   "lisatud": "2026-12-04",
   "img": "pildid/burnstillxxstillburning.webp"
+ },
+ {
+  "d": "2026-12-12",
+  "t": "kontsert",
+  "n": "Postiljon + Nohkarid @ 300 klubi",
+  "a": "algus 22.00; 300 klubi noorte bändide õhtu — Postiljon (raju punk) ja Nohkarid",
+  "b": [
+   "Postiljon",
+   "Nohkarid"
+  ],
+  "v": "300 klubi",
+  "c": "Tallinn",
+  "g": [
+   "punk"
+  ],
+  "sn": "300 klubi FB events-tab",
+  "su": "https://www.facebook.com/300klubi/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1507429307914746/",
+  "nb": "lisatud sweepis 11.12.2026. FB event (kaaskorraldajad 300 klubi + Postiljon). Pileti-/hinnainfot lehel pole.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/postiljonnohkarid300klubi.webp",
+  "img_src": "fb:1507429307914746"
+ },
+ {
+  "d": "2026-12-18",
+  "t": "kontsert",
+  "n": "Pi21 + Must Ruut + Night Flies @ Fort Bar",
+  "a": "algus 19.00; live @fort",
+  "b": [
+   "Pi21",
+   "Must Ruut",
+   "Night Flies"
+  ],
+  "v": "Fort Bar",
+  "c": "Tallinn",
+  "g": [
+   "alt",
+   "rock"
+  ],
+  "sn": "Fort Bar FB events-tab",
+  "su": "https://www.facebook.com/fortbar.tallinn/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1139424728904279/",
+  "nb": "lisatud sweepis 11.12.2026. FB event (Fort bar + Pi21 + Must Ruut), nähtud nii Fort Bari kui Pi21 events-tabis. Hinnainfot pole.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/pi21mustruutnightfliesfortbar.webp",
+  "img_src": "fb:1139424728904279"
+ },
+ {
+  "d": "2026-12-26",
+  "t": "kontsert",
+  "n": "Tapperi aastalõpukas: Deceitome + Humanity jt",
+  "a": "uksed 19.00; vanusepiiranguta; koosseisule lisandub veel bände",
+  "b": [
+   "Deceitome",
+   "Humanity"
+  ],
+  "v": "Rockclub Tapper",
+  "c": "Tallinn",
+  "g": [
+   "death",
+   "metal"
+  ],
+  "sn": "Rockclub Tapper FB events-tab",
+  "su": "https://www.facebook.com/rockclubtapper/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/959058557289563/",
+  "pu": "https://fienta.com/et/221378",
+  "hind": {
+   "praegu": "15 € (Fienta), uksel 20 €",
+   "allikas": "Fienta, 11.12.2026"
+  },
+  "nb": "lisatud sweepis 11.12.2026. FB event (Rockclub Tapper + Humanity) + Fienta piletileht.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/tapperiaastalopukasdeceitomehumanityjt.webp"
+ },
+ {
+  "d": "2027-01-30",
+  "t": "kontsert",
+  "n": "Holy Motors «Heaven's Night» esitluskontsert (Tallinn)",
+  "a": "algus 19.00; uue albumi esitlus",
+  "b": [
+   "Holy Motors"
+  ],
+  "v": "Kino Sõprus",
+  "c": "Tallinn",
+  "g": [
+   "alt",
+   "rock"
+  ],
+  "sn": "Tourmotor",
+  "su": "https://tourmotor.net/event/holy-motors-heavens-night-esitluskontsert-tallinnas-145",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1167071652848865/",
+  "pu": "https://tourmotor.net/event/holy-motors-heavens-night-esitluskontsert-tallinnas-145",
+  "hind": {
+   "praegu": "30 €",
+   "allikas": "Tourmotor, 11.12.2026"
+  },
+  "nb": "lisatud sweepis 11.12.2026. Tourmotor piletileht + Holy Motorsi FB event. Tartu kontsert 28.01 Krabis on ainult Tourmotoris (bändi FB-s pole) — jäi välja kuni teise allikani.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/holymotorsheavensnightesitluskontserttallinn.webp"
+ },
+ {
+  "d": "2027-03-24",
+  "t": "kontsert",
+  "n": "Mgła + Kampfar + In Slaughter Natives",
+  "a": "algus 20.00 (ticketshop), FB 19.00; tuur „Say Yes to Woe“",
+  "b": [
+   "Mgła (PL)",
+   "Kampfar (NO)",
+   "In Slaughter Natives (SE)"
+  ],
+  "v": "Paavli Kultuurivabrik",
+  "c": "Tallinn",
+  "g": [
+   "black",
+   "metal"
+  ],
+  "sn": "UCE Agency FB events-tab",
+  "su": "https://www.facebook.com/urbancultureent/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1080370231687213/",
+  "pu": "https://ticketshop.ee/et/events/108533",
+  "hind": {
+   "praegu": "alates 35 €",
+   "allikas": "ticketshop.ee, 11.12.2026"
+  },
+  "nb": "lisatud sweepis 11.12.2026. FB event (UCE Agency, Estonianmetal.com jt) + ticketshop.ee piletileht.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/mgakampfarinslaughternatives.webp"
+ },
+ {
+  "d": "2027-05-16",
+  "t": "kontsert",
+  "n": "Sunn O))) Tallinnas",
+  "a": "algus 18.00 (Piletilevi), FB 20.00",
+  "b": [
+   "Sunn O)))"
+  ],
+  "v": "Salme Kultuurikeskus",
+  "c": "Tallinn",
+  "g": [
+   "doom",
+   "metal"
+  ],
+  "sn": "Damn.Loud Agency FB events-tab",
+  "su": "https://www.facebook.com/we.are.too.damn.loud/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1133091772893454/",
+  "pu": "https://www.piletilevi.ee/piletid/T5ULCOB7JW/sunn-o-tuur-2027",
+  "nb": "lisatud sweepis 11.12.2026. FB event (Shiftworks / Damn.Loud) + Piletilevi („Sunn O))) Tuur 2027“, P 16.05.2027 18:00). Algusaeg allikates erinev — kontrolli.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/sunnotallinnas.webp"
+ },
+ {
+  "d": "2027-06-07",
+  "t": "kontsert",
+  "n": "Sounds Good Tartu: Deep Purple",
+  "a": "algus 19.30",
+  "b": [
+   "Deep Purple"
+  ],
+  "v": "Tartu Lauluväljak",
+  "c": "Tartu",
+  "g": [
+   "rock"
+  ],
+  "sn": "L Tips Agency Estonia FB events-tab",
+  "su": "https://www.facebook.com/events/1720489569438923/",
+  "on_": "Piletilevi",
+  "ou": "https://www.piletilevi.ee/piletid/SWMCZWKRJU/sounds-good-tartu-deep-purple",
+  "pu": "https://www.piletilevi.ee/piletid/SWMCZWKRJU/sounds-good-tartu-deep-purple",
+  "nb": "lisatud sweepis 11.12.2026. FB event (L Tips Agency) + Piletilevi.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/soundsgoodtartudeeppurple.webp"
+ },
+ {
+  "d": "2027-06-08",
+  "t": "kontsert",
+  "n": "Sounds Good Tartu: Billy Idol",
+  "a": "algus 19.30",
+  "b": [
+   "Billy Idol"
+  ],
+  "v": "Tartu Lauluväljak",
+  "c": "Tartu",
+  "g": [
+   "rock",
+   "punk"
+  ],
+  "sn": "L Tips Agency Estonia FB events-tab",
+  "su": "https://www.facebook.com/events/1948478446313708/",
+  "on_": "Piletilevi",
+  "ou": "https://www.piletilevi.ee/piletid/Z5PYYBW27M/sounds-good-tartu-billy-idol",
+  "pu": "https://www.piletilevi.ee/piletid/Z5PYYBW27M/sounds-good-tartu-billy-idol",
+  "nb": "lisatud sweepis 11.12.2026. FB event (L Tips Agency) + Piletilevi.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/soundsgoodtartubillyidol.webp"
+ },
+ {
+  "d": "2027-06-22",
+  "t": "kontsert",
+  "n": "Silverstein (CA)",
+  "a": "19.00–23.00; Damn.Loud Agency esitleb emo / post-hardcore veterane",
+  "b": [
+   "Silverstein (CA)"
+  ],
+  "v": "Paavli Kultuurivabrik",
+  "c": "Tallinn",
+  "g": [
+   "core",
+   "rock"
+  ],
+  "sn": "Damn.Loud Agency FB events-tab",
+  "su": "https://www.facebook.com/we.are.too.damn.loud/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1467117364988845/",
+  "pu": "https://fienta.com/et/silverstein-tallinn",
+  "nb": "lisatud sweepis 11.12.2026. FB event (Damn.Loud) + Fienta piletileht.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/silversteinca.webp"
+ },
+ {
+  "d": "2026-11-19",
+  "t": "reliis",
+  "rel": 1,
+  "n": "GUDIT ZAVOD — «Live at Ankru»",
+  "a": "heavy metal / hard rock live-album, Tallinn",
+  "b": [
+   "GUDIT ZAVOD"
+  ],
+  "g": [
+   "metal",
+   "rock"
+  ],
+  "sn": "Bandcamp (Eesti tag-otsing)",
+  "su": "https://guditzavod.bandcamp.com/album/live-at-ankru",
+  "on_": "Bandcamp",
+  "ou": "https://guditzavod.bandcamp.com/album/live-at-ankru",
+  "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released November 19, 2026).",
+  "lisatud": "2026-12-11",
+  "img": "pildid/guditzavodliveatankru.webp"
+ },
+ {
+  "d": "2026-10-31",
+  "t": "reliis",
+  "rel": 1,
+  "n": "Sollad — «Püha müristus»",
+  "a": "punk / metal",
+  "b": [
+   "Sollad"
+  ],
+  "g": [
+   "punk",
+   "metal"
+  ],
+  "sn": "Bandcamp (Eesti tag-otsing)",
+  "su": "https://sollad.bandcamp.com/album/p-ha-m-ristus",
+  "on_": "Bandcamp",
+  "ou": "https://sollad.bandcamp.com/album/p-ha-m-ristus",
+  "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released October 31, 2026); hiline leid.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/solladpuhamuristus.webp"
+ },
+ {
+  "d": "2026-10-18",
+  "t": "reliis",
+  "rel": 1,
+  "n": "drug — «deathbreak»",
+  "a": "old school death metal / breakcore, Rakvere",
+  "b": [
+   "drug"
+  ],
+  "g": [
+   "death",
+   "metal"
+  ],
+  "sn": "Bandcamp (Eesti tag-otsing)",
+  "su": "https://drug242244.bandcamp.com/album/deathbreak",
+  "on_": "Bandcamp",
+  "ou": "https://drug242244.bandcamp.com/album/deathbreak",
+  "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released October 18, 2026); hiline leid.",
+  "lisatud": "2026-12-11",
+  "img": "pildid/drugdeathbreak.webp"
+ },
+ {
+  "d": "2026-12-08",
+  "t": "reliis",
+  "rel": 1,
+  "n": "Maika — «July»",
+  "a": "indie rock, Viljandi",
+  "b": [
+   "Maika"
+  ],
+  "g": [
+   "alt",
+   "rock"
+  ],
+  "sn": "Bandcamp (Eesti tag-otsing)",
+  "su": "https://bandmaika.bandcamp.com/album/july",
+  "on_": "Bandcamp",
+  "ou": "https://bandmaika.bandcamp.com/album/july",
+  "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released December 8, 2026).",
+  "lisatud": "2026-12-11",
+  "img": "pildid/maikajuly.webp"
  }
 ]

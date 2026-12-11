@@ -21,5 +21,49 @@
   ],
   "kontekst": "Allikas: kluub.ee Tallinn (samm 2c, 09.12.2026 kell 17). Kaks allikat olemas (kluub.ee + FB event + GateMe piletileht). Žanr: kluub.ee sildid Hip-Hop/Pop; ürituse tekst nimetab DJ-d KALAMEES ja BELOFF ning räppari TRAPM ('hiilib Eesti räpiedetabelites'). Piiripealne: hip-hop baasžanr sobiks rap-saidile, aga tegu on peavoolu-klubi Studio enda sarjaga ja silt Pop viitab segakavale (REEGLID §1 peavoolu-filter). Rap-saidil seni ühtegi Studio õhtut pole. Vaikeotsus b (välja) rakendub 14.12.",
   "lisatud": "2026-12-09"
+ },
+ {
+  "oid": "2026-12-11-vk-tiiser-legendaarne",
+  "kysimus": "Legendaarne Live: VK „Tiiser“ albumiesitlus — R 18.12.2026 kl 20.00, Legendaarne Raadio (Krulli), Tallinn, pilet Fientas. Kas lisame rap-saidile?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa rap-saidile (hip-hop-koht Legendaarne, tema albumiesitlus)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (žanr pole hip-hop)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-16",
+  "lingid": [
+   "https://www.facebook.com/events/1912243573242552/",
+   "https://fienta.com/et/vk-tiiser"
+  ],
+  "kontekst": "Kaks allikat olemas (FB event Legendaarne Raadio + Kalev Villem, Fienta). Ürituse tekst: „VK on Eesti artist ja laulukirjutaja, kelle looming liigub vabalt eri žanrite vahel“ — räppi otse ei nimetata. Koht on hip-hop-raadio/baar, aga baasžanr on ebaselge.",
+  "lisatud": "2026-12-11"
+ },
+ {
+  "oid": "2026-12-11-nick-cave-sounds-good-tartu",
+  "kysimus": "Sounds Good Tartu: Nick Cave with Colin Greenwood — P 29.08.2027 kl 20.30, Tartu Lauluväljak, Piletilevi. Kas lisame peasaidile?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa peasaidile (rock-legend, sama sari mis Deep Purple ja Billy Idol, mis lisati)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (klaver + bass duo-kontsert, mitte kitarripõhine)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-16",
+  "lingid": [
+   "https://www.piletilevi.ee/piletid/J62I3UZTES/sounds-good-tartu-nick-cave-with-colin-greenwood",
+   "https://www.facebook.com/events/2107474519909037/"
+  ],
+  "kontekst": "Kaks allikat olemas (L Tips Agency FB event + Piletilevi). Sama sarja Deep Purple (07.06) ja Billy Idol (08.06) lisati peasaidile. Nick Cave on alt-rocki/post-pungi taustaga, aga see tuur on klaveri ja bassiga duo (Colin Greenwood), mitte The Bad Seeds.",
+  "lisatud": "2026-12-11"
  }
 ]

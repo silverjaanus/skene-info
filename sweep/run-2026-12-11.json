@@ -1,0 +1,281 @@
+{
+ "kuupaev": "2026-12-11",
+ "allikaid": 280,
+ "avatud": 213,
+ "skipitud": [
+  {
+   "url": "https://ra.co/events/ee/all",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/235784",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/265290",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/151795",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/147536",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/268078",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/266488",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/277713",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/165290",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/229208",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/289641",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/135627",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/274650",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/171803",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/258847",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/256380",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/130421",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/114408",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/167566",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/34191",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/168166",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/112914",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/166316",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/114452",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/154074",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/117673",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/126462",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/182414",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/169601",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/152869",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/186216",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/190547",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/191300",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/promoters/112333",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://ra.co/clubs/291356",
+   "pohjus": "RA: loetud sweep/ra_snapshot.json-ist (tommatud 11.12.2026 03:06), TOOVOOG §15"
+  },
+  {
+   "url": "https://kilkimzaibu.com/en",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://tuska.fi/en/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://steelfest.fi/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://copenhell.dk/en/front-page/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://swedenrock.com/en/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://www.tonsofrock.no/en",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://www.beyondthegates.no/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://infernofestival.no/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://www.wacken.com/en/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://www.hellfest.fr",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://www.graspop.be",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "http://www.summer-breeze.de",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://www.brutalassault.cz",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://www.wave-gotik-treffen.de/english/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://meraluna.de/en/",
+   "pohjus": "valisfestival, 2027 kirje juba olemas (headliner-valik, taiskoosseisu ei ajeta)"
+  },
+  {
+   "url": "https://beyondtartu.bandcamp.com/",
+   "pohjus": "Bandcampi konto: check_bandcamp.py 11.12.2026, 0 uut albumit"
+  },
+  {
+   "url": "https://fuzzolini.bandcamp.com/",
+   "pohjus": "Bandcampi konto: check_bandcamp.py 11.12.2026, 0 uut albumit"
+  },
+  {
+   "url": "https://townflesh.bandcamp.com/",
+   "pohjus": "Bandcampi konto: check_bandcamp.py 11.12.2026, 0 uut albumit"
+  },
+  {
+   "url": "https://mangont.bandcamp.com/",
+   "pohjus": "Bandcampi konto: check_bandcamp.py 11.12.2026, 0 uut albumit"
+  },
+  {
+   "url": "https://seksound.bandcamp.com/music",
+   "pohjus": "Bandcampi konto: check_bandcamp.py 11.12.2026, 0 uut albumit"
+  },
+  {
+   "url": "https://hidden-harmony.bandcamp.com/music",
+   "pohjus": "Bandcampi konto: check_bandcamp.py 11.12.2026, 0 uut albumit"
+  },
+  {
+   "url": "https://www.instagram.com/eestihiphopfestival/",
+   "pohjus": "IG profiil: sisemises brauseris postituste tekst tuhi (www IG-del kontrollitud); artisti FB-lehed kaetud"
+  },
+  {
+   "url": "https://www.instagram.com/tommycashworld/",
+   "pohjus": "IG profiil: sisemises brauseris postituste tekst tuhi (www IG-del kontrollitud); artisti FB-lehed kaetud"
+  },
+  {
+   "url": "https://www.instagram.com/nublufy/",
+   "pohjus": "IG profiil: sisemises brauseris postituste tekst tuhi (www IG-del kontrollitud); artisti FB-lehed kaetud"
+  },
+  {
+   "url": "https://tuleb.ee",
+   "pohjus": "TLS sertifikaat vigane (ERR_CERT_COMMON_NAME_INVALID)"
+  },
+  {
+   "url": "https://www.piletitasku.ee/et",
+   "pohjus": "sisemine brauser noudis saidi kinnitust, Chrome-laienduse loaaken ootas kasutajat"
+  },
+  {
+   "url": "https://www.piletitasku.ee/et/location/1726",
+   "pohjus": "sisemine brauser noudis saidi kinnitust, Chrome-laienduse loaaken ootas kasutajat"
+  },
+  {
+   "url": "https://www.facebook.com/groups/112392415448166/",
+   "pohjus": "FB grupp ilma events-tabita; Kara Kantsi RA-leht kaetud ra_snapshotiga"
+  },
+  {
+   "url": "https://www.facebook.com/events/1919070542120379",
+   "pohjus": "uksik moodunud FB event (venue viide)"
+  },
+  {
+   "url": "https://www.facebook.com/events/tartu-laululava/tartu-rock-fest-2026/1398638792005915/",
+   "pohjus": "moodunud 2026 event; Tartu Rock Fest 2027 kirje olemas"
+  },
+  {
+   "url": "https://open.spotify.com/album/0f1frSX9J6YyMZLkMDtLxs",
+   "pohjus": "Spotify album, reliis juba arhiivis; Holy Motorsi kontserdid kaetud Tourmotor + FB kaudu"
+  },
+  {
+   "url": "",
+   "pohjus": "Nailboard Rock Shop: URL puudub sources.json-is"
+  }
+ ],
+ "uusi": {
+  "www": 13,
+  "rap": 1,
+  "klubi": 8
+ },
+ "markus": ""
+}

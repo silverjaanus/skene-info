@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "entries": [
   {
    "d": "2026-11-06",
@@ -513,7 +513,8 @@
     "allikas": "GateMe ürituse leht, kontrollitud 08.12.2026"
    },
    "nb": "lisatud postkastijooksus 08.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (+ FB event) ja GateMe piletileht (korraldaja Music Academy OÜ). Silt house kirjeldusest 'kõigutav majamuusika'.",
-   "lisatud": "2026-12-08"
+   "lisatud": "2026-12-08",
+   "img": "pildid/elektroonikaklubineli.webp"
   },
   {
    "d": "2026-12-11",
@@ -539,6 +540,32 @@
    },
    "lisatud": "2026-12-10",
    "nb": "lisatud postkastijooksus 10.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Allikad: kluub.ee + FB event (korraldaja Seik Baar, Rüütli 12). Žanr 'Drum & Bass' ürituse enda tekstis."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "klubi",
+   "n": "ISOLA / X: The circle is complete",
+   "a": "23.00; techno / experimental",
+   "b": [
+    "Amanda Mussi",
+    "Katja Adrikova",
+    "Micaela Saraceno",
+    "Hugo Mesi"
+   ],
+   "v": "HALL",
+   "c": "Tallinn",
+   "g": [
+    "techno"
+   ],
+   "sn": "Resident Advisor",
+   "su": "https://ra.co/events/2590134",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2315382919310567/",
+   "nb": "lisatud sweepis 11.12.2026. RA (ra_snapshot) + FB event (HALL / Artur Lääts); ka GateMe Eesti avalehel.",
+   "lisatud": "2026-12-11",
+   "img": "pildid/isolaxthecircleiscomplete.webp",
+   "img_src": "fb:2315382919310567",
+   "vu": "https://www.facebook.com/halltallinn"
   },
   {
    "d": "2026-12-12",
@@ -667,6 +694,48 @@
    "lisatud": "2026-12-04",
    "img": "pildid/bass372xmod.webp",
    "img_src": "fb:2618011948681260"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "reliis",
+   "rel": 1,
+   "n": "MODULSHTEIN — «Route 7»",
+   "a": "IDM / techno / jazz, Tallinn; vinüül Glitch Please",
+   "b": [
+    "MODULSHTEIN"
+   ],
+   "g": [
+    "electro",
+    "techno"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://faershtein.bandcamp.com/album/route-7",
+   "on_": "Bandcamp",
+   "ou": "https://faershtein.bandcamp.com/album/route-7",
+   "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (releases December 12, 2026); esitlus Merry Glitchmas 19.12.",
+   "lisatud": "2026-12-11",
+   "img": "pildid/modulshteinroute7.webp"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Raul Ojamaa — «Again and Again and Again» LP",
+   "a": "house / breaks / electronica, Tallinn",
+   "b": [
+    "Raul Ojamaa"
+   ],
+   "g": [
+    "house",
+    "breaks"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://raulojamaa.bandcamp.com/album/again-and-again-and-again-lp",
+   "on_": "Bandcamp",
+   "ou": "https://raulojamaa.bandcamp.com/album/again-and-again-and-again-lp",
+   "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (releases December 14, 2026); esitluskontsert D3 16.01.2027.",
+   "lisatud": "2026-12-11",
+   "img": "pildid/raulojamaaagainandagainandagainlp.webp"
   },
   {
    "d": "2026-12-16",
@@ -830,6 +899,7 @@
    },
    "lisatud": "2026-12-09",
    "nb": "lisatud postkastijooksus 09.12.2026 (samm 2c). Allikad: kluub.ee + FB event + GateMe (R 18.12 kl 23-04, korraldaja Foonika OÜ). Selle õhtu leht žanrit ei nimeta; 'house' sarja pretsedendist (Stereo 27.11 samade residentidega: 'house music all night').",
+   "img": "pildid/stereofonoteek.webp",
    "vu": "https://fonoteek.ee/"
   },
   {
@@ -964,7 +1034,87 @@
     "allikas": "GateMe, kontrollitud 09.12.2026"
    },
    "lisatud": "2026-12-09",
-   "nb": "lisatud postkastijooksus 09.12.2026 (samm 2c). Allikad: kluub.ee + FB event + GateMe (L 19.12 kl 22-04, korraldaja Hurmur OÜ). Žanr ürituse enda tekstist ('õhtu pühendatakse house-muusikale'). Erinevalt Dio Invites sarjast (Dio-pretsedent: žanr laiali) on siin žanr selgelt kirjas; Sotto Cielo 05.12 jäi välja ainult žanriinfo puudumise tõttu."
+   "nb": "lisatud postkastijooksus 09.12.2026 (samm 2c). Allikad: kluub.ee + FB event + GateMe (L 19.12 kl 22-04, korraldaja Hurmur OÜ). Žanr ürituse enda tekstist ('õhtu pühendatakse house-muusikale'). Erinevalt Dio Invites sarjast (Dio-pretsedent: žanr laiali) on siin žanr selgelt kirjas; Sotto Cielo 05.12 jäi välja ainult žanriinfo puudumise tõttu.",
+   "img": "pildid/sottocielomerimicaxsanstenisluv.webp"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Merry Glitchmas: Glitch Please fundraiser",
+   "a": "18.00–03.00; Glitch Please'i ja Helinihe aastalõpupidu, uued reliisid müügil",
+   "b": [
+    "Modulshtein",
+    "Glitch Korts x Tuulikki Bartosik",
+    "Taavi Tulev",
+    "Kiwanoid",
+    "Galaktlan",
+    "Art Imitation",
+    "Oudeis",
+    "MIA",
+    "Käärkäsi",
+    "Martin Jõela",
+    "Stunfisk (VJ)"
+   ],
+   "v": "Erinevate Tubade Klubi",
+   "c": "Tallinn",
+   "g": [
+    "electro",
+    "breaks",
+    "dnb"
+   ],
+   "sn": "Helinihe / Glitch Please FB events-tab",
+   "su": "https://www.facebook.com/profile.php?id=61589881223213&sk=events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1798251005053344/",
+   "pu": "https://fienta.com/et/merry-glitchmas-glitch-please-fundraiser",
+   "nb": "lisatud sweepis 11.12.2026. FB event (Glitch Please, ETK jt) + Fienta (täiskoosseis Fienta lehelt: IDM, breakcore, jungle).",
+   "lisatud": "2026-12-11",
+   "img": "pildid/merryglitchmasglitchpleasefundraiser.webp"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Funk Embassy: Soul Train @ Fonoteek",
+   "a": "23.00; disco / funk / soul",
+   "b": [
+    "Funk Embassy"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "disco"
+   ],
+   "sn": "Resident Advisor",
+   "su": "https://ra.co/events/2603690",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2253193582215194/",
+   "nb": "lisatud sweepis 11.12.2026. RA (ra_snapshot) + FB event (Fonoteek).",
+   "lisatud": "2026-12-11",
+   "img": "pildid/funkembassysoultrainfonoteek.webp",
+   "img_src": "fb:2253193582215194",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "NYE27: KUMA x TOLM",
+   "a": "23.59–08.00; kaks lava, house & techno; koosseis TBA",
+   "b": [],
+   "koosseis_tba": 1,
+   "v": "Samelin",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "techno"
+   ],
+   "sn": "TOLM FB events-tab",
+   "su": "https://www.facebook.com/tolm.trt/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1123768683826984/",
+   "pu": "https://fienta.com/et/nye27-kuma-x-tolm",
+   "nb": "lisatud sweepis 11.12.2026. FB event (KAUGE / TOLM) + Fienta.",
+   "lisatud": "2026-12-11",
+   "img": "pildid/nye27kumaxtolm.webp"
   },
   {
    "d": "2027-01-15",
@@ -993,6 +1143,31 @@
     "allikas": "Fienta, kontrollitud 09.10.2026"
    },
    "vu": "https://uuslaine.com/"
+  },
+  {
+   "d": "2027-01-16",
+   "t": "klubi",
+   "n": "Raul Ojamaa «Again and Again and Again» esitluskontsert",
+   "a": "19.30; debüütalbumi esitlus",
+   "b": [
+    "Raul Ojamaa",
+    "Bondi (DE)"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "house",
+    "electro"
+   ],
+   "sn": "Resident Advisor",
+   "su": "https://ra.co/events/2601720",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2227714864445032/",
+   "pu": "https://www.d-3.ee/events/raul-ojamaa-debuutalbumi-again-and-again-and-again-esitluskontsert/",
+   "nb": "lisatud sweepis 11.12.2026. RA + FB event (Rada7) + d-3.ee.",
+   "lisatud": "2026-12-11",
+   "img": "pildid/raulojamaaagainandagainandagainesitluskontsert.webp",
+   "vu": "https://www.d-3.ee/"
   },
   {
    "d": "2027-02-12",
@@ -1038,6 +1213,31 @@
    "koosseis_tba": 1,
    "img": "pildid/selectaxhelitehasbday.webp",
    "vu": "https://helitehas.ee/"
+  },
+  {
+   "d": "2027-02-13",
+   "t": "klubi",
+   "n": "Momentum: ARGY @ Kruiisiterminal",
+   "a": "23.00; melodic techno / house",
+   "b": [
+    "ARGY",
+    "Bombossa Brothers",
+    "Pyfel"
+   ],
+   "v": "Kruiisiterminal",
+   "c": "Tallinn",
+   "g": [
+    "techno",
+    "house"
+   ],
+   "sn": "Momentum (momentumofc.ee)",
+   "su": "https://momentumofc.ee/",
+   "on_": "Fienta",
+   "ou": "https://fienta.com/et/argyintallinn",
+   "pu": "https://fienta.com/et/argyintallinn",
+   "nb": "lisatud sweepis 11.12.2026. momentumofc.ee kava (13.02.27 ARGY, Bombossa Brothers, Pyfel) + Fienta piletileht.",
+   "lisatud": "2026-12-11",
+   "img": "pildid/momentumargykruiisiterminal.webp"
   },
   {
    "d": "2027-02-19",
