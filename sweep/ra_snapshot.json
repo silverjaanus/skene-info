@@ -1,27 +1,13 @@
 {
- "tommatud": "2026-12-10",
+ "tommatud": "2026-12-11",
  "aken": {
-  "algus": "2026-12-10",
-  "lopp": "2027-02-08"
+  "algus": "2026-12-11",
+  "lopp": "2027-02-09"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 24,
+ "kirjeid": 23,
  "kirjed": [
-  {
-   "d": "2026-12-10",
-   "n": "THROWBACK THURSDAY",
-   "algus": "2026-12-10T23:00:00.000",
-   "v": "TBA - Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Pop",
-    "Club"
-   ],
-   "url": "https://ra.co/events/2601876",
-   "pilet": false
-  },
   {
    "d": "2026-12-11",
    "n": "ISOLA / X: The circle is complete",
