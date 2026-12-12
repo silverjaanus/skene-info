@@ -10286,6 +10286,221 @@
    "nb": "lisatud sweepis 27.11.2026; piletimüüja leht (REEGLID §3 erand); žanrid (grunge/shoegaze/post-rock, post-punk/noise) lehelt",
    "lisatud": "2026-11-27",
    "img": "pildid/ajuokseshoegazeishjouluoo.webp"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "The Ocean + Psychonaut + Pothamus",
+   "b": [
+    "The Ocean",
+    "Psychonaut",
+    "Pothamus"
+   ],
+   "v": "Paavli Kultuurivabrik",
+   "c": "Tallinn",
+   "g": [
+    "post",
+    "sludge"
+   ],
+   "sn": "Metal Storm",
+   "su": "https://metalstorm.net/events/event.php?event_id=235376",
+   "img": "pildid/theoceanpsychonautpothamus.webp",
+   "pu": "https://fienta.com/et/the-ocean-psychonaut-pothamus-paavli-tallinn",
+   "nb": "10.08.2026 sweep: piletilink lisatud (Fienta) | 09.09.2026 sweep: ou lisatud - paavli.ee uritusleht.",
+   "on_": "Paavli Kultuurivabrik",
+   "ou": "https://paavli.ee/sundmused/the-ocean-de-psychonaut-be-pothamus-be/",
+   "hind": {
+    "praegu": "20–39 €",
+    "allikas": "Fienta (automaatne), kontrollitud 13.09.2026"
+   },
+   "vu": "https://www.kultuurivabrik.ee/"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "Sibyl Vane — VORTEX Autumn Tour @ Pärnu",
+   "a": "VORTEX-albumi sügistuur; koosseis Helena Randlaht, Meelis Tauk, Heiko Leesment, Kristo Otter",
+   "b": [
+    "Sibyl Vane"
+   ],
+   "v": "Wunderbaar",
+   "c": "mujal",
+   "g": [
+    "rock",
+    "alt"
+   ],
+   "sn": "Piletitasku (Sibyl Vane VORTEX sügistuur)",
+   "su": "https://www.piletitasku.ee/et/performance/26121",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1825563585549141/",
+   "pu": "https://www.piletitasku.ee/et/event/10342",
+   "hind": {
+    "praegu": "21,20 € / 26,20 €",
+    "mark": "Piletitasku hinnad koos teenustasuga",
+    "allikas": "piletitasku.ee, kontrollitud 09.10.2026"
+   },
+   "lisatud": "2026-10-09",
+   "nb": "lisatud järelkäigus 09.10.2026. Kaks allikat: Piletitasku tuurileht + sibylvane.ee/shows (ja ürituse FB event). Tuur: 17.10 Sindi Rock, 23.10 Tallinn, 24.10 Tartu, 04.12 Viljandi, 05.12 Tõrva (eraldi kirje olemas), 11.12 Pärnu.",
+   "linn": "Pärnu",
+   "img": "pildid/sibylvanevortexautumntourparnu.webp",
+   "vu": "https://wunderbaar.ee/"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "Karske reede: Kurjam @ LEGE",
+   "a": "algus 21.00",
+   "b": [
+    "Kurjam",
+    "Sollad"
+   ],
+   "v": "Lege bar & stage",
+   "c": "Tartu",
+   "g": [
+    "punk"
+   ],
+   "sn": "LEGE FB events-tab",
+   "su": "https://www.facebook.com/legevaib/upcoming_hosted_events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1518548573440495/",
+   "nb": "lisatud sweepis 13.11.2026. Kaks allikat: FB event (LEGE korraldaja) + LEGE FB events-tab. Pilet/hind eventis avaldamata. | 20.11.2026 sweep: +Sollad (FB eventi pealkiri: \" Karske reede - Lege baaris - KURJAM + Sollad\\).",
+   "lisatud": "2026-11-13",
+   "img": "pildid/karskereedekurjamlege.webp",
+   "img_src": "fb:1518548573440495"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "Jõulupidu: Teravmoon @ Kidrakuur",
+   "b": [
+    "Teravmoon"
+   ],
+   "v": "Kidrakuur Kultuuriklubi",
+   "c": "Tallinn",
+   "g": [
+    "rock"
+   ],
+   "sn": "Kidrakuur FB events-tab",
+   "su": "https://www.facebook.com/KidrakuurKultuuriklubi/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1159653486949117/",
+   "a": "uksed 20.00; kaks setti 21.30 ja 22.45",
+   "pu": "https://sviby.com/et/e/8zvc2p",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (Kidrakuur + Teravmoon) + Sviby piletileht.",
+   "lisatud": "2026-11-20",
+   "img": "pildid/joulupiduteravmoonkidrakuur.webp"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "Verivorsti Live: Metsatöll @ Hiiu Õlletuba",
+   "b": [
+    "Metsatöll"
+   ],
+   "v": "Hiiu Õlletuba",
+   "c": "Tallinn",
+   "g": [
+    "folk",
+    "metal"
+   ],
+   "sn": "Rada7.ee FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1777276683692380/",
+   "a": "algus 22.00",
+   "pu": "https://www.piletilevi.ee/piletid/XSZGMQDGL5/metsatoll-verivorsti-live-hiiu-olletoas",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (Hiiu Õlletuba + Metsatöll) + Piletilevi.",
+   "lisatud": "2026-11-20",
+   "img": "pildid/verivorstilivemetsatollhiiuolletuba.webp"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "Buzhold + Maika + o.r.acle",
+   "a": "uksed 19.00, esimene bänd 20.00",
+   "b": [
+    "Buzhold",
+    "Maika",
+    "o.r.acle"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "linn": "Viljandi",
+   "g": [
+    "indie",
+    "alt",
+    "rock"
+   ],
+   "sn": "Konservatoorium FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2207390259864727/",
+   "hind": {
+    "praegu": "10 €",
+    "allikas": "FB event, 27.11.2026"
+   },
+   "nb": "lisatud sweepis 27.11.2026; FB event (Buzhold + Konservatoorium + Martti Muda); žanr ürituse lehelt (indie, indie pop rock)",
+   "lisatud": "2026-11-27",
+   "img": "pildid/buzholdmaikaoracle.webp",
+   "img_src": "fb:2207390259864727",
+   "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "Sons of Stan + Hukk",
+   "a": "algus 22.00, bändid 23.00; rock n’roll powertrio",
+   "b": [
+    "Sons of Stan",
+    "Hukk"
+   ],
+   "v": "Kära Kants",
+   "c": "mujal",
+   "linn": "Rakvere",
+   "g": [
+    "rock"
+   ],
+   "sn": "Kära Kants FB grupp",
+   "su": "https://www.facebook.com/groups/112392415448166/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1593730129225058/",
+   "hind": {
+    "praegu": "10 €, klubikaardiga 8 €",
+    "allikas": "FB event, 27.11.2026"
+   },
+   "nb": "lisatud sweepis 27.11.2026; FB event (Sons of Stan + Oleg Knjazev)",
+   "lisatud": "2026-11-27",
+   "img": "pildid/sonsofstanhukk.webp",
+   "img_src": "fb:1593730129225058"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "kontsert",
+   "n": "MOG OFF: Vibunibu00 + Nahakiin + BSH",
+   "a": "uksed 19.00, bändid 20.00; + TBA",
+   "b": [
+    "Nahakiin",
+    "BSH",
+    "Vibunibu00"
+   ],
+   "v": "Hell (Tiigi 76A)",
+   "c": "Tartu",
+   "g": [
+    "metal",
+    "punk"
+   ],
+   "sn": "Hell FB events-tab",
+   "su": "https://www.facebook.com/punknrollhell/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2119853961990325/",
+   "hind": {
+    "praegu": "10 € (ainult sularaha)",
+    "allikas": "FB event, 27.11.2026"
+   },
+   "nb": "lisatud sweepis 27.11.2026; FB event (Hell + korraldajad); Nahakiin = alt metal, BSH = power",
+   "lisatud": "2026-11-27",
+   "img": "pildid/mogoffvibunibu00nahakiinbsh.webp",
+   "img_src": "fb:2119853961990325"
   }
  ]
 }
