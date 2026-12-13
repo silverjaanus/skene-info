@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 151,
+ "count": 153,
  "entries": [
   {
    "sait": "rap",
@@ -1016,6 +1016,37 @@
    "vu": "https://www.klubitempel.ee/"
   },
   {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "KLAP | Klubi Neli",
+   "a": "21.00–05.00, club side alates 23.00; 20+; living room + club side; 'USB-pulga maffia' – vanemad leiud ja värske elektroonika",
+   "b": [
+    "KLAP",
+    "Kermo Murel",
+    "boipepperoni",
+    "QSLAP",
+    "Kurx",
+    "Mr. Miyagi"
+   ],
+   "v": "Klubi Neli",
+   "c": "Tartu",
+   "g": [
+    "electro"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/a62a3968-2d77-4467-bd51-e06dbc6b707a",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1152538774370327",
+   "pu": "https://gateme.com/et/klubineli/104672-klap-klubi-neli-1812/",
+   "hind": {
+    "praegu": "Early Bird 7 €, Regular Bird 9 € (piiratud), Fast Track 20 €",
+    "allikas": "GateMe ürituse leht, kontrollitud 13.12.2026"
+   },
+   "lisatud": "2026-12-13",
+   "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + GateMe piletileht (kuupäev, koosseis, hinnad kattuvad); FB event ou-s. Silt electro kluub.ee žanrisildist (GateMe kirjeldus ütleb ainult 'värske elektroonika') – 4PLAY | Klubi Neli pretsedent."
+  },
+  {
    "sait": "rap",
    "d": "2026-12-18",
    "t": "kontsert",
@@ -1156,6 +1187,33 @@
    "lisatud": "2026-11-06",
    "img": "https://rap.skene.info/pildid/nnprodigyboysloteyjplathelitehas.webp",
    "vu": "https://helitehas.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "PRESSURE @ Kivi baar",
+   "a": "uksed 20.00, DJ-d 22.00–05.00; pühade-eelne drum & bassi ja muude bassiliinide öö",
+   "b": [
+    "Studios",
+    "SSS"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "dnb",
+    "bass"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/b1cc4ddb-bddb-4d24-a74a-d1adaffc3066",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1154131334062693",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ürituse leht (FB event), kontrollitud 13.12.2026"
+   },
+   "lisatud": "2026-12-13",
+   "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Allikad: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13) – SEIK(lus) pretsedent. Žanr 'Drum & Bass, Bass' ürituse enda tekstis."
   },
   {
    "sait": "www",
