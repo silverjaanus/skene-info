@@ -28,7 +28,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 13.12.2026: GitHub kaivitas reedese varu-croni 17 h hiljaks (L 12.12) ja jooks
+  # kukkus ("sweep ei jooksnud tana") ning kirjutas valvuri failid ule. Ajastatud jooks
+  # tohib tootada ainult reedel Tallinna aja jargi; muul paeval lopetab see rohelisena.
+  kontroll:
+    runs-on: ubuntu-latest
+    outputs:
+      jatka: ${{ steps.paev.outputs.jatka }}
+    steps:
+      - id: paev
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "jatka=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          p=$(TZ=Europe/Tallinn date +%u)
+          if [ "$p" = "5" ]; then echo "jatka=true" >> "$GITHUB_OUTPUT"
+          else echo "jatka=false" >> "$GITHUB_OUTPUT"; echo "Ajastatud jooks hilines, Tallinnas pole reede (paev $p). Jatan vahele."; fi
+
   saada:
+    needs: kontroll
+    if: ${{ needs.kontroll.outputs.jatka == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     permissions:
