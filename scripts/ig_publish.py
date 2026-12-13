@@ -17,7 +17,7 @@ workflow salvestab uue tokeni tagasi secret'isse (vajab secret'it GH_PAT).
 
 Kasutus:  python scripts/ig_publish.py [--dry-run] [--check]
 """
-import argparse, json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import argparse, datetime, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import today_local
@@ -81,7 +81,19 @@ def main():
     today = today_local().isoformat()
     tj = json.load(open(os.path.join(a.repo, "ig", "today.json"), encoding="utf-8"))
     st = tj.get("story")
+    logp = os.path.join(a.repo, "ig", "postitatud.json")
+    log = json.load(open(logp, encoding="utf-8")) if os.path.exists(logp) else {}
     if tj.get("date") != today:
+        # 13.12.2026 (Silver): GitHubi cron hilineb 7-9+ h; hilinenud varu-cron voib joosta parast
+        # keskood. Kui today.json on eilne ja eilne story on juba postitatud, pole midagi teha.
+        eile = (today_local() - datetime.timedelta(days=1)).isoformat()
+        e_log = log.get(eile) or {}
+        e_tehtud = {x.get("image_url") for x in e_log.get("postitused", [e_log] if "image_url" in e_log else [])}
+        e_pildid = (st.get("images") or [st.get("image_url")]) if st else []
+        if (os.environ.get("GITHUB_EVENT_NAME") == "schedule" and tj.get("date") == eile
+                and e_pildid and set(e_pildid) <= e_tehtud):
+            print(f"Hilinenud varu-cron (parast keskood): {eile} story on juba postitatud -- jatan vahele.")
+            return
         # 22.10.2026: exit 1, mitte vaikne return -- 20.10 jai story nii vahele ja jooks oli roheline
         sys.exit(f"VIGA: today.json on {tj.get('date')}, mitte {today} -- Andmekorje ei jooksnud "
                  "voi kukkus. Story jai postitamata; kaivita parast korjet IG story workflow kasitsi.")
@@ -90,8 +102,6 @@ def main():
     if not st.get("postita"):
         print("Postitamine on välja lülitatud (data/ig_seaded.json)."); return
 
-    logp = os.path.join(a.repo, "ig", "postitatud.json")
-    log = json.load(open(logp, encoding="utf-8")) if os.path.exists(logp) else {}
     # 05.11.2026: story voib olla mitu slaidi (esiletoste + TANA/HOMME), postitame jarjest
     images = st.get("images") or [st["image_url"]]
     tehtud = log.get(today) or {}
