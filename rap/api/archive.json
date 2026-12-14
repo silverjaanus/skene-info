@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 812,
+ "count": 814,
  "entries": [
   {
    "sait": "www",
@@ -11876,6 +11876,27 @@
    "img": "https://www.skene.info/pildid/varjutastormofdisillusion.webp"
   },
   {
+   "sait": "rap",
+   "d": "2026-10-09",
+   "t": "reliis",
+   "rel": 1,
+   "n": "emaj6eflow — «Tuhk & Tolm» LP",
+   "a": "Tartu lüüriline hiphop / boombap",
+   "b": [
+    "emaj6eflow"
+   ],
+   "g": [
+    "räpp"
+   ],
+   "sn": "Bandcamp discover (Eesti hip-hop)",
+   "su": "https://bandcamp.com/discover/estonia?tags=hip-hop&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://emaj6eflow.bandcamp.com/album/tuhk-tolm-lp",
+   "nb": "lisatud sweepis 13.11.2026. Bandcamp: released October 9, 2026; asukoht Tartu; sildid lyrical hip-hop, boombap, estonian.",
+   "lisatud": "2026-11-13",
+   "img": "https://rap.skene.info/pildid/emaj6eflowtuhktolmlp.webp"
+  },
+  {
    "sait": "klubi",
    "d": "2026-10-09",
    "t": "kontsert",
@@ -16455,6 +16476,28 @@
     "allikas": "Fienta (automaatne), kontrollitud 13.09.2026"
    },
    "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-07",
+   "t": "reliis",
+   "rel": 1,
+   "n": "N.O.O.S — «Pieces of a Whole»",
+   "a": "instrumentaalne metal / metalcore Narva-Jõesuust",
+   "b": [
+    "N.O.O.S"
+   ],
+   "g": [
+    "metal",
+    "core"
+   ],
+   "sn": "Bandcamp discover (Eesti)",
+   "su": "https://bandcamp.com/discover/estonia?tags=metal&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://n00s.bandcamp.com/album/pieces-of-a-whole",
+   "nb": "lisatud sweepis 13.11.2026. Bandcamp: released November 7, 2026; sildid instrumental metal / alternative metal / instrumental metalcore; asukoht Narva-Jõesuu.",
+   "lisatud": "2026-11-13",
+   "img": "https://www.skene.info/pildid/noospiecesofawhole.webp"
   },
   {
    "sait": "www",
