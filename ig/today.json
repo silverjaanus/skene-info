@@ -1,4 +1,12 @@
 {
-  "date": "2026-12-14",
-  "story": null
+  "date": "2026-12-15",
+  "story": {
+    "image_url": "https://www.skene.info/ig/story-2026-12-15.jpg",
+    "images": [
+      "https://www.skene.info/ig/story-2026-12-15.jpg"
+    ],
+    "tana": 0,
+    "homme": 2,
+    "postita": true
+  }
 }
