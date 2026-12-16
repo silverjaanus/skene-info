@@ -1,30 +1,13 @@
 {
- "tommatud": "2026-12-15",
+ "tommatud": "2026-12-16",
  "aken": {
-  "algus": "2026-12-15",
-  "lopp": "2027-02-13"
+  "algus": "2026-12-16",
+  "lopp": "2027-02-14"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 24,
+ "kirjeid": 23,
  "kirjed": [
-  {
-   "d": "2026-12-12",
-   "n": "Beats From The Vault",
-   "algus": "2026-12-12T22:00:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Tamhiis",
-    "Cly/Suva"
-   ],
-   "g": [
-    "Techno",
-    "EBM"
-   ],
-   "url": "https://ra.co/events/2607554",
-   "pilet": false
-  },
   {
    "d": "2026-12-12",
    "n": "Beats From The Vault",
@@ -165,6 +148,20 @@
   },
   {
    "d": "2026-12-19",
+   "n": "SOTTO CIELO: MERI, micaxsan, Stenisluv",
+   "algus": "2026-12-19T22:00:00.000",
+   "v": "Maison Dio Tallinn",
+   "ala": "Tallinn",
+   "b": [],
+   "g": [
+    "House",
+    "Deep House"
+   ],
+   "url": "https://ra.co/events/2607221",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-19",
    "n": "ost:pöör x Saal Stuudio",
    "algus": "2026-12-19T20:00:00.000",
    "v": "Saal Stuudio",
@@ -179,20 +176,6 @@
     "Downtempo"
    ],
    "url": "https://ra.co/events/2603794",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-19",
-   "n": "SOTTO CIELO: MERI, micaxsan, Stenisluv",
-   "algus": "2026-12-19T22:00:00.000",
-   "v": "Maison Dio Tallinn",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "House",
-    "Deep House"
-   ],
-   "url": "https://ra.co/events/2607221",
    "pilet": false
   },
   {
