@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 814,
+ "count": 816,
  "entries": [
   {
    "sait": "www",
@@ -22652,6 +22652,59 @@
    "img": "https://klubi.skene.info/pildid/ootjuuning.webp",
    "img_src": "fb:2348953222522880",
    "vu": "https://fonoteek.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-16",
+   "t": "kontsert",
+   "n": "Andres Roots & Louie Digman @ Salong",
+   "b": [
+    "Andres Roots",
+    "Louie Digman"
+   ],
+   "v": "Kultuuriklubi Salong",
+   "c": "Tartu",
+   "g": [
+    "bluus"
+   ],
+   "sn": "Kultuuriklubi Salong FB events-tab",
+   "su": "https://www.facebook.com/kultuuriklubisalong/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1105196728797899/",
+   "a": "algus 18.00; slaidkitarr + klaver/vokaal, nelja õhtu „üldsemittejõulutuur“",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (Andres Roots, Louie Digman + maja) + Salongi FB events-tab. Tuuri teised kuupäevad eraldi kirjetena (Viljandi 17.12, Valga 18.12, Kidrakuur 19.12).",
+   "lisatud": "2026-11-20",
+   "img": "https://www.skene.info/pildid/andresrootslouiedigmansalong.webp",
+   "img_src": "fb:1105196728797899"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-16",
+   "t": "klubi",
+   "n": "Pirata Boing (UY) DJ-set & live @ Kivi baar",
+   "a": "uksed 20.00, muusika 23.00; Uruguay DJ/muusik/produtsent — DJ-sett (reggae, cumbia, dub, ska, bassimuusika) + Pirata Boing Bandi live (ladina reggae, hip-hop)",
+   "b": [
+    "Pirata Boing",
+    "Pirata Boing Band"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "dub",
+    "bass"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/a3afa37f-7d9a-4cd3-8088-04411cea1f08",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1171697769134209",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ürituse tekst, 03.12.2026"
+   },
+   "nb": "SILVERI OTSUS 03.12.2026 (vastus vestluses: „lisa“) — otsustuspunkt 2026-12-02-pirata-boing-kivi (a), Oh My Dub @ Kivi pretsedent. Allikad: kluub.ee + FB event; Bandcamp https://pirataboingband.bandcamp.com/",
+   "lisatud": "2026-12-03",
+   "img": "https://klubi.skene.info/pildid/pirataboinguydjsetlivekivibaar.webp",
+   "img_src": "fb:1171697769134209"
   }
  ]
 }
