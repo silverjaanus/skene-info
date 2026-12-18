@@ -1,20 +1,12 @@
 {
  "kuupaev": "2026-12-18",
- "aeg": "2026-12-18T11:50+02:00",
- "seis": "saadetud",
- "ambrid": [
-  "send:metal+klubi:et 4 tellijat 42 kirjet",
-  "send:metal+rap+klubi:et 4 tellijat 48 kirjet",
-  "send:metal+rap:et 2 tellijat 27 kirjet",
-  "send:metal:et 40 tellijat 21 kirjet",
-  "send:rap+klubi:et 1 tellijat 27 kirjet"
- ],
+ "aeg": "2026-12-18T12:37+02:00",
+ "seis": "juba_saadetud",
  "kampaaniad": [
-  "207185140657423526",
-  "207185180731901249",
-  "207185218889582445",
-  "207185375148377644",
-  "207185410188641725"
- ],
- "tellijaid": 51
+  "skene.info nädalakiri — 18.–27. detsember 2026 (sent, 207185410188641725)",
+  "skene.info nädalakiri — 18.–27. detsember 2026 (sent, 207185375148377644)",
+  "skene.info nädalakiri — 18.–27. detsember 2026 (sent, 207185180731901249)",
+  "skene.info nädalakiri — 18.–27. detsember 2026 (sent, 207185218889582445)",
+  "skene.info nädalakiri — 18.–27. detsember 2026 (sent, 207185140657423526)"
+ ]
 }
