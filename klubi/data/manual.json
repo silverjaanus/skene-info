@@ -1700,8 +1700,19 @@
   "t": "klubi",
   "n": "NYE27: KUMA x TOLM",
   "a": "23.59–08.00; kaks lava, house & techno; koosseis TBA",
-  "b": [],
-  "koosseis_tba": 1,
+  "b": [
+   "alabama",
+   "Brett",
+   "Cask",
+   "Katjakova",
+   "Kulon",
+   "MYSTY",
+   "Neevits",
+   "Paul Lepasson",
+   "Tanel",
+   "UUU",
+   "Harbinmoths"
+  ],
   "v": "Samelin",
   "c": "Tartu",
   "g": [
@@ -1713,7 +1724,7 @@
   "on_": "Facebook event",
   "ou": "https://www.facebook.com/events/1123768683826984/",
   "pu": "https://fienta.com/et/nye27-kuma-x-tolm",
-  "nb": "lisatud sweepis 11.12.2026. FB event (KAUGE / TOLM) + Fienta.",
+  "nb": "lisatud sweepis 11.12.2026. FB event (KAUGE / TOLM) + Fienta. | 18.12.2026 sweep: täiskoosseis Fienta lehelt (11 artisti), koosseis_tba maha.",
   "lisatud": "2026-12-11",
   "img": "pildid/nye27kumaxtolm.webp"
  },
@@ -1835,7 +1846,9 @@
    "allikas": "kluub.ee, kontrollitud 11.12.2026"
   },
   "nb": "lisatud postkastijooksus 11.12.2026 kell 17 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (sildid Techno, Hard Techno, Trance; tasuta) + FB event (Club NINE ja Kristjan Tammaa; L 19.12 kell 23–07, Tulika 9/11). Žanr ürituse enda tekstist. kluub.ee kellaaeg 19–03 on vale, FB ja tekst ütlevad uksed 23.00.",
-  "lisatud": "2026-12-11"
+  "lisatud": "2026-12-11",
+  "img": "pildid/euphorixclubnine.webp",
+  "img_src": "fb:1144460238485628"
  },
  {
   "d": "2026-12-18",
@@ -1861,7 +1874,9 @@
    "allikas": "kluub.ee ürituse leht (FB event), kontrollitud 13.12.2026"
   },
   "lisatud": "2026-12-13",
-  "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Allikad: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13) – SEIK(lus) pretsedent. Žanr 'Drum & Bass, Bass' ürituse enda tekstis."
+  "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Allikad: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13) – SEIK(lus) pretsedent. Žanr 'Drum & Bass, Bass' ürituse enda tekstis.",
+  "img": "pildid/pressurekivibaar.webp",
+  "img_src": "fb:1154131334062693"
  },
  {
   "d": "2026-12-18",
@@ -1891,6 +1906,178 @@
    "allikas": "GateMe ürituse leht, kontrollitud 13.12.2026"
   },
   "lisatud": "2026-12-13",
-  "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + GateMe piletileht (kuupäev, koosseis, hinnad kattuvad); FB event ou-s. Silt electro kluub.ee žanrisildist (GateMe kirjeldus ütleb ainult 'värske elektroonika') – 4PLAY | Klubi Neli pretsedent."
+  "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + GateMe piletileht (kuupäev, koosseis, hinnad kattuvad); FB event ou-s. Silt electro kluub.ee žanrisildist (GateMe kirjeldus ütleb ainult 'värske elektroonika') – 4PLAY | Klubi Neli pretsedent.",
+  "img": "pildid/klapklubineli.webp"
+ },
+ {
+  "d": "2026-12-31",
+  "t": "klubi",
+  "n": "HALL NYE: The Last & The First",
+  "a": "HALLi aastavahetus kahel tantsupõrandal, 31.12 23.55 kuni 01.01 12.00; koosseis avaldamata",
+  "b": [],
+  "koosseis_tba": 1,
+  "v": "HALL",
+  "c": "Tallinn",
+  "g": [
+   "techno",
+   "house"
+  ],
+  "sn": "RA snapshot + HALL FB events-tab",
+  "su": "https://ra.co/events/2608733",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1596740792284279/",
+  "pu": "https://gateme.com/halltallinn/104688-hall-nye-the-last-the-first",
+  "hind": {
+   "praegu": "17€ / 22€ / 26€",
+   "mark": "Blind Ticket 17€ (enne koosseisu avaldamist), eelmüük I 22€, eelmüük II 26€",
+   "allikas": "GateMe, kontrollitud 18.12.2026"
+  },
+  "lisatud": "2026-12-18",
+  "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kolm allikat: RA 2608733 + FB event (HALL) + GateMe. 11.12 sweepis oli VÄLJA (üks allikas, koosseis puudus).",
+  "img": "pildid/hallnyethelastthefirst.webp"
+ },
+ {
+  "d": "2027-01-01",
+  "t": "klubi",
+  "n": "First Contact 2027: Compress Rave x HALL",
+  "a": "Compress Rave ja Planet Groove: Main Stage ainult techno (23.00–07.00), Mesila house/progressive (23.00–13.00)",
+  "b": [
+   "Lene Ma Rue (DE)",
+   "Sugar Rody",
+   "Meelis Vili",
+   "L21 (GE)",
+   "SassBass",
+   "BertanxCan (TR)",
+   "Laiva Maikule (LV)",
+   "Wataru Yoshimoto (JP)",
+   "Miles Wild",
+   "Acid Grooves (GE)",
+   "Lisette",
+   "DJ Zaks",
+   "An3"
+  ],
+  "v": "HALL",
+  "c": "Tallinn",
+  "g": [
+   "techno",
+   "house"
+  ],
+  "sn": "RA snapshot + HALL FB events-tab",
+  "su": "https://ra.co/events/2609165",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/2355493245290739/",
+  "pu": "https://gateme.com/event/104708/",
+  "hind": {
+   "praegu": "15€ / 20€ / 25€",
+   "mark": "First Drop 15€, Second Drop 20€ (enne 2026 lõppu), Final Call 25€; Super Pass 80€ (kõik 2027 Compress Rave ja Planet Groove üritused)",
+   "allikas": "GateMe, kontrollitud 18.12.2026"
+  },
+  "lisatud": "2026-12-18",
+  "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kolm allikat: RA 2609165 + FB event (HALL + Compress) + GateMe; täiskoosseis FB event kirjeldusest.",
+  "img": "pildid/firstcontact2027compressravexhall.webp"
+ },
+ {
+  "d": "2027-02-12",
+  "t": "klubi",
+  "n": "Beats From The Vault — Dark Souls Meeting // Club HALL",
+  "a": "Techno Body Music, dark-electro, EBM, industrial, rhythmic noise, darkwave; Kabel + Krematoorium = Mesila, Külmkamber = mortal chill; 22.00–06.00; koosseis selgumisel",
+  "b": [],
+  "koosseis_tba": 1,
+  "v": "HALL",
+  "c": "Tallinn",
+  "g": [
+   "ebm",
+   "industrial",
+   "techno",
+   "dark",
+   "darkwave"
+  ],
+  "sn": "BFTV FB events-tab",
+  "su": "https://www.facebook.com/beatsfromthevault/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1174213308914568/",
+  "yu": "https://www.youtube.com/beatsfromthevault",
+  "hind": {
+   "praegu": "10€ / 15€",
+   "mark": "10€ BFTV liikmele või plakati kupongiga, muidu 15€; eelmüüki ei ole",
+   "allikas": "FB event, kontrollitud 18.12.2026"
+  },
+  "lisatud": "2026-12-18",
+  "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Allikad: BFTV FB event (korraldaja) + HALL FB events-tab (toimumiskoht). Piletimüüjat ei ole (eelmüüki pole).",
+  "img": "pildid/beatsfromthevaultdarksoulsmeetingclubhall.webp"
+ },
+ {
+  "d": "2027-02-19",
+  "t": "klubi",
+  "n": "VAiP Presents MixTure DnB Series x Aliienmia (NL)",
+  "a": "uus hard drum & bass / neurofunk sari; peaesineja Aliienmia (NL) + kohalikud; uksed 23.00, 18+",
+  "b": [
+   "Aliienmia (NL)"
+  ],
+  "v": "Paavli Kultuurivabrik",
+  "c": "Tallinn",
+  "g": [
+   "dnb"
+  ],
+  "sn": "Vaip Events FB events-tab",
+  "su": "https://www.facebook.com/vaipevents/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1185424863829786/",
+  "pu": "https://fienta.com/et/vaip-presents-mixture-dnb-series-x-aliienmia-nl",
+  "lisatud": "2026-12-18",
+  "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kaks allikat: FB event (Vaip Events) + Fienta. Kohalik soojendus avaldamata.",
+  "img": "pildid/vaippresentsmixturednbseriesxaliienmianl.webp"
+ },
+ {
+  "d": "2027-04-10",
+  "t": "klubi",
+  "n": "Camo & Krooked (AT) / Helitehas",
+  "a": "Austria drum & bass'i duo naaseb Eestisse; 22.00–04.00; korraldaja Baltic Live Agency; avalik müük alates 18.12 10.00",
+  "b": [
+   "Camo & Krooked (AT)"
+  ],
+  "v": "Helitehas",
+  "c": "Tallinn",
+  "g": [
+   "dnb"
+  ],
+  "sn": "Helitehas FB events-tab",
+  "su": "https://www.facebook.com/helitehas/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1897202744649473/",
+  "pu": "https://www.piletitasku.ee/et/event/10869",
+  "lisatud": "2026-12-18",
+  "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Allikad: FB event (Baltic Live Agency, Helitehas) + Baltic Live Agency FB events-tab. Piletitasku leht jäi avamata (sisemine brauser nõudis kinnitust) — pileti link FB eventist, hind kontrollimata.",
+  "img": "pildid/camokrookedathelitehas.webp"
+ },
+ {
+  "d": "2027-05-21",
+  "t": "klubi",
+  "n": "Extreme esitleb: DnB Sümfoonia",
+  "a": "drum & bass reiv koos Tartu Ülikooli sümfooniaorkestriga; Milku & Wundermaster; uksed 20.00, vanusepiirang puudub; üks esineja veel avaldamata",
+  "b": [
+   "TÜSO",
+   "Planeet",
+   "Samo",
+   "Milku & Wundermaster"
+  ],
+  "v": "Tartu Laululava",
+  "c": "Tartu",
+  "g": [
+   "dnb"
+  ],
+  "sn": "Planeet FB events-tab",
+  "su": "https://www.facebook.com/AudioPlaneet/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1654392059491833/",
+  "pu": "https://www.ticketer.ee/extreme-esitleb-dnb-sumfoonia/",
+  "hind": {
+   "praegu": "24€",
+   "mark": "Regular Bird 24€ + Ticketeri tehingutasu 1,45€",
+   "allikas": "Ticketer, kontrollitud 18.12.2026"
+  },
+  "lisatud": "2026-12-18",
+  "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kaks allikat: FB event (Extreme) + Ticketer. 11.12 sweepis VÄLJA (ainult Planeedi FB), nüüd kinnitatud.",
+  "img": "pildid/extremeesitlebdnbsumfoonia.webp"
  }
 ]

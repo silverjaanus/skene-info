@@ -343,6 +343,48 @@
    "img": "pildid/maikajuly.webp"
   },
   {
+   "d": "2026-12-12",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Aš-šur — «Rites of Retaliation» (EP)",
+   "a": "brutal death metal, Tallinn; kuus lugu",
+   "b": [
+    "Aš-šur"
+   ],
+   "g": [
+    "death",
+    "metal"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://ashurdeath.bandcamp.com/album/rites-of-retaliation",
+   "on_": "Bandcamp",
+   "ou": "https://ashurdeath.bandcamp.com/album/rites-of-retaliation",
+   "nb": "lisatud sweepis 18.12.2026. Kuupäev Bandcampi albumilehelt (released December 12, 2026).",
+   "lisatud": "2026-12-18",
+   "img": "pildid/assurritesofretaliationep.webp"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Aur — «Voolav Jõgi»",
+   "a": "hardcore punk / post-hardcore",
+   "b": [
+    "Aur"
+   ],
+   "g": [
+    "punk",
+    "hardcore"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://aurband.bandcamp.com/album/voolav-j-gi",
+   "on_": "Bandcamp",
+   "ou": "https://aurband.bandcamp.com/album/voolav-j-gi",
+   "nb": "lisatud sweepis 18.12.2026. Kuupäev Bandcampi albumilehelt (released December 13, 2026).",
+   "lisatud": "2026-12-18",
+   "img": "pildid/aurvoolavjogi.webp"
+  },
+  {
    "d": "2026-12-18",
    "t": "kontsert",
    "n": "Metal Friday: Maleva + Dreadpin",
@@ -392,11 +434,16 @@
    "sn": "IG @lein_bm",
    "su": "https://www.instagram.com/p/Deoz-BhIPhM/",
    "lisatud": "2026-10-18",
-   "nb": "lisatud 18.10.2026 Silveri sisendist (Leina IG tuuripostitus 18.10, Tallinna koosseis: Lein, Northwind, Vasari, Grom). FB eventi ja piletilinki 18.10 veel polnud — SAAR CULTi FB events-tab ei näidanud. Žanrid: Lein = black metal (IG handle lein_bm), Grom = Eesti black metal (Krypti/huvi.tallinn.ee kirjeldused), Vasari = Lohja (FI) extreme/black metal (Last.fm bio); Northwindi päritolu/žanr EI ole otseallikast kinnitatud. Kellaaeg ja hind avaldamata. | 13.11.2026 sweep: FB event leitud (Secret Face Productions + SAAR CULT) → ou.",
+   "nb": "lisatud 18.10.2026 Silveri sisendist (Leina IG tuuripostitus 18.10, Tallinna koosseis: Lein, Northwind, Vasari, Grom). FB eventi ja piletilinki 18.10 veel polnud — SAAR CULTi FB events-tab ei näidanud. Žanrid: Lein = black metal (IG handle lein_bm), Grom = Eesti black metal (Krypti/huvi.tallinn.ee kirjeldused), Vasari = Lohja (FI) extreme/black metal (Last.fm bio); Northwindi päritolu/žanr EI ole otseallikast kinnitatud. Kellaaeg ja hind avaldamata. | 13.11.2026 sweep: FB event leitud (Secret Face Productions + SAAR CULT) → ou. | 18.12.2026 sweep: hind FB eventist.",
    "on_": "Facebook event",
    "ou": "https://www.facebook.com/events/1009834855498051/",
    "img": "pildid/leinnorthwindvasarifigromfiveswordsofdamnationtour26.webp",
    "img_src": "fb:1009834855498051",
+   "hind": {
+    "praegu": "12€ / 15€",
+    "mark": "pilet 12/15€ (FB eventi järgi, eelmüügi link avaldamata)",
+    "allikas": "FB event, kontrollitud 18.12.2026"
+   },
    "vu": "https://www.facebook.com/saarcult"
   },
   {
@@ -913,6 +960,38 @@
    "vu": "https://www.tapper.ee/"
   },
   {
+   "d": "2027-01-23",
+   "t": "kontsert",
+   "n": "J.M.K.E 41 – Kurjam 31",
+   "a": "punklegendid tähistavad tegutsemisaastaid: J.M.K.E 41. ja Kurjam 31. (laval ka Kurjami endised liikmed); soojendavad Kantri Guidu Bänd ja Täielik Porno!; uksed 18.00, vanusepiiranguta; korraldaja Nyrok MTÜ",
+   "b": [
+    "J.M.K.E",
+    "Kurjam",
+    "Kantri Guidu Bänd",
+    "Täielik Porno!"
+   ],
+   "v": "Paavli Kultuurivabrik",
+   "c": "Tallinn",
+   "g": [
+    "punk",
+    "hardcore"
+   ],
+   "sn": "paavli.ee",
+   "su": "https://paavli.ee/sundmused/j-m-k-e-41-kurjam-31/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2696400400812348/",
+   "pu": "https://www.ticketer.ee/jmke-41-tallinn",
+   "hind": {
+    "praegu": "20€",
+    "mark": "Päevapunk 20€ + Ticketeri tasu 1,20€ (piiratud eelmüük); Superpunk 65€ koos J.M.K.E T-särgi ja CD-ga",
+    "allikas": "Ticketer, kontrollitud 18.12.2026"
+   },
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (sisemine brauser). Kaks allikat: paavli.ee ürituse leht + Ticketer; FB eventi link paavli.ee lehelt.",
+   "img": "pildid/jmke41kurjam31.webp",
+   "vu": "https://www.kultuurivabrik.ee/"
+  },
+  {
    "d": "2027-01-28",
    "t": "kontsert",
    "n": "The Rasmus",
@@ -1130,7 +1209,6 @@
    "su": "https://www.thekrypt.ee/event/%f0%9d%91%ae%f0%9d%91%b6%f0%9d%91%a8%f0%9d%91%bb%f0%9d%91%ad%f0%9d%91%ac%f0%9d%91%ba%f0%9d%91%bb-goatburner-fi-dehydrated-goat-lv-surrogoat/",
    "on_": "thekrypt.ee",
    "ou": "https://www.thekrypt.ee/events",
-   "lisatud": "2026-12-18",
    "vu": "https://www.thekrypt.ee/"
   },
   {
@@ -1239,6 +1317,36 @@
    "nb": "lisatud sweepis 18.09.2026. Kaks allikat: ürituse FB event (korraldaja L Tips Agency Estonia, L Tips events-tabist) + Piletilevi Helitehase saalileht (N 11.03.2027 20:00). Piletilink P7BUP5V35S kinnitatud L Tips Agency FB-postitusest. Hind Piletilevist korjamata (fetch_prices katab ainult Fienta).",
    "img": "pildid/hblockxde.webp",
    "vu": "https://helitehas.ee/"
+  },
+  {
+   "d": "2027-03-12",
+   "d2": "13.03",
+   "t": "festival",
+   "n": "Electric Storm Springfest 2027",
+   "a": "kahepäevane kevadfestival Tapperis; Pedigree esitleb «Recidivism in Dub» vinüüli, Astro Zombies (Misfitsi tribuut) comeback; uksed 18.00; ülejäänud koosseis selgumisel",
+   "b": [
+    "OvO (ITA)",
+    "Pedigree",
+    "Swarn",
+    "Astro Zombies"
+   ],
+   "v": "Rockclub Tapper",
+   "c": "Tallinn",
+   "g": [
+    "punk",
+    "death",
+    "dub",
+    "experimental"
+   ],
+   "sn": "Rockclub Tapper FB events-tab",
+   "su": "https://www.facebook.com/rockclubtapper/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1537751361828285/",
+   "pu": "https://fienta.com/et/electric-storm-springfest-2027",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kaks allikat: FB event (Tapper) + Fienta. Koosseis osaliselt avaldatud ('palju bände tuleb peagi väljakuulutamisele'), hind Fienta lehel tekstina nähtamatu.",
+   "img": "pildid/electricstormspringfest2027.webp",
+   "vu": "https://www.tapper.ee/"
   },
   {
    "d": "2027-03-24",
@@ -2134,7 +2242,7 @@
    "on_": "Ametlik leht",
    "ou": "https://paavli.ee/sundmused/gutalax-cz/",
    "lisatud": "2026-09-04",
-   "nb": "leitud sweepis 04.09.2026 paavli.ee sundmuste lehelt. TEINE ALLIKAS PUUDU (Damn.Loud FB events-tab seda veel ei naita, pilet avaldamata) - vt HANDOVER §4. | 30.10.2026 sweep: rikastatud (pu).",
+   "nb": "leitud sweepis 04.09.2026 paavli.ee sundmuste lehelt. TEINE ALLIKAS PUUDU (Damn.Loud FB events-tab seda veel ei naita, pilet avaldamata) - vt HANDOVER §4. | 30.10.2026 sweep: rikastatud (pu). | 18.12.2026 sweep: teine allikas olemas — Damn.Loud FB event https://www.facebook.com/events/1043380571827223/ (FB event 1043380571827223).",
    "img": "pildid/gutalaxcz.webp",
    "pu": "https://fienta.com/et/gutalax-paavli-tallinn",
    "vu": "https://www.kultuurivabrik.ee/"
