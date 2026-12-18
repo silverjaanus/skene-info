@@ -1,44 +1,13 @@
 {
- "tommatud": "2026-12-17",
+ "tommatud": "2026-12-18",
  "aken": {
-  "algus": "2026-12-17",
-  "lopp": "2027-02-15"
+  "algus": "2026-12-18",
+  "lopp": "2027-02-16"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 24,
+ "kirjeid": 22,
  "kirjed": [
-  {
-   "d": "2026-12-17",
-   "n": "URBAN NIGHT",
-   "algus": "2026-12-17T23:59:00.000",
-   "v": "TBA - Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Pop",
-    "Club"
-   ],
-   "url": "https://ra.co/events/2606099",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-12",
-   "n": "Beats From The Vault",
-   "algus": "2026-12-12T22:00:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Tamhiis",
-    "Cly/Suva"
-   ],
-   "g": [
-    "Techno",
-    "EBM"
-   ],
-   "url": "https://ra.co/events/2607554",
-   "pilet": false
-  },
   {
    "d": "2026-12-18",
    "n": "TEMPLO by Maison Dio presents Lazare",

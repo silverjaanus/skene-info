@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "_meta": {
   "info": "skene.info avalik API - tulevased + varsked kirjed. Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -804,32 +804,6 @@
    "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (releases December 14, 2026); esitluskontsert D3 16.01.2027.",
    "lisatud": "2026-12-11",
    "img": "https://klubi.skene.info/pildid/raulojamaaagainandagainandagainlp.webp"
-  },
-  {
-   "sait": "www",
-   "d": "2026-12-17",
-   "t": "kontsert",
-   "n": "Andres Roots & Louie Digman @ Konservatoorium",
-   "b": [
-    "Andres Roots",
-    "Louie Digman"
-   ],
-   "v": "Konservatoorium",
-   "c": "mujal",
-   "g": [
-    "bluus"
-   ],
-   "sn": "Konservatoorium FB events-tab",
-   "su": "https://www.facebook.com/konservatoorium/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1391669420701934/",
-   "a": "algus 20.00",
-   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Konservatooriumi FB events-tab.",
-   "lisatud": "2026-11-20",
-   "linn": "Viljandi",
-   "img": "https://www.skene.info/pildid/andresrootslouiedigmankonservatoorium.webp",
-   "img_src": "fb:1391669420701934",
-   "vu": "https://www.facebook.com/konservatoorium"
   },
   {
    "sait": "www",
@@ -2436,6 +2410,28 @@
    "nb": "lisatud sweepis 04.12.2026; FB event (Ulmelung + Piletitasku jt) + Piletitasku piletileht",
    "lisatud": "2026-12-04",
    "img": "https://www.skene.info/pildid/singervinger.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2027-02-26",
+   "t": "kontsert",
+   "n": "GOATFEST: GOATBURNER (FI) + DEHYDRATED GOAT (LV) + SURROGOAT",
+   "b": [
+    "GOATBURNER (FI)",
+    "DEHYDRATED GOAT (LV)",
+    "SURROGOAT"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%ae%f0%9d%91%b6%f0%9d%91%a8%f0%9d%91%bb%f0%9d%91%ad%f0%9d%91%ac%f0%9d%91%ba%f0%9d%91%bb-goatburner-fi-dehydrated-goat-lv-surrogoat/",
+   "on_": "thekrypt.ee",
+   "ou": "https://www.thekrypt.ee/events",
+   "lisatud": "2026-12-18",
+   "vu": "https://www.thekrypt.ee/"
   },
   {
    "sait": "rap",

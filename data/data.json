@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "entries": [
   {
    "d": "2026-10-18",
@@ -341,31 +341,6 @@
    "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released December 8, 2026).",
    "lisatud": "2026-12-11",
    "img": "pildid/maikajuly.webp"
-  },
-  {
-   "d": "2026-12-17",
-   "t": "kontsert",
-   "n": "Andres Roots & Louie Digman @ Konservatoorium",
-   "b": [
-    "Andres Roots",
-    "Louie Digman"
-   ],
-   "v": "Konservatoorium",
-   "c": "mujal",
-   "g": [
-    "bluus"
-   ],
-   "sn": "Konservatoorium FB events-tab",
-   "su": "https://www.facebook.com/konservatoorium/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1391669420701934/",
-   "a": "algus 20.00",
-   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Konservatooriumi FB events-tab.",
-   "lisatud": "2026-11-20",
-   "linn": "Viljandi",
-   "img": "pildid/andresrootslouiedigmankonservatoorium.webp",
-   "img_src": "fb:1391669420701934",
-   "vu": "https://www.facebook.com/konservatoorium"
   },
   {
    "d": "2026-12-18",
@@ -1136,6 +1111,27 @@
    "nb": "lisatud sweepis 04.12.2026; FB event (Ulmelung + Piletitasku jt) + Piletitasku piletileht",
    "lisatud": "2026-12-04",
    "img": "pildid/singervinger.webp"
+  },
+  {
+   "d": "2027-02-26",
+   "t": "kontsert",
+   "n": "GOATFEST: GOATBURNER (FI) + DEHYDRATED GOAT (LV) + SURROGOAT",
+   "b": [
+    "GOATBURNER (FI)",
+    "DEHYDRATED GOAT (LV)",
+    "SURROGOAT"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%ae%f0%9d%91%b6%f0%9d%91%a8%f0%9d%91%bb%f0%9d%91%ad%f0%9d%91%ac%f0%9d%91%ba%f0%9d%91%bb-goatburner-fi-dehydrated-goat-lv-surrogoat/",
+   "on_": "thekrypt.ee",
+   "ou": "https://www.thekrypt.ee/events",
+   "lisatud": "2026-12-18",
+   "vu": "https://www.thekrypt.ee/"
   },
   {
    "d": "2027-02-28",
@@ -2169,6 +2165,6 @@
   }
  ],
  "log": [
-  "krypt: 3"
+  "krypt: 4"
  ]
 }

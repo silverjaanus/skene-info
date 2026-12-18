@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 816,
+ "count": 817,
  "entries": [
   {
    "sait": "www",
@@ -22705,6 +22705,32 @@
    "lisatud": "2026-12-03",
    "img": "https://klubi.skene.info/pildid/pirataboinguydjsetlivekivibaar.webp",
    "img_src": "fb:1171697769134209"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-17",
+   "t": "kontsert",
+   "n": "Andres Roots & Louie Digman @ Konservatoorium",
+   "b": [
+    "Andres Roots",
+    "Louie Digman"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "g": [
+    "bluus"
+   ],
+   "sn": "Konservatoorium FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1391669420701934/",
+   "a": "algus 20.00",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Konservatooriumi FB events-tab.",
+   "lisatud": "2026-11-20",
+   "linn": "Viljandi",
+   "img": "https://www.skene.info/pildid/andresrootslouiedigmankonservatoorium.webp",
+   "img_src": "fb:1391669420701934",
+   "vu": "https://www.facebook.com/konservatoorium"
   }
  ]
 }
