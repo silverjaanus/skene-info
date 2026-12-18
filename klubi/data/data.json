@@ -311,6 +311,47 @@
    "img": "pildid/righteneverestkruberaeprevisited.webp"
   },
   {
+   "d": "2026-12-02",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Electro Funeral — «Requiem»",
+   "a": "eksperimentaalne elektroonika, Tallinn",
+   "b": [
+    "Electro Funeral"
+   ],
+   "g": [
+    "experimental"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://electrofuneral.bandcamp.com/album/requiem-2",
+   "on_": "Bandcamp",
+   "ou": "https://electrofuneral.bandcamp.com/album/requiem-2",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Kuupäev Bandcampi albumilehelt (released December 2, 2026).",
+   "img": "pildid/electrofuneralrequiem.webp"
+  },
+  {
+   "d": "2026-12-11",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Thing — «Collected Works 2026»",
+   "a": "atmospheric drum & bass / jungle",
+   "b": [
+    "Thing"
+   ],
+   "g": [
+    "dnb",
+    "ambient"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://thingmusic.bandcamp.com/album/collected-works-2026",
+   "on_": "Bandcamp",
+   "ou": "https://thingmusic.bandcamp.com/album/collected-works-2026",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Kuupäev Bandcampi albumilehelt (released December 11, 2026).",
+   "img": "pildid/thingcollectedworks2026.webp"
+  },
+  {
    "d": "2026-12-12",
    "t": "reliis",
    "rel": 1,
@@ -330,6 +371,47 @@
    "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (releases December 12, 2026); esitlus Merry Glitchmas 19.12.",
    "lisatud": "2026-12-11",
    "img": "pildid/modulshteinroute7.webp"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "reliis",
+   "rel": 1,
+   "n": "V.A. — «Sun Ananda Murti» (Narayana Records)",
+   "a": "forest / full on / progressive psytrance kogumik",
+   "b": [
+    "Narayana Records"
+   ],
+   "g": [
+    "psytrance"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://narayanarecords.bandcamp.com/album/v-a-sun-ananda-murti",
+   "on_": "Bandcamp",
+   "ou": "https://narayanarecords.bandcamp.com/album/v-a-sun-ananda-murti",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Kuupäev Bandcampi albumilehelt (released December 12, 2026).",
+   "img": "pildid/vasunanandamurtinarayanarecords.webp"
+  },
+  {
+   "d": "2026-12-13",
+   "t": "reliis",
+   "rel": 1,
+   "n": "RO — «RO2226 Cold Ambient» (PLRX-005)",
+   "a": "ambient / ambient dub; Polar Wax",
+   "b": [
+    "RO"
+   ],
+   "g": [
+    "ambient",
+    "dub"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://polarwax.bandcamp.com/album/ro2226-cold-ambient-plrx-005",
+   "on_": "Bandcamp",
+   "ou": "https://polarwax.bandcamp.com/album/ro2226-cold-ambient-plrx-005",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Kuupäev Bandcampi albumilehelt (released December 13, 2026).",
+   "img": "pildid/roro2226coldambientplrx005.webp"
   },
   {
    "d": "2026-12-14",
@@ -353,17 +435,48 @@
    "img": "pildid/raulojamaaagainandagainandagainlp.webp"
   },
   {
+   "d": "2026-12-14",
+   "t": "reliis",
+   "rel": 1,
+   "n": "DJ Puu — «LCG / raskolnikov»",
+   "a": "outsider house / lofi beats, Tallinn",
+   "b": [
+    "DJ Puu"
+   ],
+   "g": [
+    "house",
+    "experimental"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://djpuu.bandcamp.com/album/lcg-raskolnikov",
+   "on_": "Bandcamp",
+   "ou": "https://djpuu.bandcamp.com/album/lcg-raskolnikov",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Kuupäev Bandcampi albumilehelt (released December 14, 2026).",
+   "img": "pildid/djpuulcgraskolnikov.webp"
+  },
+  {
    "d": "2026-12-18",
    "t": "klubi",
    "n": "Machine Nation 18.12",
    "a": "23.59–08.00; Machine Nationi aasta viimane warehouse-pidu; 18+",
    "b": [
-    "Merimell"
+    "MANJI (NL)",
+    "Merimell",
+    "KIRSMØDE",
+    "Rästas",
+    "Sound In Noise",
+    "MHKL",
+    "Modest Intentions",
+    "Deadshot",
+    "Chulo"
    ],
    "v": "HALL",
    "c": "Tallinn",
    "g": [
-    "techno"
+    "techno",
+    "hardstyle",
+    "dnb"
    ],
    "sn": "GateMe",
    "su": "https://gateme.com/et/halltallinn/104516-machine-nation-1812/",
@@ -375,7 +488,7 @@
     "allikas": "ürituse leht (GateMe), kontrollitud 20.11.2026"
    },
    "lisatud": "2026-11-20",
-   "nb": "Silveri otsus 20.11.2026 (vestluses: „mõlemad sisse“), oid 2026-11-20-machine-nation-hall. Kaks allikat: FB event (Merimell + Rada7.ee + HALL + Machine Nation; R 18.12 kl 23.45/23.59–08.00) + GateMe. Koosseis: „FULL LINE-UP: TBA“. ⚠ Žanrit ürituse leht EI nimeta; silt techno on Silveri otsuse alusel (valik a). | 04.12.2026 sweep: lisatud b",
+   "nb": "Silveri otsus 20.11.2026 (vestluses: „mõlemad sisse“), oid 2026-11-20-machine-nation-hall. Kaks allikat: FB event (Merimell + Rada7.ee + HALL + Machine Nation; R 18.12 kl 23.45/23.59–08.00) + GateMe. Koosseis: „FULL LINE-UP: TBA“. ⚠ Žanrit ürituse leht EI nimeta; silt techno on Silveri otsuse alusel (valik a). | 04.12.2026 sweep: lisatud b | 18.12.2026 sweep: täiskoosseis FB eventist (techno + DnB lava), peaesineja MANJI (NL, raw hardstyle).",
    "img": "pildid/machinenation1812.webp",
    "vu": "https://www.facebook.com/halltallinn"
   },
@@ -547,6 +660,27 @@
    "lisatud": "2026-12-13",
    "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + GateMe piletileht (kuupäev, koosseis, hinnad kattuvad); FB event ou-s. Silt electro kluub.ee žanrisildist (GateMe kirjeldus ütleb ainult 'värske elektroonika') – 4PLAY | Klubi Neli pretsedent.",
    "img": "pildid/klapklubineli.webp"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "reliis",
+   "rel": 1,
+   "n": "8891 — «Knock Knock EP»",
+   "a": "drum & bass / jungle / trip-hop",
+   "b": [
+    "8891"
+   ],
+   "g": [
+    "dnb",
+    "experimental"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://8891music.bandcamp.com/album/knock-knock-ep",
+   "on_": "Bandcamp",
+   "ou": "https://8891music.bandcamp.com/album/knock-knock-ep",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Kuupäev Bandcampi albumilehelt (released December 18, 2026).",
+   "img": "pildid/8891knockknockep.webp"
   },
   {
    "d": "2026-12-19",
@@ -831,6 +965,28 @@
    "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kolm allikat: RA 2608733 + FB event (HALL) + GateMe. 11.12 sweepis oli VÄLJA (üks allikas, koosseis puudus).",
    "img": "pildid/hallnyethelastthefirst.webp",
    "vu": "https://www.facebook.com/halltallinn"
+  },
+  {
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "Aastavahetus Kurbadega: maria kallastu LIVE x Klämmar",
+   "a": "Fonoteegi aastavahetus; maria kallastu live + Klämmar; algus 23.59",
+   "b": [
+    "maria kallastu",
+    "Klämmar"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "house"
+   ],
+   "sn": "RA snapshot",
+   "su": "https://ra.co/events/2610696",
+   "on_": "Resident Advisor",
+   "ou": "https://ra.co/events/2610696",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring, sisemine brauser). Kaks allikat: RA 2610696 + kluub.ee Tallinn (23.59–05.00). FB eventi ei leidnud (Fonoteegi events-tabil polnud).",
+   "vu": "https://fonoteek.ee/"
   },
   {
    "d": "2027-01-01",
@@ -1122,6 +1278,35 @@
    "vu": "https://www.d-3.ee/"
   },
   {
+   "d": "2027-03-12",
+   "t": "klubi",
+   "n": "SIGNAAL: L Plus (SK)",
+   "a": "Dropzone Recordings toob esmakordselt Eestisse Slovakkia drum & bass'i veterani L Plusi (RAM, Viper, Liquicity); uksed 23.00, 18+",
+   "b": [
+    "L Plus (SK)"
+   ],
+   "v": "Kultuuriklubi Tempel",
+   "c": "mujal",
+   "g": [
+    "dnb"
+   ],
+   "sn": "Ticketer",
+   "su": "https://www.ticketer.ee/signaal-l-plus-parnu/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/985233961048512/",
+   "pu": "https://www.ticketer.ee/signaal-l-plus-parnu/",
+   "hind": {
+    "praegu": "12€ / 14,50€ / 25€",
+    "mark": "Early Bird 12€, eelmüük 14,50€, VIP 25€ + Ticketeri tasu",
+    "allikas": "Ticketer, kontrollitud 18.12.2026"
+   },
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Kaks allikat: Ticketer + FB event (Dropzone Recordings).",
+   "img": "pildid/signaallplussk.webp",
+   "linn": "Pärnu",
+   "vu": "https://www.klubitempel.ee/"
+  },
+  {
    "d": "2027-03-19",
    "t": "klubi",
    "n": "Pendulum DJ set (AUS)",
@@ -1140,6 +1325,30 @@
    "ou": "https://www.facebook.com/events/930790206581572/",
    "lisatud": "2026-10-30",
    "nb": "Silveri otsus 30.10.2026 (sweepi ülevaatus). Silver: sisse. Pilet/hind kontrollimata."
+  },
+  {
+   "d": "2027-03-19",
+   "t": "klubi",
+   "n": "4KORDA4: DJ Cosworth (UK)",
+   "a": "HARDLINE'i boss ja Swingers Labeli üks pool; kohalikud Kirja ja Snaiper; 21.00–04.00; rohkem TBA",
+   "b": [
+    "DJ Cosworth (UK)",
+    "Kirja",
+    "Snaiper"
+   ],
+   "v": "Bar IDA",
+   "c": "Tallinn",
+   "g": [
+    "bass",
+    "breaks"
+   ],
+   "sn": "IDA Radio FB events-tab",
+   "su": "https://www.facebook.com/IDARadio/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1938772450772792/",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring, sisemine brauser). Kaks allikat: FB event (4KORDA / IDA) + kluub.ee Tallinn. Pilet avaldamata.",
+   "vu": "https://www.facebook.com/IDARadio"
   },
   {
    "d": "2027-03-26",
