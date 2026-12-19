@@ -1,87 +1,13 @@
 {
- "tommatud": "2026-12-18",
+ "tommatud": "2026-12-19",
  "aken": {
-  "algus": "2026-12-18",
-  "lopp": "2027-02-16"
+  "algus": "2026-12-19",
+  "lopp": "2027-02-17"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 22,
+ "kirjeid": 20,
  "kirjed": [
-  {
-   "d": "2026-12-18",
-   "n": "TEMPLO by Maison Dio presents Lazare",
-   "algus": "2026-12-18T22:00:00.000",
-   "v": "Maison Dio Tallinn",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [],
-   "url": "https://ra.co/events/2597040",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-18",
-   "n": "Machine Nation",
-   "algus": "2026-12-18T23:59:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Merimell",
-    "KIRSMØDE"
-   ],
-   "g": [
-    "Drum & Bass",
-    "Techno"
-   ],
-   "url": "https://ra.co/events/2598361",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-18",
-   "n": "STEREO - 18.12 - Fonoteek",
-   "algus": "2026-12-18T23:00:00.000",
-   "v": "Fonoteek",
-   "ala": "Tallinn",
-   "b": [
-    "Muudu"
-   ],
-   "g": [
-    "House"
-   ],
-   "url": "https://ra.co/events/2603862",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-18",
-   "n": "WILD AFTER-SKI PARTY",
-   "algus": "2026-12-18T23:00:00.000",
-   "v": "TBA - Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Disco",
-    "Pop"
-   ],
-   "url": "https://ra.co/events/2606074",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-12",
-   "n": "Beats From The Vault",
-   "algus": "2026-12-12T22:00:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Tamhiis",
-    "Cly/Suva"
-   ],
-   "g": [
-    "Techno",
-    "EBM"
-   ],
-   "url": "https://ra.co/events/2607554",
-   "pilet": false
-  },
   {
    "d": "2026-12-19",
    "n": "𝑻𝑹𝑰𝑷𝑳𝑶𝑶𝑷 invites Kaspiann (FIN)",
@@ -191,6 +117,20 @@
    "pilet": false
   },
   {
+   "d": "2026-12-25",
+   "n": "BIRTHDAY CLUB",
+   "algus": "2026-12-25T23:00:00.000",
+   "v": "TBA - Venus Club",
+   "ala": "Tallinn",
+   "b": [],
+   "g": [
+    "Pop",
+    "Club"
+   ],
+   "url": "https://ra.co/events/2612612",
+   "pilet": false
+  },
+  {
    "d": "2026-12-26",
    "n": "Lights Out",
    "algus": "2026-12-26T23:00:00.000",
@@ -201,6 +141,20 @@
     "House"
    ],
    "url": "https://ra.co/events/2608316",
+   "pilet": false
+  },
+  {
+   "d": "2026-12-26",
+   "n": "CANDY SHOP",
+   "algus": "2026-12-26T23:00:00.000",
+   "v": "TBA - Venus Club",
+   "ala": "Tallinn",
+   "b": [],
+   "g": [
+    "Pop",
+    "R&B"
+   ],
+   "url": "https://ra.co/events/2612620",
    "pilet": false
   },
   {
@@ -275,6 +229,17 @@
     "House"
    ],
    "url": "https://ra.co/events/2609165",
+   "pilet": false
+  },
+  {
+   "d": "2027-01-08",
+   "n": "DIO INVITES · KARINSMATIC - ALL NIGHT LONG",
+   "algus": "2027-01-08T23:00:00.000",
+   "v": "Maison Dio Tallinn",
+   "ala": "Tallinn",
+   "b": [],
+   "g": [],
+   "url": "https://ra.co/events/2612710",
    "pilet": false
   },
   {

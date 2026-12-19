@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 817,
+ "count": 837,
  "entries": [
   {
    "sait": "www",
@@ -13497,6 +13497,28 @@
    "vu": "https://www.facebook.com/anemon12tln"
   },
   {
+   "sait": "www",
+   "d": "2026-10-22",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Pi21 — «Plastic Girl»",
+   "a": "debüüt-EP, 3 lugu, 11 min; alternatiivrokk (Tallinn), PEMS Records",
+   "b": [
+    "Pi21"
+   ],
+   "g": [
+    "alt",
+    "rock"
+   ],
+   "sn": "pi21.ee",
+   "su": "https://pi21.ee/",
+   "on_": "Spotify",
+   "ou": "https://open.spotify.com/album/4MkFXZS5xWHlcoT4mIXhIP",
+   "lisatud": "2026-11-18",
+   "nb": "lisatud 18.11.2026 Silveri palvel: bänd (Ed / Pi21) kirjutas ise skene.info Instagrami. Ilmumiskuupäev 22.10.2026 Spotify albumilehelt; teine allikas bändi IG @pi21band 22.10 postitus + reel „Plastic Girl EP is officially out“ (https://www.instagram.com/pi21band/). Žanr bändi enda IG-biost („Alternative Rock | Tallinn“). Spotify märgib selle Single'iks (3 lugu, 10:59), bänd nimetab EP-ks; bändi ainus reliis. Lood: Plastic Girl, Her Name In The Glass, Static Halo. ©/℗ 2026 PEMS Records.",
+   "img": "https://www.skene.info/pildid/pi21plasticgirl.webp"
+  },
+  {
    "sait": "klubi",
    "d": "2026-10-22",
    "d2": "25.10",
@@ -22731,6 +22753,561 @@
    "img": "https://www.skene.info/pildid/andresrootslouiedigmankonservatoorium.webp",
    "img_src": "fb:1391669420701934",
    "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Andres Roots & Louie Digman @ Valga Rockiklubi",
+   "b": [
+    "Andres Roots",
+    "Louie Digman"
+   ],
+   "v": "Valga Rockiklubi",
+   "c": "mujal",
+   "g": [
+    "bluus"
+   ],
+   "sn": "Rada7.ee FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1157649303512026/",
+   "a": "algus 20.00",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (Andres Roots + Valga Rockiklubi) + Rada7 FB events-tab.",
+   "lisatud": "2026-11-20",
+   "linn": "Valga",
+   "img": "https://www.skene.info/pildid/andresrootslouiedigmanvalgarockiklubi.webp",
+   "img_src": "fb:1157649303512026"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "DND + Pettunud Kodanik + Meelis „Hainz“ Hainsoo",
+   "a": "uksed 20.00; DND aasta viimane kontsert, Hainz akustilise soolokavaga",
+   "b": [
+    "DND",
+    "Pettunud Kodanik",
+    "Meelis „Hainz“ Hainsoo"
+   ],
+   "v": "Genialistide Klubi",
+   "c": "Tartu",
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "sn": "Tour Motor",
+   "su": "https://tourmotor.net/event/dnd-pettunud-kodanik-meelis-hainz-hainsoo-genialistide-klubi-tartu-141",
+   "pu": "https://tourmotor.net/event/list/tickets/141",
+   "nb": "lisatud sweepis 13.11.2026 Tour Motori lehelt (REEGLID §3 piletimüügi erand; korraldaja Gramophonetree Records). Hind kontrollimata.",
+   "lisatud": "2026-11-13",
+   "img": "https://www.skene.info/pildid/dndpettunudkodanikmeelishainzhainsoo.webp",
+   "vu": "https://genklubi.ee/"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Hip Hop Hangout @ Kultuuriklubi Tempel",
+   "b": [
+    "5LOOPS",
+    "Loodikud",
+    "Majaka Mandela",
+    "Carlotta",
+    "DJ Kayot",
+    "Don Nuki",
+    "Sänk",
+    "sPOOM",
+    "Loodikud Krew"
+   ],
+   "v": "Kultuuriklubi Tempel",
+   "c": "mujal",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Loodikud FB events-tab",
+   "su": "https://www.facebook.com/profile.php?id=61565948540767&sk=events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/3132941123719775/",
+   "a": "algus 20.00; räpi-live’id + DJ-d",
+   "hind": {
+    "praegu": "5 €",
+    "mark": "toetus",
+    "allikas": "FB event, kontrollitud 20.11.2026"
+   },
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (Loodikud, Carlotta, Tempel) + Rada7 FB events-tab.",
+   "lisatud": "2026-11-20",
+   "linn": "Pärnu",
+   "img": "https://rap.skene.info/pildid/hiphophangoutkultuuriklubitempel.webp",
+   "img_src": "fb:3132941123719775",
+   "vu": "https://www.klubitempel.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "KLAP | Klubi Neli",
+   "a": "21.00–05.00, club side alates 23.00; 20+; living room + club side; 'USB-pulga maffia' – vanemad leiud ja värske elektroonika",
+   "b": [
+    "KLAP",
+    "Kermo Murel",
+    "boipepperoni",
+    "QSLAP",
+    "Kurx",
+    "Mr. Miyagi"
+   ],
+   "v": "Klubi Neli",
+   "c": "Tartu",
+   "g": [
+    "electro"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/a62a3968-2d77-4467-bd51-e06dbc6b707a",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1152538774370327",
+   "pu": "https://gateme.com/et/klubineli/104672-klap-klubi-neli-1812/",
+   "hind": {
+    "praegu": "Early Bird 7 €, Regular Bird 9 € (piiratud), Fast Track 20 €",
+    "allikas": "GateMe ürituse leht, kontrollitud 13.12.2026"
+   },
+   "lisatud": "2026-12-13",
+   "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + GateMe piletileht (kuupäev, koosseis, hinnad kattuvad); FB event ou-s. Silt electro kluub.ee žanrisildist (GateMe kirjeldus ütleb ainult 'värske elektroonika') – 4PLAY | Klubi Neli pretsedent.",
+   "img": "https://klubi.skene.info/pildid/klapklubineli.webp"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Legendaarne Live: VK «Tiiser» albumiesitlus",
+   "a": "20.00–23.00; VK teise täispika albumi „Tiiser“ esitlus",
+   "b": [
+    "VK"
+   ],
+   "v": "Legendaarne Raadio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Legendaarne Raadio FB events-tab",
+   "su": "https://www.facebook.com/LegendaarneRaadio/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1912243573242552/",
+   "pu": "https://fienta.com/et/vk-tiiser",
+   "nb": "lisatud 11.12.2026 Silveri otsusega 1a (otsus 2026-12-11-vk-tiiser-legendaarne). FB event (Legendaarne Raadio + Kalev Villem) + Fienta.",
+   "lisatud": "2026-12-11",
+   "img": "https://rap.skene.info/pildid/legendaarnelivevktiiseralbumiesitlus.webp",
+   "vu": "https://www.facebook.com/LegendaarneRaadio"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Lein + Northwind + Vasari (FI) + Grom — Five Swords of Damnation Tour '26",
+   "a": "Leina tuur; bändi ainus Eesti kontsert 2026. aasta lõpuni ja esimene täiskoosseisus kodulinna-kontsert üle aasta",
+   "b": [
+    "Lein",
+    "Northwind",
+    "Vasari",
+    "Grom"
+   ],
+   "v": "SAAR CULT",
+   "c": "Tallinn",
+   "g": [
+    "black",
+    "metal"
+   ],
+   "sn": "IG @lein_bm",
+   "su": "https://www.instagram.com/p/Deoz-BhIPhM/",
+   "lisatud": "2026-10-18",
+   "nb": "lisatud 18.10.2026 Silveri sisendist (Leina IG tuuripostitus 18.10, Tallinna koosseis: Lein, Northwind, Vasari, Grom). FB eventi ja piletilinki 18.10 veel polnud — SAAR CULTi FB events-tab ei näidanud. Žanrid: Lein = black metal (IG handle lein_bm), Grom = Eesti black metal (Krypti/huvi.tallinn.ee kirjeldused), Vasari = Lohja (FI) extreme/black metal (Last.fm bio); Northwindi päritolu/žanr EI ole otseallikast kinnitatud. Kellaaeg ja hind avaldamata. | 13.11.2026 sweep: FB event leitud (Secret Face Productions + SAAR CULT) → ou. | 18.12.2026 sweep: hind FB eventist.",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1009834855498051/",
+   "img": "https://www.skene.info/pildid/leinnorthwindvasarifigromfiveswordsofdamnationtour26.webp",
+   "img_src": "fb:1009834855498051",
+   "hind": {
+    "praegu": "12€ / 15€",
+    "mark": "pilet 12/15€ (FB eventi järgi, eelmüügi link avaldamata)",
+    "allikas": "FB event, kontrollitud 18.12.2026"
+   },
+   "vu": "https://www.facebook.com/saarcult"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "Machine Nation 18.12",
+   "a": "23.59–08.00; Machine Nationi aasta viimane warehouse-pidu; 18+",
+   "b": [
+    "MANJI (NL)",
+    "Merimell",
+    "KIRSMØDE",
+    "Rästas",
+    "Sound In Noise",
+    "MHKL",
+    "Modest Intentions",
+    "Deadshot",
+    "Chulo"
+   ],
+   "v": "HALL",
+   "c": "Tallinn",
+   "g": [
+    "techno",
+    "hardstyle",
+    "dnb"
+   ],
+   "sn": "GateMe",
+   "su": "https://gateme.com/et/halltallinn/104516-machine-nation-1812/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1938695570433585/",
+   "pu": "https://gateme.com/et/halltallinn/104516-machine-nation-1812/",
+   "hind": {
+    "praegu": "eelmüük 25 €",
+    "allikas": "ürituse leht (GateMe), kontrollitud 20.11.2026"
+   },
+   "lisatud": "2026-11-20",
+   "nb": "Silveri otsus 20.11.2026 (vestluses: „mõlemad sisse“), oid 2026-11-20-machine-nation-hall. Kaks allikat: FB event (Merimell + Rada7.ee + HALL + Machine Nation; R 18.12 kl 23.45/23.59–08.00) + GateMe. Koosseis: „FULL LINE-UP: TBA“. ⚠ Žanrit ürituse leht EI nimeta; silt techno on Silveri otsuse alusel (valik a). | 04.12.2026 sweep: lisatud b | 18.12.2026 sweep: täiskoosseis FB eventist (techno + DnB lava), peaesineja MANJI (NL, raw hardstyle).",
+   "img": "https://klubi.skene.info/pildid/machinenation1812.webp",
+   "vu": "https://www.facebook.com/halltallinn"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Metal Friday: Maleva + Dreadpin",
+   "a": "Maleva 20. aastapäeva erikontsert + progressiivne metal Dreadpin; uksed 20.00, kontsert 22.00, 00.00 tasuta afterparty",
+   "b": [
+    "Maleva",
+    "Dreadpin"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "death",
+    "thrash",
+    "metal"
+   ],
+   "sn": "The Krypt FB events-tab",
+   "su": "https://www.facebook.com/thekrypt.tallinn/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1663294159139722/",
+   "pu": "https://fienta.com/maleva-dreadpin-thekrypt",
+   "hind": {
+    "praegu": "alates 13 €",
+    "allikas": "Fienta, kontrollitud 16.10.2026"
+   },
+   "lisatud": "2026-10-16",
+   "nb": "lisatud sweepis 16.10.2026. FB event (The Krypt) + Fienta (Sügis Productions).",
+   "img": "https://www.skene.info/pildid/metalfridaymalevadreadpin.webp",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "N&N, PRODIGYBOYS, LOTEY, JP&L at HELITEHAS",
+   "a": "kaks seanssi: 0+ kl 18.00 ja 16+ hiline seanss; piletid müügil alates 09.11 (tava 10-12 €, VIP 16-18 €, hind tõuseb)",
+   "b": [
+    "Noored ja Näljased",
+    "Prodigyboys",
+    "Lotey",
+    "Jooseppro & Lennu"
+   ],
+   "v": "Helitehas",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Helitehas FB events-tab",
+   "su": "https://www.facebook.com/events/2146926486031935/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1648847702923713/",
+   "pu": "https://gateme.com/et/helitehas/104518",
+   "hind": {
+    "praegu": "Hommik 10 €, Lõuna 12 €, Early VIP 16 €, Regular VIP 18 € (hiljem kallim)",
+    "allikas": "FB event 16+, 06.11.2026"
+   },
+   "nb": "lisatud 06.11.2026 SILVERI OTSUSEL (vastus '2. sisse'); ou = 16+ FB event, su = 0+ FB event (GateMe 104517); 16+ kellaaeg FB-s ebaselge (3 AM), seepärast mitte märgitud",
+   "lisatud": "2026-11-06",
+   "img": "https://rap.skene.info/pildid/nnprodigyboysloteyjplathelitehas.webp",
+   "vu": "https://helitehas.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "PRESSURE @ Kivi baar",
+   "a": "uksed 20.00, DJ-d 22.00–05.00; pühade-eelne drum & bassi ja muude bassiliinide öö",
+   "b": [
+    "Studios",
+    "SSS"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "dnb",
+    "bass"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/b1cc4ddb-bddb-4d24-a74a-d1adaffc3066",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1154131334062693",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ürituse leht (FB event), kontrollitud 13.12.2026"
+   },
+   "lisatud": "2026-12-13",
+   "nb": "lisatud postkastijooksus 13.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Allikad: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13) – SEIK(lus) pretsedent. Žanr 'Drum & Bass, Bass' ürituse enda tekstis.",
+   "img": "https://klubi.skene.info/pildid/pressurekivibaar.webp",
+   "img_src": "fb:1154131334062693"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Pi21 + Must Ruut + Night Flies @ Fort Bar",
+   "a": "algus 19.00; live @fort",
+   "b": [
+    "Pi21",
+    "Must Ruut",
+    "Night Flies"
+   ],
+   "v": "Fort Bar",
+   "c": "Tallinn",
+   "g": [
+    "alt",
+    "rock"
+   ],
+   "sn": "Fort Bar FB events-tab",
+   "su": "https://www.facebook.com/fortbar.tallinn/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1139424728904279/",
+   "nb": "lisatud sweepis 11.12.2026. FB event (Fort bar + Pi21 + Must Ruut), nähtud nii Fort Bari kui Pi21 events-tabis. Hinnainfot pole.",
+   "lisatud": "2026-12-11",
+   "img": "https://www.skene.info/pildid/pi21mustruutnightfliesfortbar.webp",
+   "img_src": "fb:1139424728904279"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "Planeet: Spordipäev @ WOW keskus",
+   "a": "20.00–04.00; Planeet toob «Kosmosesse Kaasa» albumi Saaremaale, lisaks 8 Saaremaa treeneri DJ-debüüt",
+   "b": [
+    "Planeet"
+   ],
+   "v": "WOW keskus",
+   "c": "mujal",
+   "linn": "Kuressaare",
+   "g": [
+    "dnb"
+   ],
+   "sn": "Planeet FB events-tab",
+   "su": "https://www.facebook.com/AudioPlaneet/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/976446628526545/",
+   "nb": "lisatud sweepis 04.12.2026; FB event (EMMid + Planeet)",
+   "lisatud": "2026-12-04",
+   "img": "https://klubi.skene.info/pildid/planeetspordipaevwowkeskus.webp",
+   "img_src": "fb:976446628526545"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "SAMM + Paula @ MOD",
+   "b": [
+    "SAMM",
+    "Paula"
+   ],
+   "v": "MOD",
+   "c": "Tallinn",
+   "g": [
+    "minimal",
+    "techno"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/b614d4e1-99a9-41c8-9ed3-d5c713244f00",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2375655739869037",
+   "a": "23.00–05.00, 20+; pehmem minimal ja teravam gruuv (hardgroove), Paula Piidivabriku ridadest",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee ja FB event, kontrollitud 01.12.2026"
+   },
+   "nb": "lisatud postkastijooksus 01.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (žanrisildid Minimal, Hardgroove) + FB event (SAMM, MOD.tln; R 18.12 kell 23, Paavli 9). Žanr ürituse enda tekstist ('pehmem minimal ja teravam gruuv').",
+   "lisatud": "2026-12-01",
+   "img": "https://klubi.skene.info/pildid/sammpaulamod.webp",
+   "img_src": "fb:2375655739869037",
+   "vu": "https://www.facebook.com/Modtln"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Singer Vinger x Kõrs 60",
+   "a": "23.00–05.00; Parun von Kõrsi 60. sünnipäeva pidu, laval Singer Vinger",
+   "b": [
+    "Singer Vinger"
+   ],
+   "v": "Ööklubi Maasikas",
+   "c": "Tartu",
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "sn": "Fienta (punk-otsing)",
+   "su": "https://fienta.com/et/kors60",
+   "pu": "https://fienta.com/et/kors60",
+   "hind": {
+    "praegu": "15 / 20 / 25 € (lennud)",
+    "allikas": "Fienta, 04.12.2026"
+   },
+   "nb": "lisatud sweepis 04.12.2026; piletimüüja leht (REEGLID §3 erand)",
+   "lisatud": "2026-12-04",
+   "img": "https://www.skene.info/pildid/singervingerxkors60.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "Stereo @ Fonoteek",
+   "b": [
+    "MHKL",
+    "ARU",
+    "MUUDU"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "house"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/5abb1532-e094-4498-b79a-3c738ae1557d",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1158315246948631",
+   "a": "23.00-04.00, 20+; aasta viimane Stereo, külaline MUUDU (Berliin)",
+   "pu": "https://gateme.com/fonoteek/104681-stereo-1812-fonoteek/",
+   "hind": {
+    "praegu": "10 € (FB Going kuni 00.00: 5 €, terve öö 7 €)",
+    "allikas": "GateMe, kontrollitud 09.12.2026"
+   },
+   "lisatud": "2026-12-09",
+   "nb": "lisatud postkastijooksus 09.12.2026 (samm 2c). Allikad: kluub.ee + FB event + GateMe (R 18.12 kl 23-04, korraldaja Foonika OÜ). Selle õhtu leht žanrit ei nimeta; 'house' sarja pretsedendist (Stereo 27.11 samade residentidega: 'house music all night').",
+   "img": "https://klubi.skene.info/pildid/stereofonoteek.webp",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Viljandi to the Max: I Am Bob + Beer Gardens",
+   "a": "bändid 22.00; Tallinna noise rock (I Am Bob) ja Tartu eksperimentaalne lo-fi art-punk (Beer Gardens)",
+   "b": [
+    "I Am Bob",
+    "Beer Gardens"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "linn": "Viljandi",
+   "g": [
+    "punk",
+    "alt"
+   ],
+   "sn": "Konservatoorium FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1811953506776619/",
+   "pu": "https://tourmotor.net/event/viljandi-to-the-max-i-am-bob-beer-gardens-143",
+   "hind": {
+    "praegu": "5–10 €",
+    "allikas": "FB event + Tour Motor, 04.12.2026"
+   },
+   "nb": "lisatud sweepis 04.12.2026; FB event (Live out of Jar + I Am Bob + Konservatoorium) + Tour Motor",
+   "lisatud": "2026-12-04",
+   "img": "https://www.skene.info/pildid/viljanditothemaxiambobbeergardens.webp",
+   "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-18",
+   "t": "kontsert",
+   "n": "Villu 63 — Tõrva",
+   "a": "kell 21.00; Villu Tamme (J.M.K.E.) sünnipäevakontsert",
+   "b": [
+    "Villu Tamme"
+   ],
+   "v": "Pubi Juudas",
+   "c": "mujal",
+   "linn": "Tõrva",
+   "g": [
+    "punk"
+   ],
+   "sn": "Ticketer",
+   "su": "https://www.ticketer.ee/villu-63-torva/",
+   "pu": "https://www.ticketer.ee/villu-63-torva/",
+   "nb": "lisatud sweepis 30.10.2026 Ticketeri esilehelt (sama sari mis 12.12 Räpina). REEGLID §3 piletimüügi erand. Hind kontrollimata. | 13.11.2026 sweep: Pubi Juudase FB event → ou.",
+   "lisatud": "2026-10-30",
+   "img": "https://www.skene.info/pildid/villu63torva.webp",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2123843698500365/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "WinterRave",
+   "a": "algus 23.00; 7 DJ-d, nimed avalikustatakse; dnb, techno, hardstyle",
+   "b": [
+    "K3NT",
+    "Blownoizer",
+    "MIQ",
+    "Whirl",
+    "Hardstyle Toys",
+    "SOX",
+    "Chulo"
+   ],
+   "v": "Madhouse",
+   "c": "mujal",
+   "linn": "Rapla",
+   "g": [
+    "dnb",
+    "techno",
+    "hardstyle"
+   ],
+   "sn": "Fienta (techno-otsing)",
+   "su": "https://fienta.com/et/winterrave",
+   "pu": "https://fienta.com/et/winterrave",
+   "nb": "lisatud sweepis 27.11.2026; piletimüüja leht (REEGLID §3 erand); žanrid lehelt | 04.12.2026 sweep: lisatud b",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/winterrave.webp"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-18",
+   "t": "klubi",
+   "n": "rämmar jõulud",
+   "a": "23.00–04.00, 18+; 5MIINUSTi jõulupidu, DJ-puldis kollektiivi omad + üllatus",
+   "b": [
+    "5MIINUST"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "5MIINUST FB events-tab",
+   "su": "https://www.facebook.com/5miinust/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1462207746122452/",
+   "pu": "https://gateme.com/D3Tallinn/104644-rammar-joulud-i-1812-i-d3",
+   "hind": {
+    "praegu": "10 € (eelmüük)",
+    "allikas": "FB event, 04.12.2026"
+   },
+   "nb": "lisatud sweepis 04.12.2026; FB event (5MIINUST + D3) + GateMe",
+   "lisatud": "2026-12-04",
+   "img": "https://rap.skene.info/pildid/rammarjoulud.webp",
+   "vu": "https://www.d-3.ee/"
   }
  ]
 }
