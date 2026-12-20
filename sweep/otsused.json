@@ -50,5 +50,29 @@
   ],
   "kontekst": "Leitud 16.12.2026 postkastijooksus punkti 1 kontrollides. Vaikeotsus (c) ei muuda midagi olemasolevat; ma ei kustuta kirjeid ilma sinu otsuseta.",
   "lisatud": "2026-12-16"
+ },
+ {
+  "oid": "paavli-nye-27-2026-12-31",
+  "kysimus": "Kas lisame klubi-saidile Paavli NYE'27 (N 31.12 kell 23–06, Paavli Kultuurivabrik, 5–10 €)? DJ-d ANCA B2B ALT666, BUBBLECUM, ERROR ERROR, MIA B2B KERSTEN KÕRGE, SQUASH + terve öö karaoke MOD-is; ürituse lehed žanri ei nimeta („DJs, karaoke“, „music to dance to, songs to sing“).",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa klubi-saidile (Tallinna alt-/underground-DJ-d: ERROR! ERROR! = Sveta Baari pidajad, BUBBLECUM = IDA Raadio sari), sildid ainult kinnitatava põhjal"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja: segapidu karaokega, elektroonilist põhižanrit ei kinnita ükski allikas (sama loogika nagu Buttercups @Paavli 19.12)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-25",
+  "lingid": [
+   "FB event: https://www.facebook.com/events/1134110226091559",
+   "Piletid Fienta (Flash Sale 7 €, tudeng 5 €): https://fienta.com/et/paavli-nye-27",
+   "kluub.ee: https://www.kluub.ee/et/events/tallinn/cdc72050-be17-43a2-a5af-fc1b19bcccc7",
+   "ERROR! ERROR! taust: https://refugeworldwide.com/artists/error-error"
+  ],
+  "kontekst": "Leitud 20.12.2026 kl 17 postkastijooksus (samm 2c, kluub.ee Tallinn, esiletõstetud üritus). Kaks allikat (kluub.ee + Fienta) kinnitavad kuupäeva, koha, hinna ja koosseisu; kahtlus on ainult žanris.",
+  "lisatud": "2026-12-20"
  }
 ]
