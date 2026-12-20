@@ -1,121 +1,13 @@
 {
- "tommatud": "2026-12-19",
+ "tommatud": "2026-12-20",
  "aken": {
-  "algus": "2026-12-19",
-  "lopp": "2027-02-17"
+  "algus": "2026-12-20",
+  "lopp": "2027-02-18"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 20,
+ "kirjeid": 13,
  "kirjed": [
-  {
-   "d": "2026-12-19",
-   "n": "𝑻𝑹𝑰𝑷𝑳𝑶𝑶𝑷 invites Kaspiann (FIN)",
-   "algus": "2026-12-19T23:00:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Kaspiann",
-    "Brenna Ryan"
-   ],
-   "g": [
-    "Techno"
-   ],
-   "url": "https://ra.co/events/2592899",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-19",
-   "n": "SOTTO CIELO: MERI, micaxsan, Stenisluv",
-   "algus": "2026-12-19T22:00:00.000",
-   "v": "Maison Dio Tallinn",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "House",
-    "Deep House"
-   ],
-   "url": "https://ra.co/events/2607221",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-19",
-   "n": "ost:pöör x Saal Stuudio",
-   "algus": "2026-12-19T20:00:00.000",
-   "v": "Saal Stuudio",
-   "ala": "Tallinn",
-   "b": [
-    "Dharma Doom",
-    "digidaria",
-    "Arto"
-   ],
-   "g": [
-    "Ambient",
-    "Downtempo"
-   ],
-   "url": "https://ra.co/events/2603794",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-19",
-   "n": "Selecta: Mozey (UK) at Tallinn",
-   "algus": "2026-12-19T22:00:00.000",
-   "v": "D3",
-   "ala": "Tallinn",
-   "b": [
-    "Mozey"
-   ],
-   "g": [
-    "Drum & Bass"
-   ],
-   "url": "https://ra.co/events/2579779",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-19",
-   "n": "Funk Embassy: SOUL TRAIN",
-   "algus": "2026-12-19T23:00:00.000",
-   "v": "Fonoteek",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Disco",
-    "Funk / Soul"
-   ],
-   "url": "https://ra.co/events/2603690",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-19",
-   "n": "GUILTY PLEASURES – CHRISTMAS SPECIAL",
-   "algus": "2026-12-19T23:00:00.000",
-   "v": "TBA - Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Disco",
-    "Pop"
-   ],
-   "url": "https://ra.co/events/2606115",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-12",
-   "n": "Beats From The Vault",
-   "algus": "2026-12-12T22:00:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Tamhiis",
-    "Cly/Suva"
-   ],
-   "g": [
-    "Techno",
-    "EBM"
-   ],
-   "url": "https://ra.co/events/2607554",
-   "pilet": false
-  },
   {
    "d": "2026-12-25",
    "n": "BIRTHDAY CLUB",

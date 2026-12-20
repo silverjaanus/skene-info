@@ -11122,6 +11122,156 @@
    "lisatud": "2026-12-11",
    "img": "pildid/pi21mustruutnightfliesfortbar.webp",
    "img_src": "fb:1139424728904279"
+  },
+  {
+   "d": "2026-12-19",
+   "lisatud": "2026-08-18",
+   "t": "kontsert",
+   "n": "Maustetytöt (FIN)",
+   "a": "Soome süntesaator-rock/pop duo; D3, uksed 20:00",
+   "b": [
+    "Maustetytöt"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "rock",
+    "pop"
+   ],
+   "sn": "Ticketer",
+   "su": "https://www.ticketer.ee/maustetytot-d3-tallinn/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1654041912549043/",
+   "pu": "https://www.ticketer.ee/maustetytot-d3-tallinn/",
+   "nb": "lisatud 18.08.2026, SILVERI OTSUS 18.08: piiripealne žanr, läheb peasaidile siltidega rock/pop. Allikad Ticketer + FB event.",
+   "img": "pildid/maustetytotfin.webp",
+   "vu": "https://www.d-3.ee/"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Týr + Twilight Force + Dragonland + Vanaheim",
+   "b": [
+    "Týr",
+    "Twilight Force",
+    "Dragonland",
+    "Vanaheim"
+   ],
+   "v": "Helitehas",
+   "c": "Tallinn",
+   "g": [
+    "folk",
+    "power"
+   ],
+   "sn": "Metal Storm",
+   "su": "https://metalstorm.net/events/event.php?event_id=235450",
+   "img": "pildid/tyrtwilightforcedragonlandvanaheim.webp",
+   "pu": "https://www.piletilevi.ee/piletid/Z55JPNTJJY/tyr-twilight-force-dragonland-vanaheim-2026-eu-tour",
+   "nb": "10.08.2026 sweep: piletilink lisatud (Piletilevi) | 02.10.2026 sweep: lisatud ürituse FB event `ou`-sse (korraldaja FB events-tabist); agregaator jääb `su`-le.",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2075150636748018/",
+   "vu": "https://helitehas.ee/"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Andres Roots & Louie Digman @ Kidrakuur",
+   "b": [
+    "Andres Roots",
+    "Louie Digman"
+   ],
+   "v": "Kidrakuur Kultuuriklubi",
+   "c": "Tallinn",
+   "g": [
+    "bluus"
+   ],
+   "sn": "Kidrakuur FB events-tab",
+   "su": "https://www.facebook.com/KidrakuurKultuuriklubi/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1423297816173491/",
+   "a": "algus 21.00",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Kidrakuuri FB events-tab.",
+   "lisatud": "2026-11-20",
+   "img": "pildid/andresrootslouiedigmankidrakuur.webp",
+   "img_src": "fb:1423297816173491"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Sünge Sünkar 32: The Belka / Mai Skizo / Kuriks",
+   "b": [
+    "The Belka",
+    "Mai Skizo",
+    "Kuriks"
+   ],
+   "v": "Kultuuriklubi Tempel",
+   "c": "mujal",
+   "g": [
+    "rock",
+    "alt"
+   ],
+   "sn": "Mai Skizo FB events-tab",
+   "su": "https://www.facebook.com/MaiSkizo/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/3041820366155000/",
+   "a": "algus 21.00; The Belka 32. sünnipäev, grunge",
+   "pu": "https://sviby.com/et/e/2e5wuj",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (Tempel, Kuriks jt) + Sviby piletileht.",
+   "lisatud": "2026-11-20",
+   "linn": "Pärnu",
+   "img": "pildid/sungesunkar32thebelkamaiskizokuriks.webp",
+   "vu": "https://www.klubitempel.ee/"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Metal Saturday: YOMI (LV) + INNERSPELL",
+   "b": [
+    "YOMI (LV)",
+    "INNERSPELL"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%b4%f0%9d%92%86%f0%9d%92%95%f0%9d%92%82%f0%9d%92%8d-%f0%9d%91%ba%f0%9d%92%82%f0%9d%92%95%f0%9d%92%96%f0%9d%92%93%f0%9d%92%85%f0%9d%92%82%f0%9d%92%9a-yomi-lv-innerspell/",
+   "ou": "https://www.facebook.com/events/1619036785941201/",
+   "on_": "Facebook event",
+   "pu": "https://fienta.com/yomi-innerspell-thekrypt",
+   "lisatud": "2026-12-11",
+   "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
+   "img": "pildid/metalsaturdayyomilvinnerspell.webp",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Sõpruse Puiestee: aastalõpukontsert «Rahu, ainult rahu»",
+   "a": "aastalõpukontsert Pärnu Kontserdimajas, 25. juubeliaasta eel; algus 19.00",
+   "b": [
+    "Sõpruse Puiestee"
+   ],
+   "v": "Pärnu Kontserdimaja",
+   "c": "mujal",
+   "g": [
+    "rock",
+    "alt"
+   ],
+   "sn": "Piletimaailm",
+   "su": "https://www.piletimaailm.com/performances/155536-sopruse-puiestee-aastalopukontsert",
+   "on_": "Piletilevi",
+   "ou": "https://www.piletilevi.ee/piletid/XUF6UGS6BB/sopruse-puiestee-rahu-ainult-rahu",
+   "pu": "https://www.piletilevi.ee/piletid/XUF6UGS6BB/sopruse-puiestee-rahu-ainult-rahu",
+   "hind": {
+    "praegu": "42€",
+    "allikas": "Piletimaailm, kontrollitud 18.12.2026"
+   },
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Allikad: Piletimaailm + Piletilevi + Sõpruse Puiestee FB postitus (19.12 Pärnus).",
+   "img": "pildid/soprusepuiesteeaastalopukontsertrahuainultrahu.webp",
+   "linn": "Pärnu"
   }
  ]
 }

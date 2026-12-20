@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 837,
+ "count": 854,
  "entries": [
   {
    "sait": "www",
@@ -23308,6 +23308,474 @@
    "lisatud": "2026-12-04",
    "img": "https://rap.skene.info/pildid/rammarjoulud.webp",
    "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "4 THE RECORD | Klubi Neli",
+   "b": [
+    "Kyka",
+    "Püha Johannes",
+    "Bassofsky"
+   ],
+   "v": "Klubi Neli",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "disco"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/e4a7d0b3-cb43-4575-a5d6-4f878236ee4b",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1088587790912895",
+   "pu": "https://gateme.com/et/klubineli/104673-4-the-record-klubi-neli-1912/",
+   "a": "21.00–05.00; 20+; 4 THE RECORDi detsembrinumber – living room: Kyka, Püha Johannes (house, deep house, disko); club side alates 23.00: Bassofsky (hiphop, pop, elektroonika)",
+   "hind": {
+    "praegu": "21.00–23.00 tasuta, 23.00–01.00 5 €, alates 01.00 9 €, Fast Track 15 €",
+    "allikas": "GateMe ürituse leht, kontrollitud 19.12.2026"
+   },
+   "nb": "lisatud postkastijooksus 19.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (+ FB event) ja GateMe piletileht (korraldaja Music Academy OÜ). Sildid house + disco ürituse kirjeldusest ('elutuba house'i ja disko päralt').",
+   "lisatud": "2026-12-19"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Andres Roots & Louie Digman @ Kidrakuur",
+   "b": [
+    "Andres Roots",
+    "Louie Digman"
+   ],
+   "v": "Kidrakuur Kultuuriklubi",
+   "c": "Tallinn",
+   "g": [
+    "bluus"
+   ],
+   "sn": "Kidrakuur FB events-tab",
+   "su": "https://www.facebook.com/KidrakuurKultuuriklubi/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1423297816173491/",
+   "a": "algus 21.00",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event + Kidrakuuri FB events-tab.",
+   "lisatud": "2026-11-20",
+   "img": "https://www.skene.info/pildid/andresrootslouiedigmankidrakuur.webp",
+   "img_src": "fb:1423297816173491"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Euphorix @ Club NINE",
+   "a": "23.00–07.00, 18+; techno & hard techno, trance & hard trance, hard dance, psy",
+   "b": [
+    "DJ TKKR",
+    "DJ ORXRO",
+    "DJ Chaotica"
+   ],
+   "v": "Club NINE",
+   "c": "Tallinn",
+   "g": [
+    "techno",
+    "trance",
+    "hard dance",
+    "psytrance"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/47a78652-69ae-497a-8cf4-2ae97d34e8e0",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1144460238485628",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee, kontrollitud 11.12.2026"
+   },
+   "nb": "lisatud postkastijooksus 11.12.2026 kell 17 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (sildid Techno, Hard Techno, Trance; tasuta) + FB event (Club NINE ja Kristjan Tammaa; L 19.12 kell 23–07, Tulika 9/11). Žanr ürituse enda tekstist. kluub.ee kellaaeg 19–03 on vale, FB ja tekst ütlevad uksed 23.00.",
+   "lisatud": "2026-12-11",
+   "img": "https://klubi.skene.info/pildid/euphorixclubnine.webp",
+   "img_src": "fb:1144460238485628"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Funk Embassy: Soul Train @ Fonoteek",
+   "a": "23.00; disco / funk / soul",
+   "b": [
+    "Funk Embassy"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "disco"
+   ],
+   "sn": "Resident Advisor",
+   "su": "https://ra.co/events/2603690",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2253193582215194/",
+   "nb": "lisatud sweepis 11.12.2026. RA (ra_snapshot) + FB event (Fonoteek).",
+   "lisatud": "2026-12-11",
+   "img": "https://klubi.skene.info/pildid/funkembassysoultrainfonoteek.webp",
+   "img_src": "fb:2253193582215194",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Jan Blomqvist (DE) @ Tallinna Kruiisiterminal",
+   "b": [
+    "Jan Blomqvist (DE)",
+    "Bombossa Brothers",
+    "Pyfel",
+    "Jan René Lai"
+   ],
+   "v": "Kruiisiterminal",
+   "c": "Tallinn",
+   "g": [
+    "house",
+    "techno",
+    "melodic"
+   ],
+   "sn": "Momentum",
+   "su": "https://momentumofc.ee/",
+   "on_": "Fienta",
+   "ou": "https://fienta.com/et/jan-blomqvist",
+   "pu": "https://fienta.com/et/jan-blomqvist",
+   "a": "23.00–05.00; Momentum peosari, Jan Blomqvist live",
+   "nb": "lisatud 26.11.2026 Silveri otsusega (vastus 'A' Blomqvisti otsustuspunktile). Kaks allikat: Fienta piletileht + korraldaja Momentum koduleht (Fienta uudiskirjast). Üritusel alamžanri silti pole ('elektroonilise muusika pidudesari'); sildid house/techno/melodic Lane 8 21.11 (sama korraldaja) pretsedendil. FB eventi ei leitud; hinda Fienta leht tekstina ei näidanud.",
+   "lisatud": "2026-11-26",
+   "img": "https://klubi.skene.info/pildid/janblomqvistdetallinnakruiisiterminal.webp"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Masta Robusta «Reipaid Ridu Rezzidel Radadel» EP + 12\" vinüüli esitluspidu",
+   "a": "21.00–02.00; EP + vinüüli esitlus ja live",
+   "b": [
+    "Masta Robusta"
+   ],
+   "v": "Konk",
+   "c": "Tartu",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Konk FB events-tab",
+   "su": "https://www.facebook.com/profile.php?id=61593812049749&sk=events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2268254493897060/",
+   "pu": "https://fienta.com/et/masta-robusta-ep-ja-12-vinuuli-esitluspidu",
+   "nb": "lisatud sweepis 06.11.2026; 2. allikas Fienta",
+   "lisatud": "2026-11-06",
+   "img": "https://rap.skene.info/pildid/mastarobustareipaidridurezzidelradadelep12vinuuliesitluspidu.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-19",
+   "lisatud": "2026-08-18",
+   "t": "kontsert",
+   "n": "Maustetytöt (FIN)",
+   "a": "Soome süntesaator-rock/pop duo; D3, uksed 20:00",
+   "b": [
+    "Maustetytöt"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "rock",
+    "pop"
+   ],
+   "sn": "Ticketer",
+   "su": "https://www.ticketer.ee/maustetytot-d3-tallinn/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1654041912549043/",
+   "pu": "https://www.ticketer.ee/maustetytot-d3-tallinn/",
+   "nb": "lisatud 18.08.2026, SILVERI OTSUS 18.08: piiripealne žanr, läheb peasaidile siltidega rock/pop. Allikad Ticketer + FB event.",
+   "img": "https://www.skene.info/pildid/maustetytotfin.webp",
+   "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Merry Glitchmas: Glitch Please fundraiser",
+   "a": "18.00–03.00; Glitch Please'i ja Helinihe aastalõpupidu, uued reliisid müügil",
+   "b": [
+    "Modulshtein",
+    "Glitch Korts x Tuulikki Bartosik",
+    "Taavi Tulev",
+    "Kiwanoid",
+    "Galaktlan",
+    "Art Imitation",
+    "Oudeis",
+    "MIA",
+    "Käärkäsi",
+    "Martin Jõela",
+    "Stunfisk (VJ)"
+   ],
+   "v": "Erinevate Tubade Klubi",
+   "c": "Tallinn",
+   "g": [
+    "electro",
+    "breaks",
+    "dnb"
+   ],
+   "sn": "Helinihe / Glitch Please FB events-tab",
+   "su": "https://www.facebook.com/profile.php?id=61589881223213&sk=events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1798251005053344/",
+   "pu": "https://fienta.com/et/merry-glitchmas-glitch-please-fundraiser",
+   "nb": "lisatud sweepis 11.12.2026. FB event (Glitch Please, ETK jt) + Fienta (täiskoosseis Fienta lehelt: IDM, breakcore, jungle).",
+   "lisatud": "2026-12-11",
+   "img": "https://klubi.skene.info/pildid/merryglitchmasglitchpleasefundraiser.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Metal Saturday: YOMI (LV) + INNERSPELL",
+   "b": [
+    "YOMI (LV)",
+    "INNERSPELL"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%b4%f0%9d%92%86%f0%9d%92%95%f0%9d%92%82%f0%9d%92%8d-%f0%9d%91%ba%f0%9d%92%82%f0%9d%92%95%f0%9d%92%96%f0%9d%92%93%f0%9d%92%85%f0%9d%92%82%f0%9d%92%9a-yomi-lv-innerspell/",
+   "ou": "https://www.facebook.com/events/1619036785941201/",
+   "on_": "Facebook event",
+   "pu": "https://fienta.com/yomi-innerspell-thekrypt",
+   "lisatud": "2026-12-11",
+   "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
+   "img": "https://www.skene.info/pildid/metalsaturdayyomilvinnerspell.webp",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "SPLASH! 4TH B-DAY at Studio",
+   "a": "23.00–04.00; Studio hip-hop-klubiõhtute sarja 4. sünnipäev",
+   "b": [
+    "KALAMEES",
+    "BELOFF",
+    "TRAPM"
+   ],
+   "v": "Studio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "kluub.ee Tallinn",
+   "su": "https://www.kluub.ee/et/events/tallinn/17648aab-d8a3-4be9-9c72-616e59aeda26",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1442279751039027",
+   "pu": "https://gateme.com/studio/104609-splash-4th-b-day-at-studio-1912/",
+   "hind": {
+    "praegu": "7–20 € (naistele FB Going alusel kuni 00.00 tasuta)",
+    "allikas": "kluub.ee / GateMe, 09.12.2026"
+   },
+   "nb": "lisatud 11.12.2026 Silveri otsusega 3a (otsus 2026-12-09-splash-4th-bday-studio). kluub.ee + FB event + GateMe.",
+   "lisatud": "2026-12-11",
+   "img": "https://rap.skene.info/pildid/splash4thbdayatstudio.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Selecta: Mozey (UK)",
+   "b": [
+    "Mozey (UK)"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "dnb"
+   ],
+   "sn": "Resident Advisor",
+   "su": "https://ra.co/events/2579779",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1189954200363190/",
+   "a": "23.00–04.00; jump-up drum & bass",
+   "pu": "https://gateme.com/D3Tallinn/104427-selecta-mozey-uk-tallinn",
+   "nb": "lisatud sweepis 20.11.2026. Kolm allikat: FB event (Selecta + D3), RA (2579779), GateMe. 13.11 sweepil oli ainult RA — nüüd kinnitatud.",
+   "lisatud": "2026-11-20",
+   "img": "https://klubi.skene.info/pildid/selectamozeyuk.webp",
+   "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Sotto Cielo: MERI, micaxsan, Stenisluv",
+   "b": [
+    "MERI",
+    "micaxsan",
+    "Stenisluv"
+   ],
+   "v": "Maison Dio",
+   "c": "Tallinn",
+   "g": [
+    "house"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/10931dab-e19b-4f45-a58c-b0edf01a8c8e",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/29213887358275496",
+   "a": "22.00-04.00; house-õhtu, külaline MERI (Rulers of the Deep, Raadio 2)",
+   "pu": "https://gateme.com/et/event/104651/",
+   "hind": {
+    "praegu": "eelmüük 15 €, uksel 20 €",
+    "allikas": "GateMe, kontrollitud 09.12.2026"
+   },
+   "lisatud": "2026-12-09",
+   "nb": "lisatud postkastijooksus 09.12.2026 (samm 2c). Allikad: kluub.ee + FB event + GateMe (L 19.12 kl 22-04, korraldaja Hurmur OÜ). Žanr ürituse enda tekstist ('õhtu pühendatakse house-muusikale'). Erinevalt Dio Invites sarjast (Dio-pretsedent: žanr laiali) on siin žanr selgelt kirjas; Sotto Cielo 05.12 jäi välja ainult žanriinfo puudumise tõttu.",
+   "img": "https://klubi.skene.info/pildid/sottocielomerimicaxsanstenisluv.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Sõpruse Puiestee: aastalõpukontsert «Rahu, ainult rahu»",
+   "a": "aastalõpukontsert Pärnu Kontserdimajas, 25. juubeliaasta eel; algus 19.00",
+   "b": [
+    "Sõpruse Puiestee"
+   ],
+   "v": "Pärnu Kontserdimaja",
+   "c": "mujal",
+   "g": [
+    "rock",
+    "alt"
+   ],
+   "sn": "Piletimaailm",
+   "su": "https://www.piletimaailm.com/performances/155536-sopruse-puiestee-aastalopukontsert",
+   "on_": "Piletilevi",
+   "ou": "https://www.piletilevi.ee/piletid/XUF6UGS6BB/sopruse-puiestee-rahu-ainult-rahu",
+   "pu": "https://www.piletilevi.ee/piletid/XUF6UGS6BB/sopruse-puiestee-rahu-ainult-rahu",
+   "hind": {
+    "praegu": "42€",
+    "allikas": "Piletimaailm, kontrollitud 18.12.2026"
+   },
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring). Allikad: Piletimaailm + Piletilevi + Sõpruse Puiestee FB postitus (19.12 Pärnus).",
+   "img": "https://www.skene.info/pildid/soprusepuiesteeaastalopukontsertrahuainultrahu.webp",
+   "linn": "Pärnu"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Sünge Sünkar 32: The Belka / Mai Skizo / Kuriks",
+   "b": [
+    "The Belka",
+    "Mai Skizo",
+    "Kuriks"
+   ],
+   "v": "Kultuuriklubi Tempel",
+   "c": "mujal",
+   "g": [
+    "rock",
+    "alt"
+   ],
+   "sn": "Mai Skizo FB events-tab",
+   "su": "https://www.facebook.com/MaiSkizo/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/3041820366155000/",
+   "a": "algus 21.00; The Belka 32. sünnipäev, grunge",
+   "pu": "https://sviby.com/et/e/2e5wuj",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (Tempel, Kuriks jt) + Sviby piletileht.",
+   "lisatud": "2026-11-20",
+   "linn": "Pärnu",
+   "img": "https://www.skene.info/pildid/sungesunkar32thebelkamaiskizokuriks.webp",
+   "vu": "https://www.klubitempel.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "TRIPLOOP invites Kaspiann (FIN)",
+   "b": [
+    "Kaspiann (FIN)",
+    "Punch",
+    "Unitøne",
+    "Brenna Ryan"
+   ],
+   "v": "HALL",
+   "c": "Tallinn",
+   "g": [
+    "techno"
+   ],
+   "sn": "HALL FB events-tab",
+   "su": "https://www.facebook.com/halltallinn/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1909012816748721/",
+   "a": "algus 23.00; hüpnootiline / psühhedeeliline techno",
+   "pu": "https://gateme.com/halltallinn/104577-triploop-invites-kaspiann-fin",
+   "nb": "lisatud sweepis 20.11.2026. Kaks allikat: FB event (TRIPLOOP + HALL) + GateMe.",
+   "lisatud": "2026-11-20",
+   "img": "https://klubi.skene.info/pildid/triploopinviteskaspiannfin.webp",
+   "vu": "https://www.facebook.com/halltallinn"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-19",
+   "t": "klubi",
+   "n": "Tartu Massive: PLANEET «Kosmosesse Kaasa» esitluspidu",
+   "a": "23.00–04.00, 18+; Planeedi kolmanda albumi esitlus",
+   "b": [
+    "Planeet",
+    "Kling",
+    "Rabelus FM",
+    "Deffenlo",
+    "Romm & Moose"
+   ],
+   "v": "Klubi Gutenberg",
+   "c": "Tartu",
+   "g": [
+    "dnb"
+   ],
+   "sn": "Planeet / Tartu Massive FB events-tab",
+   "su": "https://www.facebook.com/TartuMassive/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1163632999553065/",
+   "pu": "https://www.ticketer.ee/tartu-massive-planeet",
+   "hind": {
+    "praegu": "10 € / 13 € / 15 € (lennud) + Ticketeri tasu",
+    "allikas": "Ticketer, 27.11.2026"
+   },
+   "nb": "lisatud sweepis 27.11.2026; FB event + Ticketer",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/tartumassiveplaneetkosmosessekaasaesitluspidu.webp",
+   "vu": "https://www.klubigutenberg.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-19",
+   "t": "kontsert",
+   "n": "Týr + Twilight Force + Dragonland + Vanaheim",
+   "b": [
+    "Týr",
+    "Twilight Force",
+    "Dragonland",
+    "Vanaheim"
+   ],
+   "v": "Helitehas",
+   "c": "Tallinn",
+   "g": [
+    "folk",
+    "power"
+   ],
+   "sn": "Metal Storm",
+   "su": "https://metalstorm.net/events/event.php?event_id=235450",
+   "img": "https://www.skene.info/pildid/tyrtwilightforcedragonlandvanaheim.webp",
+   "pu": "https://www.piletilevi.ee/piletid/Z55JPNTJJY/tyr-twilight-force-dragonland-vanaheim-2026-eu-tour",
+   "nb": "10.08.2026 sweep: piletilink lisatud (Piletilevi) | 02.10.2026 sweep: lisatud ürituse FB event `ou`-sse (korraldaja FB events-tabist); agregaator jääb `su`-le.",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2075150636748018/",
+   "vu": "https://helitehas.ee/"
   }
  ]
 }
