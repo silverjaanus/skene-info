@@ -303,31 +303,6 @@
    "lisatud": "2026-12-18"
   },
   {
-   "d": "2026-12-23",
-   "t": "kontsert",
-   "n": "Sektor Gaza tribuutkontsert: Spektr Glaza",
-   "a": "19.00–23.00; «Ночь перед Рождеством» — Sektor Gaza tribuutbänd Spektr Glaza",
-   "b": [
-    "Spektr Glaza"
-   ],
-   "v": "Privé Live Club",
-   "c": "Tallinn",
-   "g": [
-    "punk",
-    "rock"
-   ],
-   "sn": "Fienta (rock-otsing)",
-   "su": "https://fienta.com/et/noch-pered-rozhdestvom-sektor-gaza-tribyut-koncert",
-   "pu": "https://fienta.com/et/noch-pered-rozhdestvom-sektor-gaza-tribyut-koncert",
-   "hind": {
-    "praegu": "20,50 €",
-    "allikas": "Fienta, 04.12.2026"
-   },
-   "nb": "lisatud sweepis 04.12.2026; piletimüüja leht (REEGLID §3 erand); tribuudiõhtu pretsedent (Kino laulude õhtu, Patarei)",
-   "lisatud": "2026-12-04",
-   "img": "pildid/sektorgazatribuutkontsertspektrglaza.webp"
-  },
-  {
    "d": "2026-12-26",
    "t": "kontsert",
    "n": "Sõpruse Puiestee + Vennaskond: aastalõpukontsert Tartus",
@@ -618,6 +593,35 @@
    "vu": "https://www.kultuurivabrik.ee/"
   },
   {
+   "d": "2027-01-23",
+   "t": "kontsert",
+   "n": "Metaltraveli 27. sünnipäev: Patarei (Metallica tribuut) + DJ Saviste",
+   "a": "uksed 18.00; Metal Travel Agency aastapidu – Metallica tribuutbänd Patarei, DJ Saviste, Müstika Stuudio metal-fusion kõhutantsu-show, reisiloterii ja viktoriin",
+   "b": [
+    "Patarei",
+    "DJ Saviste"
+   ],
+   "v": "Rockclub Tapper",
+   "c": "Tallinn",
+   "g": [
+    "metal",
+    "heavy",
+    "thrash"
+   ],
+   "sn": "kontaktivorm",
+   "su": "https://events.musicofourdesire.com/event/vsyb-metaltraveli-27-sunnipaev-live-tallinn-estonia",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/3209145062809637",
+   "pu": "https://metaltravel.net/et/trip/metaltravel-27/",
+   "hind": {
+    "praegu": "20–25 €",
+    "allikas": "musicofourdesire.com, kontrollitud 21.12.2026"
+   },
+   "lisatud": "2026-12-21",
+   "nb": "kontaktivorm 16.12.2026; FB event + musicofourdesire.com (žanr heavy/thrash metal agregaatorilt, Metallica tribuut). Silveri otsus 21.12.2026 (vastus '2a'): ERAND tribuudireeglist – MTA traditsiooniline aastapidu. Ei ole pretsedent uutele tribuudiõhtutele.",
+   "vu": "https://www.tapper.ee/"
+  },
+  {
    "d": "2027-01-28",
    "t": "kontsert",
    "n": "The Rasmus",
@@ -726,29 +730,21 @@
   {
    "d": "2027-02-13",
    "t": "kontsert",
-   "n": "Nirvana Tribute",
-   "a": "algus 19.00; rahvusvaheliselt tuuritav Nirvana tribuutbänd",
-   "b": [
-    "The Ultimate Nirvana Tribute"
-   ],
-   "v": "Privé Live Club",
+   "n": "Wacken Metal Battle Estonia 2027 – finaal",
+   "a": "Eesti finaal; võitja esindab Eestit Wacken Open Air 2027 Metal Battle'il. Finalistid selgumata (registreerimine kuni 24.12.2026 kl 23.59, avatud kõigile Eesti raskemuusikabändidele)",
+   "b": [],
+   "v": "Rockclub Tapper",
    "c": "Tallinn",
    "g": [
-    "rock",
-    "alt"
+    "metal"
    ],
-   "sn": "Privé FB events-tab",
-   "su": "https://www.facebook.com/clubprive/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1137952482115885/",
-   "pu": "https://ticketshop.ee/en/events/108431",
-   "hind": {
-    "praegu": "alates 20 €",
-    "allikas": "ticketshop.ee, 27.11.2026"
-   },
-   "nb": "lisatud sweepis 27.11.2026; FB event + ticketshop.ee; tribuudiõhtu pretsedent",
-   "lisatud": "2026-11-27",
-   "img": "pildid/nirvanatribute.webp"
+   "sn": "Eesti Raskemuusikaliidu uudiskiri 21.12.2026",
+   "su": "https://www.metal-battle.com/estonia/",
+   "on_": "Wacken Metal Battle",
+   "ou": "https://www.metal-battle.com/estonia/",
+   "lisatud": "2026-12-21",
+   "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + metal-battle.com/estonia (13.02.2027 Tapper). Piletiinfot veel pole; finalistid lisada, kui avalikustatakse.",
+   "vu": "https://www.tapper.ee/"
   },
   {
    "d": "2027-02-14",
@@ -1032,6 +1028,44 @@
    "on_": "infernofestival.no",
    "ou": "https://infernofestival.no/",
    "nb": "lisatud sweepis 28.07.2026; kuupaev loetud ametliku lehe kehast. Koosseis TBA | 24.08.2026: `tba` VOETUD MAHA — vali tahendab koodis 'kuupaev pole kinnitatud' (index.html fmt), mitte 'koosseis avaldamata'. Kuupaev on allikaga kinnitatud; koosseis on endiselt avaldamata (b tuhi = ulevaatuskoht, HANDOVER §1). | 02.10.2026 sweep: infernofestival.no/artists (2027) avaldas 27 nime — välisfestivalil teadlik headliner-valik (REEGLID §4)."
+  },
+  {
+   "d": "2027-04-08",
+   "t": "kontsert",
+   "n": "TMW 2027: Metal Stage (Metal Lava)",
+   "a": "algus 19.00; Tallinn Music Weeki metal-lava, kureerib Eesti Raskemuusikaliit; 6 esinejat (lubatud UK, Norra, 1–2 Eesti bändi), koosseis avalikustamata",
+   "b": [],
+   "v": "Telliskivi Roheline saal",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "Eesti Raskemuusikaliidu uudiskiri 21.12.2026",
+   "su": "https://tmw.ee/schedule",
+   "on_": "TMW",
+   "ou": "https://tmw.ee/events/metal-stage",
+   "pu": "https://www.piletilevi.ee/piletid/BZEK7LK64S/tmw-2027-metal-lava",
+   "lisatud": "2026-12-21",
+   "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + tmw.ee ürituseleht (08.04 19.00 Roheline saal, artistid TBA). Hinda lehel pole. Uudiskirja FB event: https://fb.me/e/5hv4rtCbE"
+  },
+  {
+   "d": "2027-04-10",
+   "t": "kontsert",
+   "n": "TMW 2027: Baltic Metal Battle – finaal",
+   "a": "algus 19.00; esimene Eesti-Läti-Leedu ühine raskemuusikakonkurss, 6 finalisti (2 igast riigist), rahvusvaheline žürii; peaauhind esinemine Mystic Festivalil (Poola)",
+   "b": [],
+   "v": "Telliskivi Roheline saal",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "Eesti Raskemuusikaliidu uudiskiri 21.12.2026",
+   "su": "https://tmw.ee/schedule",
+   "on_": "TMW",
+   "ou": "https://tmw.ee/events/baltic-metal-battle-finals",
+   "pu": "https://www.piletilevi.ee/en/tickets/ZKIZXLJGTU/tmw-2027-baltic-metal-battle",
+   "lisatud": "2026-12-21",
+   "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + tmw.ee ürituseleht. Varasem nimi Heavy Music Band Battle. Eesti eelvoor märtsis (ainult liidu liikmed, registreerimine 21.12.2026–08.01.2027). Uudiskirja FB event: https://fb.me/e/7I72UGxCf"
   },
   {
    "d": "2027-04-16",
