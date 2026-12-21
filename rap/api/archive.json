@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 854,
+ "count": 862,
  "entries": [
   {
    "sait": "www",
@@ -15452,6 +15452,29 @@
    "vu": "https://www.facebook.com/anemon12tln"
   },
   {
+   "sait": "www",
+   "d": "2026-11-01",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Tallinnfilm — «A3a3a3a!»",
+   "a": "indie rock / blues / dream pop, Tallinn",
+   "b": [
+    "Tallinnfilm"
+   ],
+   "g": [
+    "rock",
+    "indie",
+    "alt"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://tallinnfilm.bandcamp.com/album/a3a3a3a",
+   "on_": "Bandcamp",
+   "ou": "https://tallinnfilm.bandcamp.com/album/a3a3a3a",
+   "lisatud": "2026-11-20",
+   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 1, 2026).",
+   "img": "https://www.skene.info/pildid/tallinnfilma3a3a3a.webp"
+  },
+  {
    "sait": "rap",
    "d": "2026-11-04",
    "t": "kontsert",
@@ -17462,6 +17485,48 @@
    "vu": "https://www.klubigutenberg.ee/"
   },
   {
+   "sait": "www",
+   "d": "2026-11-13",
+   "t": "reliis",
+   "rel": 1,
+   "n": "VKS — «Kas sitt või moos?»",
+   "a": "punk / hardcore punk / noise rock, Tallinn",
+   "b": [
+    "VKS"
+   ],
+   "g": [
+    "punk"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://vaatakuissuren.bandcamp.com/album/kas-sitt-v-i-moos",
+   "on_": "Bandcamp",
+   "ou": "https://vaatakuissuren.bandcamp.com/album/kas-sitt-v-i-moos",
+   "lisatud": "2026-11-20",
+   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 13, 2026).",
+   "img": "https://www.skene.info/pildid/vkskassittvoimoos.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-13",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Üks kõigi ja kõik ühe eest — «Õigel pool Mahtra sõda»",
+   "a": "hardcore punk",
+   "b": [
+    "Üks kõigi ja kõik ühe eest"
+   ],
+   "g": [
+    "punk"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://yksk6ik.bandcamp.com/album/igel-pool-mahtra-s-da",
+   "on_": "Bandcamp",
+   "ou": "https://yksk6ik.bandcamp.com/album/igel-pool-mahtra-s-da",
+   "lisatud": "2026-11-20",
+   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 13, 2026).",
+   "img": "https://www.skene.info/pildid/ukskoigijakoikuheeestoigelpoolmahtrasoda.webp"
+  },
+  {
    "sait": "rap",
    "d": "2026-11-14",
    "t": "kontsert",
@@ -17964,6 +18029,28 @@
    "img": "https://klubi.skene.info/pildid/purgatooriumdjrougeruuz.webp"
   },
   {
+   "sait": "klubi",
+   "d": "2026-11-14",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Rivo Haavandi — «Oneless»",
+   "a": "15 lugu; Bandcampi sildid electronic, industrial metal, progressive metal, ambient, noise",
+   "b": [
+    "Rivo Haavandi"
+   ],
+   "g": [
+    "electro",
+    "industrial"
+   ],
+   "sn": "Bandcamp discover (Eesti)",
+   "su": "https://bandcamp.com/discover/estonia?tags=metal&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://rivohaavandi.bandcamp.com/album/oneless",
+   "nb": "Silveri otsus 20.11.2026 (meilivastus 3b): klubi reliisiks (electro / industrial), oid 2026-11-20-rivo-haavandi-oneless. Kuupäev Bandcampi albumilehelt (released November 14, 2026). Baasžanr piiripealne (sildid ka industrial/progressive metal) — saidi valis Silver.",
+   "lisatud": "2026-11-20",
+   "img": "https://klubi.skene.info/pildid/rivohaavandioneless.webp"
+  },
+  {
    "sait": "www",
    "d": "2026-11-14",
    "t": "festival",
@@ -18121,6 +18208,71 @@
    "on_": "Ametlik leht",
    "ou": "https://paavli.ee/sundmused/napalm-death-uk-master-us-brat-us-goatburner-fi-17-11-26-paavli-kultuurivabrik/",
    "vu": "https://www.kultuurivabrik.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-18",
+   "t": "reliis",
+   "rel": 1,
+   "n": "B.T. — «Bullshit Live Tape»",
+   "a": "live-lint; egg punk, Tallinn",
+   "b": [
+    "B.T."
+   ],
+   "g": [
+    "punk"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://balltmusic.bandcamp.com/album/bullshit-live-tape",
+   "on_": "Bandcamp",
+   "ou": "https://balltmusic.bandcamp.com/album/bullshit-live-tape",
+   "lisatud": "2026-11-20",
+   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 18, 2026).",
+   "img": "https://www.skene.info/pildid/btbullshitlivetape.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-18",
+   "t": "reliis",
+   "rel": 1,
+   "n": "DJ Puu — «esto edits 01»",
+   "a": "outsider house / lo-fi beats, Tallinn",
+   "b": [
+    "DJ Puu"
+   ],
+   "g": [
+    "house"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://djpuu.bandcamp.com/album/esto-edits-01",
+   "on_": "Bandcamp",
+   "ou": "https://djpuu.bandcamp.com/album/esto-edits-01",
+   "lisatud": "2026-11-20",
+   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 18, 2026).",
+   "img": "https://klubi.skene.info/pildid/djpuuestoedits01.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-19",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Darth Phader & Andaaza — «Saunasaundi»",
+   "a": "Adelic Records (Tallinn); suomisaundi / psytrance / techno",
+   "b": [
+    "Darth Phader",
+    "Andaaza"
+   ],
+   "g": [
+    "psytrance",
+    "techno"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://adelicrecords.bandcamp.com/album/saunasaundi",
+   "on_": "Bandcamp",
+   "ou": "https://adelicrecords.bandcamp.com/album/saunasaundi",
+   "lisatud": "2026-11-20",
+   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 19, 2026).",
+   "img": "https://klubi.skene.info/pildid/darthphaderandaazasaunasaundi.webp"
   },
   {
    "sait": "klubi",
@@ -23776,6 +23928,27 @@
    "on_": "Facebook event",
    "ou": "https://www.facebook.com/events/2075150636748018/",
    "vu": "https://helitehas.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-20",
+   "t": "kontsert",
+   "n": "Dark Christmas Market",
+   "b": [],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/dark-christmas-market/",
+   "ou": "https://www.facebook.com/events/1112579141396257/",
+   "on_": "Facebook event",
+   "pu": "https://fienta.com/dark-christmas-market-thekrypt",
+   "lisatud": "2026-12-11",
+   "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
+   "img": "https://www.skene.info/pildid/darkchristmasmarket.webp",
+   "vu": "https://www.thekrypt.ee/"
   }
  ]
 }

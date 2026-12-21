@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "entries": [
   {
    "d": "2026-10-18",
@@ -71,88 +71,6 @@
    "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released October 31, 2026); hiline leid.",
    "lisatud": "2026-12-11",
    "img": "pildid/solladpuhamuristus.webp"
-  },
-  {
-   "d": "2026-11-01",
-   "t": "reliis",
-   "rel": 1,
-   "n": "Tallinnfilm — «A3a3a3a!»",
-   "a": "indie rock / blues / dream pop, Tallinn",
-   "b": [
-    "Tallinnfilm"
-   ],
-   "g": [
-    "rock",
-    "indie",
-    "alt"
-   ],
-   "sn": "Bandcamp (Eesti tag-otsing)",
-   "su": "https://tallinnfilm.bandcamp.com/album/a3a3a3a",
-   "on_": "Bandcamp",
-   "ou": "https://tallinnfilm.bandcamp.com/album/a3a3a3a",
-   "lisatud": "2026-11-20",
-   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 1, 2026).",
-   "img": "pildid/tallinnfilma3a3a3a.webp"
-  },
-  {
-   "d": "2026-11-13",
-   "t": "reliis",
-   "rel": 1,
-   "n": "Üks kõigi ja kõik ühe eest — «Õigel pool Mahtra sõda»",
-   "a": "hardcore punk",
-   "b": [
-    "Üks kõigi ja kõik ühe eest"
-   ],
-   "g": [
-    "punk"
-   ],
-   "sn": "Bandcamp (Eesti tag-otsing)",
-   "su": "https://yksk6ik.bandcamp.com/album/igel-pool-mahtra-s-da",
-   "on_": "Bandcamp",
-   "ou": "https://yksk6ik.bandcamp.com/album/igel-pool-mahtra-s-da",
-   "lisatud": "2026-11-20",
-   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 13, 2026).",
-   "img": "pildid/ukskoigijakoikuheeestoigelpoolmahtrasoda.webp"
-  },
-  {
-   "d": "2026-11-13",
-   "t": "reliis",
-   "rel": 1,
-   "n": "VKS — «Kas sitt või moos?»",
-   "a": "punk / hardcore punk / noise rock, Tallinn",
-   "b": [
-    "VKS"
-   ],
-   "g": [
-    "punk"
-   ],
-   "sn": "Bandcamp (Eesti tag-otsing)",
-   "su": "https://vaatakuissuren.bandcamp.com/album/kas-sitt-v-i-moos",
-   "on_": "Bandcamp",
-   "ou": "https://vaatakuissuren.bandcamp.com/album/kas-sitt-v-i-moos",
-   "lisatud": "2026-11-20",
-   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 13, 2026).",
-   "img": "pildid/vkskassittvoimoos.webp"
-  },
-  {
-   "d": "2026-11-18",
-   "t": "reliis",
-   "rel": 1,
-   "n": "B.T. — «Bullshit Live Tape»",
-   "a": "live-lint; egg punk, Tallinn",
-   "b": [
-    "B.T."
-   ],
-   "g": [
-    "punk"
-   ],
-   "sn": "Bandcamp (Eesti tag-otsing)",
-   "su": "https://balltmusic.bandcamp.com/album/bullshit-live-tape",
-   "on_": "Bandcamp",
-   "ou": "https://balltmusic.bandcamp.com/album/bullshit-live-tape",
-   "lisatud": "2026-11-20",
-   "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 18, 2026).",
-   "img": "pildid/btbullshitlivetape.webp"
   },
   {
    "d": "2026-11-19",
@@ -383,26 +301,6 @@
    "img": "",
    "nb": "lisatud sweepis 18.12.2026 (released December 14, 2026). Silveri otsus 18.12 (oid odd-munnivendade-ordu-2026-12): lisada ILMA kaanepildita — img \"\" on teadlik keeld (kaanel fallos, läheks IG-karusselli).",
    "lisatud": "2026-12-18"
-  },
-  {
-   "d": "2026-12-20",
-   "t": "kontsert",
-   "n": "Dark Christmas Market",
-   "b": [],
-   "v": "The Krypt",
-   "c": "Tallinn",
-   "g": [
-    "metal"
-   ],
-   "sn": "thekrypt.ee",
-   "su": "https://www.thekrypt.ee/event/dark-christmas-market/",
-   "ou": "https://www.facebook.com/events/1112579141396257/",
-   "on_": "Facebook event",
-   "pu": "https://fienta.com/dark-christmas-market-thekrypt",
-   "lisatud": "2026-12-11",
-   "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
-   "img": "pildid/darkchristmasmarket.webp",
-   "vu": "https://www.thekrypt.ee/"
   },
   {
    "d": "2026-12-23",
@@ -2025,6 +1923,6 @@
   }
  ],
  "log": [
-  "krypt: 2"
+  "krypt: 1"
  ]
 }
