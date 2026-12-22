@@ -282,7 +282,8 @@ def daterange(ws,we,L):
 def build_html(entries, ws, we, lang, cats):
     L=I18N[lang]
     # 06.11.2026 (Silver): esile tostetud reliis on juba intro-plokis -> nimekirjas teist korda pole vaja
-    if INTRO:
+    # 22.12.2026: "asendab_esile": false = intro raagib muust (nt Backstage), esile-kirje jaab nimekirja
+    if INTRO and INTRO.get("asendab_esile", True):
         wsi = ws.isoformat()
         entries = [e for e in entries if not (e.get("esile_kuni") and e["esile_kuni"] >= wsi)]
     rows="".join(event_row(e, L, lang) for e in entries)

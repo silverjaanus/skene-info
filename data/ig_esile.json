@@ -2,7 +2,9 @@
  "_abi": [
   "Story esiletoste (05.11.2026). Kui kirje 'kuupaev' == story paev, teeb make_ig_daily.py",
   "eraldi slaidi ig/story-<kuupaev>-esile.jpg ja ig_publish.py postitab selle ENNE tavalist",
-  "TANA/HOMME story't. Moodas kirjed ei tee midagi. pilt = repo-suhteline tee (ruut)."
+  "TANA/HOMME story't. Moodas kirjed ei tee midagi. pilt = repo-suhteline tee (ruut).",
+  "algus+kuni kuupaeva asemel = slaid igal story-paeval selles vahemikus (aegub ise).",
+  "valmispilt = tervikuna valmis 1080x1920 pilt, muid valju pole vaja."
  ],
  "kirjed": [
   {
@@ -15,6 +17,12 @@
    "cta_alarida": "Eesti muusika voogedastus · fairmus.com",
    "pilt": "ig/esile/synghus-naljatooja.jpg",
    "kat": "metal"
+  },
+  {
+   "algus": "2026-12-22",
+   "kuni": "2027-01-03",
+   "silt": "SKENE BACKSTAGE",
+   "valmispilt": "ig/esile/backstage-story.jpg"
   }
  ]
 }

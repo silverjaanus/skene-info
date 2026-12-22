@@ -4,26 +4,41 @@
     "aktiivne=false VOI kuni-kuupaev moodas -> plokki EI panda kirja (automaatne aegumine,",
     "et automaatsaatmine ei kordaks sama teksti iga nadal).",
     "tekst = loend loikudest; lihtne HTML (<b>, <a>, <i>) on lubatud.",
-    "nupp = valikuline; jata null-iks kui nuppu pole vaja."
+    "nupp = valikuline; jata null-iks kui nuppu pole vaja.",
+    "asendab_esile=false -> esile_kuni-kirje jaab nimekirja alles (vaikimisi peidetakse, sest intro raagib temast)."
   ],
-  "_markus": "Silveri soov 04.12.2026: Bandcamp Friday 04.12 kirjas. Ainult see uks kiri (kuni 2026-12-04).",
+  "_markus": "Silveri soov 22.12.2026: Skene Backstage iga kirja alguses jaanuari alguseni.",
   "aktiivne": true,
-  "kuni": "2026-12-04",
-  "pilt": null,
+  "kuni": "2027-01-03",
+  "pilt": {
+    "url": "https://www.skene.info/icons/backstage-kiri.jpg",
+    "link": "https://backstage.skene.info/",
+    "laius": 504,
+    "alt": "Skene Backstage"
+  },
   "et": {
-    "pealkiri": "Täna on Bandcamp Friday",
+    "pealkiri": "Tee oma bändile tasuta koduleht",
     "tekst": [
-      "Täna ei võta Bandcamp muusika ja merchi müügilt oma tavalist vahendustasu (digimüügilt 15 %, plaatidelt ja muult füüsiliselt kaubalt 10 %). Peale maksetasude jõuab kogu raha artistile ja plaadifirmale.",
-      "Pakkumine kehtib Eesti aja järgi reede kella 10-st laupäeva kella 10-ni. See on selle aasta viimane Bandcamp Friday, nii et kui mõni Eesti bändi plaat või särk on sul ammu ostunimekirjas olnud, on täna hea päev see ära osta."
+      "Skene Backstage on nüüd avatud kõigile bändidele ja artistidele. Saad koodi kirjutamata teha oma kodulehe aadressil <b>nimi.skene.info</b>. Lehele saad panna pildid ja lingid, kust sinu muusikat kuulata. Sinu kontserdid tulevad sinna skene.info kalendrist ise.",
+      "Soovi korral saad teha endale ka poe. Selleks ühendad oma Stripe'i konto ja ostja maksab otse sinule. Skene vahendustasu ei võta. Stripe võtab makse pealt ainult oma tasu, tavalise Euroopa pangakaardi puhul 1,5% + 0,25 €."
     ],
-    "nupp": null
+    "nupp": {
+      "tekst": "Liitu tasuta &rarr;",
+      "url": "https://backstage.skene.info/",
+      "saatetekst": "Liitumiseks on vaja ainult e-posti aadressi. Täpsemalt loe <a href=\"https://backstage.skene.info/juhend\" style=\"color:#1A1A1A;\">juhendist</a>."
+    }
   },
   "en": {
-    "pealkiri": "Today is Bandcamp Friday",
+    "pealkiri": "Make a free website for your band",
     "tekst": [
-      "Today Bandcamp waives its usual cut on music and merch sales (15% on digital, 10% on records and other physical goods). Apart from payment processing fees, all the money goes to the artist and label.",
-      "It runs from 10:00 on Friday to 10:00 on Saturday, Estonian time. This is the last Bandcamp Friday of the year, so if an Estonian band's record or shirt has been on your list for a while, today is a good day to buy it."
+      "Skene Backstage is now open to all bands and artists. You can make your own website at <b>name.skene.info</b> without writing any code. Add photos and links to your music. Your gigs appear there automatically from the skene.info calendar.",
+      "You can also open your own shop. Connect your Stripe account and buyers pay you directly. Skene takes no commission. Stripe only charges its own payment fee: 1.5% + €0.25 for a standard European card."
     ],
-    "nupp": null
-  }
+    "nupp": {
+      "tekst": "Join for free &rarr;",
+      "url": "https://backstage.skene.info/",
+      "saatetekst": "All you need to join is an email address. The site and the <a href=\"https://backstage.skene.info/juhend\" style=\"color:#1A1A1A;\">guide</a> are in Estonian."
+    }
+  },
+  "asendab_esile": false
 }

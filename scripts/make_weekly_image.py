@@ -350,8 +350,11 @@ def render_page(rows, ws, we, total_n, page_no, n_pages, logo_path, out_path,
     # ---- pealkirjarida heledal (kaanel selle asemel tume konks) ----
     if kaas:
         row_start = COVER_START_Y
-        _cover_hook(d, fonts, kaas, ws, we)
-        if TEADE:
+        riba = teade_pilt(TEADE)
+        if riba:      # valmispilt tuleb KOHE paise alla, konks (arv, kuupaevad) nihkub allapoole
+            img.paste(riba, (0, HEAD_H))
+        _cover_hook(d, fonts, kaas, ws, we, dy=riba.height + RIBA_VAHE if riba else 0)
+        if TEADE and not riba:
             _draw_teade(d, fonts, TEADE, COVER_HEAD_H - teade_height(d, fonts, TEADE))
     else:
         row_start = START_Y
@@ -487,6 +490,7 @@ COVER_START_Y = COVER_HEAD_H + 20  # kaane ridade algus
 # nagu uudiskirja intro-plokk. Riba tuleb kaane tumeda osa alla, kirjed nihkuvad allapoole.
 TEADE = None
 TEADE_PAD = 20
+RIBA_VAHE = 26    # tume vahe valmisriba ja suure arvu vahel (Ü tapid)
 
 
 def load_teade(repo):
@@ -509,11 +513,26 @@ def load_teade(repo):
     return t
 
 
+def teade_pilt(t):
+    """22.12.2026: "pilt" = repo-suhteline valmisriba (1080 px lai) tekstiriba asemel."""
+    if not t or not t.get("pilt"):
+        return None
+    try:
+        im = Image.open(os.path.join(REPO_ROOT, t["pilt"])).convert("RGB")
+        return im if im.width == W else im.resize((W, round(im.height * W / im.width)), Image.LANCZOS)
+    except Exception as ex:
+        print(f"HOIATUS: kaane teate pilt puudub ({ex}) -> tekstiriba.")
+        return None
+
+
 def teade_lines(d, fonts, t):
     return wrap(d, t.get("tekst") or "", fonts["venue"], W - 2 * MARGIN, 2) if t.get("tekst") else []
 
 
 def teade_height(d, fonts, t):
+    riba = teade_pilt(t)
+    if riba:
+        return riba.height + RIBA_VAHE
     h = TEADE_PAD * 2
     if t.get("pealkiri"):
         h += 58
@@ -540,10 +559,10 @@ def _rng_text(ws, we):
     return f"{ws.day}. {KUUD_GEN[ws.month]} – {we.day}. {KUUD_GEN[we.month]}"
 
 
-def _cover_hook(d, fonts, kaas, ws, we):
+def _cover_hook(d, fonts, kaas, ws, we, dy=0):
     """Kaane tume konks: suur arv + URITUST, paremal kategooriate arvud, all kuupaevad."""
     num = _display_font(150, 132)
-    y0 = HEAD_H + 26
+    y0 = HEAD_H + 26 + dy
     bb = num.getbbox("0")
     n_ev = kaas["n_ev"]
     d.text((MARGIN - 4, y0 - bb[1]), str(n_ev), font=num, fill=PABER)

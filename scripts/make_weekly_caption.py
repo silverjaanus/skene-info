@@ -80,6 +80,13 @@ CAPTION_LIMIT = 2150  # IG piir on 2200; varu, et Make'i valemi kärbe (backstop
 HASHTAGS_LUHI = "#skeneinfo #eestimetal #eestirap #techno #tallinn"
 
 
+def kaane_teate_caption():
+    """22.12.2026: kehtiva kaaneteate (data/kaane-teade.json) valikuline "caption" -> captioni algusesse."""
+    from make_weekly_image import load_teade
+    t = load_teade(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    return (t.get("caption").strip() + "\n\n") if t and t.get("caption") else ""
+
+
 def build_caption(sel, rng, ws):
     """LÜHIKE caption (kasvuplaan, etapp 2, 09.10.2026): 2 rida konksu + uudiskirja
     kutse + 5 teemaviidet. Nimekiri ise on piltidel ja saidil -- pikk nimekiri
@@ -96,7 +103,8 @@ def build_caption(sel, rng, ws):
     ee = ("\n\nNädala esiletõst: " + esile[0]["n"]
           + (", uus album." if "album" in (esile[0].get("a") or "").lower() or "album" in esile[0]["n"].lower()
              else ", uus reliis." if is_release(esile[0]) else ".")) if esile else ""
-    cap = (nadala_pealkiri(ws, "et", bool(n_rel)).upper() + " · " + rng
+    cap = (kaane_teate_caption()
+           + nadala_pealkiri(ws, "et", bool(n_rel)).upper() + " · " + rng
            + "\n" + osa + ": metal, rap ja klubi. Sirvi pilte →"
            + ee
            + "\n\nTelli see nimekiri igal reedel oma postkasti: link on profiilis."

@@ -145,11 +145,17 @@ def load_esile(repo, day):
     except Exception as ex:
         print(f"HOIATUS: {p} pole loetav ({ex}) -- esiletostet ei tehta.")
         return []
-    return [k for k in kk if k.get("kuupaev") == day.isoformat()]
+    # 22.12.2026: "algus"+"kuni" = igal story-paeval selles vahemikus (aegub ise)
+    d = day.isoformat()
+    return [k for k in kk if k.get("kuupaev") == d
+            or (k.get("algus") and k.get("kuni") and k["algus"] <= d <= k["kuni"])]
 
 
 def render_esile(k, out_path, repo):
     """Uks esile tostetud reliis eraldi story-slaidina (kaanepilt + CTA)."""
+    if k.get("valmispilt"):     # 22.12.2026: tervikuna valmis 1080x1920 slaid
+        Image.open(os.path.join(repo, k["valmispilt"])).convert("RGB").save(out_path, "JPEG", quality=92)
+        return out_path
     f = mwi.load_fonts()
     big = mwi._display_font(150, 130)
     art_f = mwi._font(mwi.SANS_B, 72)
@@ -227,7 +233,7 @@ def main():
             en = f"story-{today.isoformat()}-esile{'' if i == 0 else i + 1}.jpg"
             render_esile(k, os.path.join(ig_dir, en), a.repo)
             esile.append(BASE_URL + en)
-            print(f"OK esile: {k.get('artist')} - {k.get('teos')} -> ig/{en}")
+            print(f"OK esile: {k.get('artist') or k.get('silt')} - {k.get('teos') or 'valmispilt'} -> ig/{en}")
         if t_items or h_items or esile:
             images = list(esile)
             name = None

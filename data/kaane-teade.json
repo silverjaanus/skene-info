@@ -2,11 +2,15 @@
   "_abi": [
     "Nadalapildi (IG karussell) KAANE teateriba. make_weekly_image.py paneb selle kaane tumeda osa alla.",
     "aktiivne=false VOI kuni-kuupaev moodas -> riba ei tule (aegub ise).",
-    "pealkiri = suur rida (Anton), tekst = kuni 2 rida."
+    "pealkiri = suur rida (Anton), tekst = kuni 2 rida.",
+    "pilt = valikuline valmisriba (1080 px lai), tuleb KOHE paise alla ja asendab tekstiriba.",
+    "caption = valikuline tekst IG captioni algusesse."
   ],
-  "_markus": "Silveri soov 04.12.2026: Bandcamp Friday kaanel. Ainult 04.12 pilt.",
+  "_markus": "Silveri soov 22.12.2026: Skene Backstage iga karusselli kaanel jaanuari alguseni.",
   "aktiivne": true,
-  "kuni": "2026-12-04",
-  "pealkiri": "TÄNA ON BANDCAMP FRIDAY",
-  "tekst": "Bandcamp ei võta täna oma vahendustasu: sinu ostust jõuab artistile ja plaadifirmale tavalisest rohkem raha. Kehtib laupäeva kella 10-ni."
+  "kuni": "2027-01-03",
+  "pealkiri": "UUS: SKENE BACKSTAGE",
+  "tekst": "Tee bändile tasuta koduleht ja soovi korral ka oma pood: backstage.skene.info",
+  "pilt": "ig/esile/backstage-kaas.png",
+  "caption": "Tee oma bändile tasuta koduleht: backstage.skene.info\nSkene Backstage on nüüd avatud kõigile bändidele ja artistidele. Soovi korral saad teha ka oma poe, kus ostja maksab otse sinu Stripe'i kontole."
 }
