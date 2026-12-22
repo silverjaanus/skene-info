@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "_meta": {
   "info": "skene.info avalik API - tulevased + varsked kirjed. Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -58,36 +58,6 @@
    "nb": "lisatud sweepis 11.12.2026. Kuupäev Bandcampi albumilehelt (released October 18, 2026); hiline leid.",
    "lisatud": "2026-12-11",
    "img": "https://www.skene.info/pildid/drugdeathbreak.webp"
-  },
-  {
-   "sait": "www",
-   "d": "2026-10-22",
-   "t": "kontsert",
-   "n": "Clowny Business: Agarwaen (FIN) + SOLD + Strych:9",
-   "a": "Agarwaeni albumi «The Murder Trend» esitlustuur: Soome avangardne ekstreemmetal + Tallinna meloodiline metal (SOLD) + Tartu nu/industrial metal (Strych:9). Kell 20.00; koostöös Bloodstained Metal Communityga",
-   "b": [
-    "Agarwaen",
-    "SOLD",
-    "Strych:9"
-   ],
-   "v": "Rockclub Tapper",
-   "c": "Tallinn",
-   "g": [
-    "metal"
-   ],
-   "sn": "Fienta",
-   "su": "https://fienta.com/et/clowny-business-tallinn",
-   "hind": {
-    "praegu": "10 € eelmüük / 15 € uksel",
-    "allikas": "FB event, kontrollitud 02.10.2026"
-   },
-   "lisatud": "2026-08-02",
-   "nb": "lisatud sweepis 02.08.2026; kinnitatud Fienta + Bandsintown; FB eventi ei leidnud (ou tühi) ⚠ 13.09.2026: Fienta leht (clowny-business-tallinn) annab 404 -> `pu` EEMALDATUD. NB: `su` osutab samale surnud lehele, seega sellel kirjel EI OLE enam elavat allikat — jargmises sweepis kontrolli Tapperi FB events-tabist, kas uritus toimub, ja leia uus allikas voi votta kirje maha. Hind (10/12 €) parineb 02.08 Fienta lehelt. | 02.10.2026 järelkontroll: ⚠ ÜRITUS EDASI LÜKATUD — FB eventi pealkiri „POSTPONED!“, uut kuupäeva pole. Fienta piletileht (clowny-business-tallinn) annab 404 ja korraldaja Fienta-lehel Tallinna kuupäeva enam ei ole. `tba` pandud (kuupäev kinnitamata), `pu` eemaldatud. Järgmises sweepis kontrolli uut kuupäeva või eemalda. | 09.10.2026 sweep: Tapperi FB events-tabis üritust EI OLE (uut kuupäeva pole) → tba jääb.",
-   "img": "https://www.skene.info/pildid/clownybusinessagarwaenfinsoldstrych9.webp",
-   "tba": 1,
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1399222555392108/",
-   "vu": "https://www.tapper.ee/"
   },
   {
    "sait": "www",
@@ -1281,6 +1251,24 @@
    "lisatud": "2026-12-11",
    "img": "https://rap.skene.info/pildid/35maffiaalbumiesikasd3.webp",
    "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2027-01-08",
+   "t": "kontsert",
+   "n": "AC/DC TRIBUTE by COVERAGE live",
+   "b": [],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/ac-dc-tribute-by-coverage-live/",
+   "on_": "thekrypt.ee",
+   "ou": "https://www.thekrypt.ee/events",
+   "lisatud": "2026-12-22",
+   "vu": "https://www.thekrypt.ee/"
   },
   {
    "sait": "www",
