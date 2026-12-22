@@ -1,0 +1,7 @@
+{
+ "_abi": "Uhekordne IG-postitus ja story: scripts/ig_yksik.py, kaivitab kasitsi workflow IG karussell (ig_karussell.yml). Postitab ainult paeval 'kuupaev'.",
+ "kuupaev": "2026-12-22",
+ "pildid": ["ig/esile/backstage-post-1.jpg", "ig/esile/backstage-post-2.jpg", "ig/esile/backstage-post-3.jpg"],
+ "story": "ig/esile/backstage-post-story.jpg",
+ "caption": "Tee oma bändile tasuta koduleht: backstage.skene.info\n\nSkene Backstage on nüüd avatud kõigile bändidele ja artistidele. Saad koodi kirjutamata teha oma kodulehe, kuhu saad panna pildid ja lingid, kust sinu muusikat kuulata. Sinu kontserdid tulevad sinna skene.info kalendrist ise.\n\nSoovi korral saad teha endale ka poe. Selleks ühendad oma Stripe'i konto ja ostja maksab otse sinule. Skene vahendustasu ei võta. Stripe võtab makse pealt ainult oma tasu, tavalise Euroopa pangakaardi puhul 1,5% + 0,25 €.\n\nNäide: synghus.skene.info\n\n#skeneinfo #eestimuusika #eestimetal #eestirap #techno"
+}

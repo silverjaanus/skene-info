@@ -54,6 +54,14 @@ def main():
     if not token:
         sys.exit("VIGA: IG_TOKEN puudub")
 
+    # 22.12.2026: kasitsi kaivitatud "IG karussell" postitab tanase uhekordse postituse
+    # (ig/yksik.json), kui see on olemas. Reedene varutee (workflow "Uudiskiri") siia ei satu.
+    yp = os.path.join(REPO, "ig", "yksik.json")
+    if os.environ.get("GITHUB_WORKFLOW") == "IG karussell" and os.path.exists(yp):
+        if json.load(open(yp, encoding="utf-8")).get("kuupaev") == dt.datetime.now(TZ).date().isoformat():
+            import ig_yksik
+            return ig_yksik.main()
+
     lj = json.load(open(os.path.join(REPO, "nadal", "latest.json"), encoding="utf-8"))
     tana = dt.datetime.now(TZ).date()
     if lj.get("date") != tana.isoformat():
