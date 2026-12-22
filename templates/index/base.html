@@ -275,6 +275,20 @@ aside{position:sticky;top:16px;padding-top:16px;max-height:calc(100vh - 32px);ov
   font-family:var(--mono);font-size:16px;line-height:1;cursor:pointer;padding:2px 4px;flex:none}
 .fbban button:hover{color:var(--tint)}
 @media(max-width:560px){.fbban a{font-size:13px}}
+/* --- SKENE BACKSTAGE'I BANNER (22.12.2026): kollane riba paises kohe logo all, sama kujundus
+   mis IG kaanel. Suletav; kaob ise parast kuupaeva BS_KUNI (skript kohe banneri jarel). --- */
+.bsban{background:#F4E03A;color:#1A1A1A}
+.bsin{position:relative;max-width:1280px;margin:0 auto;padding:0 24px}
+.bsban a{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:7px 24px;padding:12px 44px 13px 0;color:#1A1A1A;text-decoration:none}
+.bsn{grid-column:1/-1;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;line-height:1.3}
+.bsh{font-family:"Anton",var(--sans);font-size:clamp(30px,3.4vw,42px);line-height:1.15;text-transform:uppercase;letter-spacing:.01em}
+.bst{font-size:16px;line-height:1.35;font-weight:600;text-wrap:balance}
+.bsu{font-family:var(--mono);font-size:14px;font-weight:700;border-bottom:2px solid #1A1A1A;white-space:nowrap}
+.bsban a:hover .bsu{background:#1A1A1A;color:#F4E03A}
+.bsban button{position:absolute;top:4px;right:12px;width:40px;height:40px;background:transparent;border:0;color:#1A1A1A;font-family:var(--mono);font-size:20px;line-height:1;cursor:pointer}
+.bsban a:focus-visible,.bsban button:focus-visible{outline:3px solid #1A1A1A;outline-offset:-3px}
+@media(max-width:1020px){.bsban a{grid-template-columns:1fr;gap:4px;justify-items:start}}
+@media(max-width:560px){.bsban a{padding-right:0}.bsn{font-size:12px}.bsh{font-size:clamp(22px,7.4vw,40px)}.bst{font-size:14px}.bsu{font-size:13px}}
 /* --- UUED RELIISID: oma riba nimekirja kohal. Nimekiri ise on puhas ajajoon,
    reliis ei hupa enam kuupaevast ette. Riba on uks kulgsuunas keritav rida, seega
    see ei lahe korgemaks ka siis, kui reliise on palju (01.12.2026: koik 30 p reliisid). --- */
@@ -371,6 +385,23 @@ aside{position:sticky;top:16px;padding-top:16px;max-height:calc(100vh - 32px);ov
       <p class="author"><span data-i18n="author_by">Autor:</span> <a href="https://silverjaanus.com" target="_blank" rel="noopener">silverjaanus.com</a></p>
     </div>
   </div>
+<div class="bsban" id="bsban"><div class="bsin">
+  <a href="https://backstage.skene.info/">
+    <span class="bsn" data-i18n="bs_n">Uus: Skene Backstage</span>
+    <span class="bsh" data-i18n="bs_h">Tee bändile tasuta koduleht</span>
+    <span class="bst" data-i18n="bs_t">Soovi korral ka oma pood. Ostja maksab otse sinu Stripe'i kontole.</span>
+    <span class="bsu">backstage.skene.info →</span>
+  </a>
+  <button type="button" onclick="bsSulge()" data-i18n-title="fb_close" title="Peida" aria-label="Peida">×</button>
+</div></div>
+<script>
+// Kohe banneri jarel, et suletud voi aegunud riba ei vilguks. BS_KUNI = viimane paev, mil riba on naha.
+var BS_KUNI="2027-01-03";
+(function(){var p=new Date()>new Date(BS_KUNI+"T23:59:59+02:00");
+  try{p=p||localStorage.getItem('skene_bs')==='1';}catch(e){}
+  if(p)document.getElementById('bsban').hidden=true;})();
+function bsSulge(){try{localStorage.setItem('skene_bs','1');}catch(e){}document.getElementById('bsban').hidden=true;}
+</script>
   <nav class="topnav">
     <div class="nav-links">
       <a href="https://www.instagram.com/skene.info/" target="_blank" rel="noopener">INSTAGRAM ↗</a>
@@ -606,6 +637,7 @@ const I18N={
   f_scope_load:"Laen teiste saitide kirjeid…",
   f_scope_err:"Teiste saitide kirjeid ei õnnestunud laadida — proovi lehte värskendada.",
   loading:"Laen kirjeid…",
+  bs_n:"Uus: Skene Backstage", bs_h:"Tee bändile tasuta koduleht", bs_t:"Soovi korral ka oma pood. Ostja maksab otse sinu Stripe'i kontole.",
   rel_h:"Uued reliisid", rel_all:"Kõik reliisid →",
   rel_arch:"Näita ka arhiveeritud reliise", rel_arch_load:"Laen arhiivi…",
   rel_arch_err:"Arhiivi laadimine ebaõnnestus. Proovi hetke pärast uuesti.",
@@ -662,6 +694,7 @@ const I18N={
   f_scope_load:"Loading the other sites' entries…",
   f_scope_err:"Could not load the other sites' entries — try refreshing the page.",
   loading:"Loading entries…",
+  bs_n:"New: Skene Backstage", bs_h:"Make a free website for your band", bs_t:"Add your own shop if you like. Buyers pay straight to your Stripe account.",
   rel_h:"New releases", rel_all:"All releases →",
   rel_arch:"Also show archived releases", rel_arch_load:"Loading archive…",
   rel_arch_err:"Could not load the archive. Please try again in a moment.",
