@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 862,
+ "count": 863,
  "entries": [
   {
    "sait": "www",
@@ -19292,6 +19292,27 @@
    "img": "https://www.skene.info/pildid/skoonemexicotouraftermathavshow.webp",
    "img_src": "fb:1437586191896785",
    "vu": "https://www.kultuurivabrik.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-25",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Rein Fuks - «Ma tegin ju nalja»",
+   "a": "Album, 12 lugu (Seksound SEKs100). Rein Fuks: muusika, sõnad, kõik pillid, salvestus ja miks; külalisvokaal Kristel Eplik (2 lugu); master Lauri Liivak. Vinüül 100 tk (saadetakse ~15.12)",
+   "b": [
+    "Rein Fuks"
+   ],
+   "g": [
+    "indie",
+    "shoegaze",
+    "rock"
+   ],
+   "sn": "Bandcamp",
+   "su": "https://seksound.bandcamp.com/album/ma-tegin-ju-nalja",
+   "lisatud": "2026-11-22",
+   "nb": "LISATUD 22.11.2026 check_bandcamp.py alerti peale. Silveri otsus 22.11.2026 (vastus vestluses). Allikas: labeli enda Bandcampi albumileht (\"releases November 25, 2026\", datePublished 25 Nov 2026); seksound.com on sama Bandcampi peegel, mitte sõltumatu allikas. Bandcampi sildid: dreampop, indie pop, indie rock, shoegaze. Kuupäev kontrolli üle väljalaskel (REEGLID §6 Bandcampi-lõks).",
+   "img": "https://www.skene.info/pildid/reinfuksmateginjunalja.webp"
   },
   {
    "sait": "www",
