@@ -64,6 +64,21 @@ def loc_text(e):
     return v + (", " + linn if linn and linn.lower() not in v.lower() else "")
 
 
+def load_riba(repo, day):
+    """Story paise riba data/kaane-teade.json valjalt "pilt_story" (24.12.2026). None = ribata.
+    Viga siin ei tohi story't ara jatta: siis tuleb lihtsalt ribata pilt."""
+    try:
+        t = json.load(open(os.path.join(repo, "data", "kaane-teade.json"), encoding="utf-8"))
+        if not (t.get("aktiivne") and t.get("pilt_story")):
+            return None
+        if t.get("kuni") and day.isoformat() > t["kuni"]:
+            return None
+        return Image.open(os.path.join(repo, t["pilt_story"])).convert("RGB")
+    except Exception as ex:
+        print(f"HOIATUS: story paise riba ei tule ({ex})")
+        return None
+
+
 def render_story(sections, day, out_path, repo):
     """sections = [("TÄNA", date, [entries]), ("HOMME", date, [entries])]"""
     f = mwi.load_fonts()
@@ -85,6 +100,10 @@ def render_story(sections, day, out_path, repo):
     d.text((M + 96 + 26, 322), "SKENE.INFO  ▪  Eesti UG-muusika ühest kohast", font=f["kicker"], fill=mwi.HDRMUTED)
 
     y = 400
+    riba = load_riba(repo, day)
+    if riba:
+        img.paste(riba, (0, 376))
+        y = 376 + riba.height + 14
     limit = H - 400
     hidden = 0
     peidus = []   # [(label, peidetud, kas osa naidati)]

@@ -4,13 +4,15 @@
     "aktiivne=false VOI kuni-kuupaev moodas -> riba ei tule (aegub ise).",
     "pealkiri = suur rida (Anton), tekst = kuni 2 rida.",
     "pilt = valikuline valmisriba (1080 px lai), tuleb KOHE paise alla ja asendab tekstiriba.",
+    "pilt_story = valikuline valmisriba (1080 px lai) TANA/HOMME story paise alla (make_ig_daily.py).",
     "caption = valikuline tekst IG captioni algusesse."
   ],
-  "_markus": "Silveri soov 22.12.2026: Skene Backstage iga karusselli kaanel jaanuari alguseni.",
+  "_markus": "Silveri soov 22.12.2026: Skene Backstage iga karusselli kaanel ja story paises jaanuari lopuni (pikendatud 24.12.2026).",
   "aktiivne": true,
-  "kuni": "2027-01-03",
+  "kuni": "2027-01-31",
   "pealkiri": "UUS: SKENE BACKSTAGE",
   "tekst": "Tee bändile tasuta koduleht ja soovi korral ka oma pood: backstage.skene.info",
   "pilt": "ig/esile/backstage-kaas.png",
+  "pilt_story": "ig/esile/backstage-paiseriba.png",
   "caption": "Tee oma bändile tasuta koduleht: backstage.skene.info\nSkene Backstage on nüüd avatud kõigile bändidele ja artistidele. Soovi korral saad teha ka oma poe, kus ostja maksab otse sinu Stripe'i kontole."
 }

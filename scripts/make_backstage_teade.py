@@ -2,9 +2,10 @@
 # -*- coding: utf-8 -*-
 """make_backstage_teade.py -- Skene Backstage'i teate pildid (22.12.2026, Silveri soov).
 
-Teeb kolm VALMISPILTI, mida automaatika ainult kasutab (ei joonista iga kord uuesti):
+Teeb neli VALMISPILTI, mida automaatika ainult kasutab (ei joonista iga kord uuesti):
   icons/backstage-kiri.jpg          uudiskirja ploki pais   (data/uudiskiri-intro.json "pilt")
   ig/esile/backstage-kaas.png       karusselli kaane riba   (data/kaane-teade.json "pilt")
+  ig/esile/backstage-paiseriba.png  TANA/HOMME story paise riba (data/kaane-teade.json "pilt_story")
   ig/esile/backstage-story.jpg      story esimene slaid     (data/ig_esile.json "valmispilt")
 Kehtivusaeg on nendes JSON-ides ("kuni"), mitte siin.
 
@@ -74,6 +75,18 @@ def kaane_riba(out):
     im.save(out)
 
 
+def story_riba(out):
+    """TANA/HOMME story paise riba (24.12.2026): veeris 72 nagu story'l, kiri telefonis loetav."""
+    W, M = 1080, 72
+    im = Image.new("RGB", (W, 400), KOLLANE); d = ImageDraw.Draw(im)
+    y = 30
+    y += kiri(d, M, y, "UUS: SKENE BACKSTAGE", mwi._font(mwi.MONO_B, 32), TINT) + 42
+    t = "TEE BÄNDILE TASUTA KODULEHT JA POOD"
+    y += kiri(d, M, y, t, anton_laiusele(d, t, W - 2 * M), TINT) + 26
+    y += kiri(d, M, y, "backstage.skene.info", mwi._font(mwi.MONO_B, 40), TINT) + 32
+    im.crop((0, 0, W, y)).save(out)
+
+
 def story(out):
     W, H, M = 1080, 1920, 72
     im = Image.new("RGB", (W, H), TINT); d = ImageDraw.Draw(im)
@@ -109,4 +122,5 @@ if __name__ == "__main__":
     os.makedirs(os.path.join(REPO, "ig", "esile"), exist_ok=True)
     kirja_pais(os.path.join(REPO, "icons", "backstage-kiri.jpg"))
     kaane_riba(os.path.join(REPO, "ig", "esile", "backstage-kaas.png"))
+    story_riba(os.path.join(REPO, "ig", "esile", "backstage-paiseriba.png"))
     story(os.path.join(REPO, "ig", "esile", "backstage-story.jpg"))
