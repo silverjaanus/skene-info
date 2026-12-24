@@ -7,9 +7,9 @@
     "nupp = valikuline; jata null-iks kui nuppu pole vaja.",
     "asendab_esile=false -> esile_kuni-kirje jaab nimekirja alles (vaikimisi peidetakse, sest intro raagib temast)."
   ],
-  "_markus": "Silveri soov 22.12.2026: Skene Backstage iga kirja alguses jaanuari alguseni.",
+  "_markus": "Silveri soov 22.12.2026: Skene Backstage iga kirja alguses jaanuari lopuni (pikendatud 24.12.2026).",
   "aktiivne": true,
-  "kuni": "2027-01-03",
+  "kuni": "2027-01-31",
   "pilt": {
     "url": "https://www.skene.info/icons/backstage-kiri.jpg",
     "link": "https://backstage.skene.info/",
