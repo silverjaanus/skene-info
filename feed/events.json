@@ -35,8 +35,28 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 138,
+ "count": 140,
  "entries": [
+  {
+   "sait": "rap",
+   "d": "2026-10-09",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Heleza — «mis oleks võinud olla?»",
+   "a": "album, 9 lugu; endine HOAX-i räppar Helena Põldmaa, praegune looming eksperimentaalne pop",
+   "b": [
+    "Heleza"
+   ],
+   "g": [
+    "räpp"
+   ],
+   "sn": "Rada7.ee uudiskiri",
+   "su": "https://www.rada7.ee/uudiskiri/",
+   "on_": "Spotify",
+   "ou": "https://open.spotify.com/album/3uATmM3RoCwxvcgdfLu1pf",
+   "lisatud": "2026-12-24",
+   "nb": "lisatud 24.12.2026 Silveri otsusega (,1 sees', otsustuspunkt heleza-mis-oleks-voinud-olla-2026). Allikad: Rada7 uudiskiri 24.12 (Ivo Kiviorgi aasta TOP-2) + Spotify albumileht (release 2026-10-09). Zanr Last.fm-i jargi eksperimentaalne pop; rap-saidile Silveri otsusel."
+  },
   {
    "sait": "www",
    "d": "2026-10-18",
@@ -899,6 +919,34 @@
    },
    "lisatud": "2026-12-20",
    "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanrid ürituse enda tekstist."
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "Steeldime Party Night",
+   "a": "kell 23.00–04.00, Genialistide Klubi I korrus; DJ Kristi Steel ja peosari Steeldime, downtempo, house ja drum & bass",
+   "b": [
+    "Kristi Steel"
+   ],
+   "v": "Genialistide Klubi",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "dnb",
+    "ambient"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/7412c627-6d73-4c67-9ab7-66819ad6be9b",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1874088197122220",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee, kontrollitud 24.12.2026"
+   },
+   "lisatud": "2026-12-24",
+   "nb": "lisatud 24.12.2026 Silveri otsusega (,2 sisse', otsustuspunkt steeldime-genklubi-2026-12-26). Kaks allikat: kluub.ee Tartu + Genialistide Klubi FB event (kuupaev/koht). Zanr kluub.ee siltidest (downtempo, house, dnb, breakz), FB tekst zanri ei nimeta.",
+   "vu": "https://genklubi.ee/"
   },
   {
    "sait": "www",
