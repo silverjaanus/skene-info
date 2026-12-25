@@ -7004,6 +7004,27 @@
    "img": "pildid/djpuuestoedits01.webp"
   },
   {
+   "d": "2026-11-18",
+   "t": "reliis",
+   "rel": 1,
+   "n": "dj lumi — «Promises Pt.II»",
+   "a": "hard house / trance, Tallinn",
+   "b": [
+    "dj lumi"
+   ],
+   "g": [
+    "house",
+    "trance"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://xdjlumi.bandcamp.com/album/promises-pt-ii",
+   "on_": "Bandcamp",
+   "ou": "https://xdjlumi.bandcamp.com/album/promises-pt-ii",
+   "lisatud": "2026-11-18",
+   "nb": "lisatud sweepis 25.12.2026. Vanem reliis (released November 18, 2026) -> lisatud = d (REEGLID 6).",
+   "img": "pildid/djlumipromisesptii.webp"
+  },
+  {
    "d": "2026-11-19",
    "t": "klubi",
    "n": "Femme Fatale: Klooren",
@@ -9254,7 +9275,39 @@
     "allikas": "GateMe ürituse leht, kontrollitud 19.12.2026"
    },
    "nb": "lisatud postkastijooksus 19.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (+ FB event) ja GateMe piletileht (korraldaja Music Academy OÜ). Sildid house + disco ürituse kirjeldusest ('elutuba house'i ja disko päralt').",
-   "lisatud": "2026-12-19"
+   "lisatud": "2026-12-19",
+   "img": "pildid/4therecordklubineli.webp"
+  },
+  {
+   "d": "2026-12-24",
+   "t": "klubi",
+   "n": "360° @ Club NINE (Boiler Room | 360°)",
+   "b": [
+    "G11",
+    "SILM",
+    "Noise",
+    "Elizah",
+    "Rans",
+    "Slimmah"
+   ],
+   "v": "Club NINE",
+   "c": "Tallinn",
+   "g": [
+    "bass",
+    "dnb",
+    "experimental"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/c116f0ad-654f-4011-90d6-84cd35b472a7",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1526165849407199",
+   "a": "uksed 23.30, 18+; DJ-d keset publikut (360°), sügav bass ja eksperimentaalsed helid",
+   "hind": {
+    "praegu": "10 €",
+    "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (sildid Bass, Experimental) + FB event (korraldajad Club NINE, drumandbassestonia, Katlaruum). 'dnb' silt kaaskorraldaja drumandbassestonia järgi. Pealkirjas 'Boiler Room' – ei paista olevat ametlik Boiler Roomi üritus."
   }
  ]
 }

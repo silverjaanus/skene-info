@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "entries": [
   {
    "d": "2026-11-06",
@@ -268,6 +268,27 @@
    "img": "pildid/electrofuneralrequiem.webp"
   },
   {
+   "d": "2026-12-04",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Podval Electro Vault: Intentional Frequencies [PDVL021]",
+   "a": "EBM / dark electro / electro / techno kogumik, Tallinn",
+   "b": [
+    "Podval"
+   ],
+   "g": [
+    "ebm",
+    "electro",
+    "techno"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://pdvl.bandcamp.com/album/podval-electro-vault-intentional-frequencies-pdvl021",
+   "on_": "Bandcamp",
+   "ou": "https://pdvl.bandcamp.com/album/podval-electro-vault-intentional-frequencies-pdvl021",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (released December 4, 2026)."
+  },
+  {
    "d": "2026-12-11",
    "t": "reliis",
    "rel": 1,
@@ -393,6 +414,26 @@
    "img": "pildid/djpuulcgraskolnikov.webp"
   },
   {
+   "d": "2026-12-14",
+   "t": "reliis",
+   "rel": 1,
+   "n": "V.A. / DJ Denicore — «RAVER BABY: REBORN VOL.1»",
+   "a": "happy hardcore kogumik, Haapsalu",
+   "b": [
+    "DJ Denicore"
+   ],
+   "g": [
+    "hardcore"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://djdenicore.bandcamp.com/album/raver-baby-reborn-vol-1",
+   "on_": "Bandcamp",
+   "ou": "https://djdenicore.bandcamp.com/album/raver-baby-reborn-vol-1",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (releases December 14, 2026).",
+   "img": "pildid/vadjdenicoreraverbabyrebornvol1.webp"
+  },
+  {
    "d": "2026-12-18",
    "t": "reliis",
    "rel": 1,
@@ -414,35 +455,45 @@
    "img": "pildid/8891knockknockep.webp"
   },
   {
-   "d": "2026-12-24",
-   "t": "klubi",
-   "n": "360° @ Club NINE (Boiler Room | 360°)",
+   "d": "2026-12-20",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Randröövel — «Morning of the Earth»",
+   "a": "ambient / necroacoustic",
    "b": [
-    "G11",
-    "SILM",
-    "Noise",
-    "Elizah",
-    "Rans",
-    "Slimmah"
+    "Randröövel"
    ],
-   "v": "Club NINE",
-   "c": "Tallinn",
    "g": [
-    "bass",
-    "dnb",
-    "experimental"
+    "ambient"
    ],
-   "sn": "kluub.ee",
-   "su": "https://www.kluub.ee/et/events/tallinn/c116f0ad-654f-4011-90d6-84cd35b472a7",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1526165849407199",
-   "a": "uksed 23.30, 18+; DJ-d keset publikut (360°), sügav bass ja eksperimentaalsed helid",
-   "hind": {
-    "praegu": "10 €",
-    "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
-   },
-   "lisatud": "2026-12-20",
-   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (sildid Bass, Experimental) + FB event (korraldajad Club NINE, drumandbassestonia, Katlaruum). 'dnb' silt kaaskorraldaja drumandbassestonia järgi. Pealkirjas 'Boiler Room' – ei paista olevat ametlik Boiler Roomi üritus."
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://randroovel.bandcamp.com/album/morning-of-the-earth",
+   "on_": "Bandcamp",
+   "ou": "https://randroovel.bandcamp.com/album/morning-of-the-earth",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (released December 20, 2026).",
+   "img": "pildid/randroovelmorningoftheearth.webp"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "reliis",
+   "rel": 1,
+   "n": "SICIO — «DEMONQUEEN»",
+   "a": "breakcore / drum & bass / techno",
+   "b": [
+    "SICIO"
+   ],
+   "g": [
+    "dnb",
+    "bass"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://sicio.bandcamp.com/album/demonqueen-2",
+   "on_": "Bandcamp",
+   "ou": "https://sicio.bandcamp.com/album/demonqueen-2",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (released December 21, 2026).",
+   "img": "pildid/siciodemonqueen.webp"
   },
   {
    "d": "2026-12-26",
@@ -474,6 +525,7 @@
    },
    "lisatud": "2026-12-20",
    "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee + GateMe piletileht (korraldaja Foonika OÜ, L 26.12 kl 23–04). Žanr 'House, UK Garage' ürituse enda tekstis.",
+   "img": "pildid/lightsoutfonoteek.webp",
    "vu": "https://fonoteek.ee/"
   },
   {
@@ -503,7 +555,9 @@
     "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
    },
    "lisatud": "2026-12-20",
-   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanrid ürituse enda tekstist."
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanrid ürituse enda tekstist.",
+   "img": "pildid/opendeckserikiviparimaddjd.webp",
+   "img_src": "fb:1832420421305345"
   },
   {
    "d": "2026-12-26",
@@ -531,7 +585,8 @@
     "allikas": "GateMe, kontrollitud 21.12.2026"
    },
    "lisatud": "2026-12-21",
-   "nb": "lisatud postkastijooksus 21.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (sildid Jungle, Bass, Drum & Bass) + GateMe piletileht ('jungle, bass ja drum & bass'). 20.12 jooksus jäi ekslikult välja."
+   "nb": "lisatud postkastijooksus 21.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (sildid Jungle, Bass, Drum & Bass) + GateMe piletileht ('jungle, bass ja drum & bass'). 20.12 jooksus jäi ekslikult välja.",
+   "img": "pildid/goodtimesrollklubineli.webp"
   },
   {
    "d": "2026-12-26",
@@ -558,7 +613,30 @@
    },
    "lisatud": "2026-12-24",
    "nb": "lisatud 24.12.2026 Silveri otsusega (,2 sisse', otsustuspunkt steeldime-genklubi-2026-12-26). Kaks allikat: kluub.ee Tartu + Genialistide Klubi FB event (kuupaev/koht). Zanr kluub.ee siltidest (downtempo, house, dnb, breakz), FB tekst zanri ei nimeta.",
+   "img": "pildid/steeldimepartynight.webp",
+   "img_src": "fb:1874088197122220",
    "vu": "https://genklubi.ee/"
+  },
+  {
+   "d": "2026-12-28",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Roland Karlson — «Undefined»",
+   "a": "eksperimentaalne / ambient elektroonika; ilmub 28.12.2026",
+   "b": [
+    "Roland Karlson"
+   ],
+   "g": [
+    "ambient",
+    "experimental"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://rolandkarlson.bandcamp.com/album/undefined",
+   "on_": "Bandcamp",
+   "ou": "https://rolandkarlson.bandcamp.com/album/undefined",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (releases December 28, 2026).",
+   "img": "pildid/rolandkarlsonundefined.webp"
   },
   {
    "d": "2026-12-31",
@@ -640,7 +718,7 @@
    "on_": "Resident Advisor",
    "ou": "https://ra.co/events/2610696",
    "lisatud": "2026-12-18",
-   "nb": "lisatud sweepis 18.12.2026 (teine ring, sisemine brauser). Kaks allikat: RA 2610696 + kluub.ee Tallinn (23.59–05.00). FB eventi ei leidnud (Fonoteegi events-tabil polnud).",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring, sisemine brauser). Kaks allikat: RA 2610696 + kluub.ee Tallinn (23.59–05.00). FB eventi ei leidnud (Fonoteegi events-tabil polnud). | 25.12.2026 sweep: FB event leitud Fonoteegi events-tabist: https://www.facebook.com/events/1910073430026511/ (ou jääb RA-le).",
    "vu": "https://fonoteek.ee/"
   },
   {
@@ -671,7 +749,9 @@
     "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
    },
    "lisatud": "2026-12-20",
-   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar). Žanrid ürituse enda tekstist."
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar). Žanrid ürituse enda tekstist.",
+   "img": "pildid/kiviaastavahetus27.webp",
+   "img_src": "fb:1199778982585350"
   },
   {
    "d": "2026-12-31",
@@ -722,6 +802,8 @@
    },
    "lisatud": "2026-12-21",
    "nb": "Silveri otsus 21.12.2026 (vastus '1a'): lisatud klubi-saidile. Kaks allikat: kluub.ee + Fienta (+ FB event). Ürituse lehed žanrit ei nimeta ('DJs, karaoke') -> žanrisildid jäetud tühjaks (REEGLID §1: ei arva). ERROR! ERROR! = Sveta Baari pidajad, BUBBLECUM = IDA Raadio sari.",
+   "img": "pildid/paavlinye27.webp",
+   "img_src": "fb:1134110226091559",
    "vu": "https://www.kultuurivabrik.ee/"
   },
   {
@@ -764,6 +846,28 @@
    "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kolm allikat: RA 2609165 + FB event (HALL + Compress) + GateMe; täiskoosseis FB event kirjeldusest.",
    "img": "pildid/firstcontact2027compressravexhall.webp",
    "vu": "https://www.facebook.com/halltallinn"
+  },
+  {
+   "d": "2027-01-08",
+   "t": "klubi",
+   "n": "DIO INVITES: Karinsmatic (all night long)",
+   "a": "melodic house ja techno, acid; 23.00-04.00",
+   "b": [
+    "Karinsmatic"
+   ],
+   "v": "Maison Dio",
+   "c": "Tallinn",
+   "g": [
+    "house",
+    "techno"
+   ],
+   "sn": "RA snapshot",
+   "su": "https://ra.co/events/2612710",
+   "on_": "Resident Advisor",
+   "ou": "https://ra.co/events/2612710",
+   "pu": "https://fienta.com/et/dio-invites-karinsmatic",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: RA 2612710 + Fienta piletileht (+ kluub.ee Tallinn). Žanr Fienta tekstist."
   },
   {
    "d": "2027-01-15",
@@ -817,6 +921,29 @@
    "lisatud": "2026-12-11",
    "img": "pildid/raulojamaaagainandagainandagainesitluskontsert.webp",
    "vu": "https://www.d-3.ee/"
+  },
+  {
+   "d": "2027-01-23",
+   "t": "klubi",
+   "n": "GILD at Maison Dio: Scumdog (DE) + Kepler",
+   "a": "21.00-04.00; house ja 90ndate techno",
+   "b": [
+    "Scumdog (DE)",
+    "Kepler"
+   ],
+   "v": "Maison Dio",
+   "c": "Tallinn",
+   "g": [
+    "house",
+    "techno"
+   ],
+   "sn": "RA snapshot",
+   "su": "https://ra.co/events/2611640",
+   "on_": "Resident Advisor",
+   "ou": "https://ra.co/events/2611640",
+   "pu": "https://fienta.com/et/gild-at-maison-dio-scumdog-230127",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: RA 2611640 (progressive house, house) + Fienta piletileht (Kepler & Friends)."
   },
   {
    "d": "2027-02-12",
@@ -1110,6 +1237,40 @@
    "vu": "https://kultuurikatel.ee/"
   },
   {
+   "d": "2027-03-27",
+   "t": "festival",
+   "n": "Tallinn Industrial Festival 2027",
+   "a": "Elektrik Circuse tuuri finaal; algus 19.00",
+   "b": [
+    "Agonoize (DE)",
+    "Dawn of Ashes (US)",
+    "Antibody",
+    "Cardinal Noire",
+    "Freakangel",
+    "Sugar Rody"
+   ],
+   "v": "Rockclub Tapper",
+   "c": "Tallinn",
+   "g": [
+    "aggrotech",
+    "industrial",
+    "ebm"
+   ],
+   "sn": "Rockclub Tapper FB events-tab",
+   "su": "https://www.facebook.com/rockclubtapper/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1844522733261722/",
+   "pu": "https://www.piletilevi.ee/piletid/ZBEVM2JFMH/tallinn-industrial-festival-2027",
+   "hind": {
+    "praegu": "32,50 € eelmüük, 35 € kohapeal",
+    "allikas": "Piletilevi, 25.12.2026"
+   },
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: FB event (Elektrik Products, Sugar Rody jt) + Piletilevi. Baasžanr aggrotech/EBM/industrial -> klubi (REEGLID: dark-electro perekond ka kontserdina klubi alla).",
+   "img": "pildid/tallinnindustrialfestival2027.webp",
+   "vu": "https://www.tapper.ee/"
+  },
+  {
    "d": "2027-04-09",
    "t": "klubi",
    "n": "VAiP Events × THERAPY SESSIONS Tallinn 2027",
@@ -1236,6 +1397,28 @@
    "lisatud": "2026-12-18",
    "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kaks allikat: FB event (Extreme) + Ticketer. 11.12 sweepis VÄLJA (ainult Planeedi FB), nüüd kinnitatud.",
    "img": "pildid/extremeesitlebdnbsumfoonia.webp"
+  },
+  {
+   "d": "2027-06-05",
+   "t": "klubi",
+   "n": "Kosheen (UK) @ Tallinn",
+   "a": "klubiõhtu, uksed 21.00",
+   "b": [
+    "Kosheen (UK)"
+   ],
+   "v": "Helitehas",
+   "c": "Tallinn",
+   "g": [
+    "dnb"
+   ],
+   "sn": "helitehas.ee kava",
+   "su": "https://helitehas.ee/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/3039558629547912/",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: Helitehase FB events-tab (Selecta events) + helitehas.ee kava (L 05.06.27 21:00). Piletilinki ei fikseeritud.",
+   "img": "pildid/kosheenuktallinn.webp",
+   "vu": "https://helitehas.ee/"
   },
   {
    "d": "2027-07-01",

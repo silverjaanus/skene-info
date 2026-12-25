@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "oid": "sakala-punk-2027",
+  "lisatud": "2026-12-25",
+  "kysimus": "Sakala Punk 2027 · L 16.01.2027 19.00 · Konservatoorium, Viljandi · 10 € sularahas. Kas lisan www-le ainult FB eventi põhjal?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa (FB event + Konservatooriumi FB-postitused, koosseis 7 bändi)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja, kuni teine sõltumatu allikas (pilet/agregaator) tekib"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-30",
+  "lingid": [
+   "https://www.facebook.com/events/2422406841837110/",
+   "https://www.facebook.com/konservatoorium/events"
+  ],
+  "kontekst": "Miks küsin: kahe allika reegel. FB eventil (Konservatoorium + Kaleo Ghidora) on koosseis Absolutais Maksimums (LV), Huiabella Fantastica, Vigri, VKS, Halb Päev, Embus, Kättemaksucuntor; Rada7 jagab sama FB eventi. Piletimüüjat ega teist veebilehte google.ee ei leidnud."
+ }
+]

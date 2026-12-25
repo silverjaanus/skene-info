@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "entries": [
   {
    "d": "2026-10-18",
@@ -254,6 +254,48 @@
    "lisatud": "2026-12-18"
   },
   {
+   "d": "2026-12-15",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Shrapnellé — «Visible Human»",
+   "a": "thrash / avant-garde metal, Tartu",
+   "b": [
+    "Shrapnellé"
+   ],
+   "g": [
+    "thrash",
+    "metal"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://shrapnelle.bandcamp.com/album/visible-human",
+   "on_": "Bandcamp",
+   "ou": "https://shrapnelle.bandcamp.com/album/visible-human",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (released December 15, 2026).",
+   "img": "pildid/shrapnellevisiblehuman.webp"
+  },
+  {
+   "d": "2026-12-21",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Enditian — «Inimlik rumalus»",
+   "a": "punk / hardcore, Tartu",
+   "b": [
+    "Enditian"
+   ],
+   "g": [
+    "punk",
+    "hardcore"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://endyendytyantyan.bandcamp.com/album/inimlik-rumalus",
+   "on_": "Bandcamp",
+   "ou": "https://endyendytyantyan.bandcamp.com/album/inimlik-rumalus",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (released December 21, 2026).",
+   "img": "pildid/enditianinimlikrumalus.webp"
+  },
+  {
    "d": "2026-12-26",
    "t": "kontsert",
    "n": "Sõpruse Puiestee + Vennaskond: aastalõpukontsert Tartus",
@@ -340,20 +382,25 @@
    "vu": "https://www.facebook.com/anemon12tln"
   },
   {
-   "d": "2027-01-08",
-   "t": "kontsert",
-   "n": "AC/DC TRIBUTE by COVERAGE live",
-   "b": [],
-   "v": "The Krypt",
-   "c": "Tallinn",
-   "g": [
-    "metal"
+   "d": "2026-12-31",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Andrei Scott and the China Girls — «Back In Пинджак»",
+   "a": "punk / vene rock, Tallinn; ilmub 31.12.2026",
+   "b": [
+    "Andrei Scott and the China Girls"
    ],
-   "sn": "thekrypt.ee",
-   "su": "https://www.thekrypt.ee/event/ac-dc-tribute-by-coverage-live/",
-   "on_": "thekrypt.ee",
-   "ou": "https://www.thekrypt.ee/events",
-   "vu": "https://www.thekrypt.ee/"
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://andreiscott.bandcamp.com/album/back-in",
+   "on_": "Bandcamp",
+   "ou": "https://andreiscott.bandcamp.com/album/back-in",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (releases December 31, 2026).",
+   "img": "pildid/andreiscottandthechinagirlsbackin.webp"
   },
   {
    "d": "2027-01-09",
@@ -388,6 +435,32 @@
    "vu": "https://www.facebook.com/saarcult"
   },
   {
+   "d": "2027-01-09",
+   "t": "kontsert",
+   "n": "Heavy Saturday: SOLD + Violetscape",
+   "a": "The Kripti uue hooaja teine kontsert; uksed 20.00, bändid 22.00, tasuta afterparty 00.00; SOLD-i uue koosseisu debüüt",
+   "b": [
+    "SOLD",
+    "Violetscape"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal",
+    "alt"
+   ],
+   "sn": "Sügis Productions FB events-tab",
+   "su": "https://www.facebook.com/sugisproductions/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1176892378422709/",
+   "pu": "https://fienta.com/et/sold-violetscape-thekrypt",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: FB event (The Krypt + SOLD) + Fienta piletileht (L 09.01 21:00). Hinda Fienta lehelt ei saanud.",
+   "img": "pildid/heavysaturdaysoldvioletscape.webp",
+   "img_src": "fb:1176892378422709",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
    "d": "2027-01-15",
    "t": "kontsert",
    "n": "HEAVY MASS: I Am Bob + Destroy Uranus + Kurwatron",
@@ -416,6 +489,8 @@
    },
    "nb": "lisatud 18.12.2026 Silveri otsusega (oid heavy-mass-saarcult-2027-01-15): FB event (SAAR CULT + Aleksei Sorokin) piisab.",
    "lisatud": "2026-12-18",
+   "img": "pildid/heavymassiambobdestroyuranuskurwatron.webp",
+   "img_src": "fb:1167649165631405",
    "vu": "https://www.facebook.com/saarcult"
   },
   {
@@ -526,6 +601,35 @@
    "lisatud": "2026-12-04",
    "img": "pildid/intrepidbecomingtuurifinaal.webp",
    "vu": "https://www.tapper.ee/"
+  },
+  {
+   "d": "2027-01-22",
+   "t": "kontsert",
+   "n": "POSTI PUNK 27 – J.M.K.E. + Kojamees and the Gäng",
+   "a": "algus 19.00; kava täieneb",
+   "b": [
+    "J.M.K.E.",
+    "Kojamees and the Gäng"
+   ],
+   "v": "Trahter Postipoiss",
+   "c": "mujal",
+   "g": [
+    "punk"
+   ],
+   "sn": "Fienta (punk-otsing)",
+   "su": "https://fienta.com/et/posti-punk-27",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1809499660108828/",
+   "pu": "https://fienta.com/et/posti-punk-27",
+   "hind": {
+    "praegu": "15 € (esimesed 22 piletit), eelmüük 22 €, kohapeal 29 €",
+    "mark": "seisukoht",
+    "allikas": "Fienta, 25.12.2026"
+   },
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: Fienta piletileht + FB event (leitud google.ee kaudu; ka minesinna.ee).",
+   "linn": "Pärnu",
+   "vu": "https://postipoiss.ee/"
   },
   {
    "d": "2027-01-23",
@@ -649,6 +753,7 @@
     "Curse Upon a Prayer (FIN)",
     "Faceless Entity (NL)",
     "Häxenzijrkell (DE)",
+    "Necrobode (PT)",
     "Folteraar (NL)",
     "Höxofrëtekhänïmerjëhtrofslöträn (CH)",
     "Thromos (DE)",
@@ -663,7 +768,7 @@
    ],
    "sn": "howlsofwinter.eu",
    "su": "https://howlsofwinter.eu/",
-   "nb": "Piletid: eelmüük septembris 2026, hinnad TBA; kava veel avaldamata | 07.08.2026 sweep: howlsofwinter.eu endiselt ainult \"Tickets: TBA (pre-sale starts in the September, prices TBA)\" — koosseisu ega piletiinfot pole. | 24.08.2026: `tba` VOETUD MAHA — vali tahendab koodis 'kuupaev pole kinnitatud' (index.html fmt), mitte 'koosseis avaldamata'. Kuupaev on allikaga kinnitatud; koosseis on endiselt avaldamata (b tuhi = ulevaatuskoht, HANDOVER §1). | 24.08.2026: kuupaev PARANDATUD 04.–06.02 -> 04.–07.02.2027 ja koht kinnitatud (Rockclub Tapper) — VANARAUD FB event 820457767723378 (Thu 4 Feb – Sun 7 Feb 2027) + AllEvents Tallinn; howlsofwinter.eu ise ei kanna kuupaeva, ainult 'Tickets: TBA'. | ⚠ 09.09.2026 PARANDUS (Silveri leid): `v` oli endiselt \"TBA\", KUIGI selle kirje enda 24.08 nb utleb \"koht kinnitatud (Rockclub Tapper)\" - 24.08 sweep kirjutas jarelduse markmesse, aga EI kandnud seda vaartuse valja. Nuud v = Rockclub Tapper (FB event 820457767723378 naitab kohaks Rockclub Tapper, Vaari 4, Tallinn). SAMAS jooksus lisatud KOOSSEIS: FB eventis on viis nime (Vortex of End (FR), Curse Upon a Prayer (FI), Faceless Entity (NL), Häxenzijrkell (DE), Folteraar (NL)) + \"...more to be unveiled\" -> koosseis_tba JÄÄB. Piletid endiselt TBA (howlsofwinter.eu: \"pre-sale starts in the September, prices TBA\"). ÕPPETUND: 09.09 sweepi samm 2b nagi seda kirjet poolikute nimekirjas, aga EI AVANUD selle `ou`-d - juhend nouab su JA ou avamist, mina vaatasin ainult `su` (howlsofwinter.eu), mis on tuhi leht. | ⚠ 09.09.2026 TEINE PARANDUS samas kirjes: d2 oli 07.02, sest 24.08 sweep luges selle FB eventi LOPUAJAST (Feb 4 6 PM - Feb 7 1 AM). See on tapselt sama loks nagu Hard Rock Laagril: FB lopuaeg on viimase oo lopp, mitte kavapaev. FB eventi enda tekst utleb \"Three days of pure black metal underground\" ja algus on 04.02 -> kavapaevad on 04., 05. ja 06.02.2027. d2 parandatud 07.02 -> 06.02 (= algne 04.-06.02, mille 24.08 sweep ekslikult \"parandas\"). REEGEL: mitmepaevase urituse kestus votta korraldaja TEKSTIST, mitte FB timestamp'ist. | 02.10.2026 sweep: howlsofwinter.eu koosseisu lisandus NEGATIVE PLANE (US); FB event (Black Revalia) 04.–07.02.2027. | 30.10.2026 sweep: rikastatud (b). | 20.11.2026 sweep: +Thromos (DE) howlsofwinter.eu koosseisust (10 nime, „more to be unveiled“). | 04.12.2026 sweep: lisatud b+Flail (FI)",
+   "nb": "Piletid: eelmüük septembris 2026, hinnad TBA; kava veel avaldamata | 07.08.2026 sweep: howlsofwinter.eu endiselt ainult \"Tickets: TBA (pre-sale starts in the September, prices TBA)\" — koosseisu ega piletiinfot pole. | 24.08.2026: `tba` VOETUD MAHA — vali tahendab koodis 'kuupaev pole kinnitatud' (index.html fmt), mitte 'koosseis avaldamata'. Kuupaev on allikaga kinnitatud; koosseis on endiselt avaldamata (b tuhi = ulevaatuskoht, HANDOVER §1). | 24.08.2026: kuupaev PARANDATUD 04.–06.02 -> 04.–07.02.2027 ja koht kinnitatud (Rockclub Tapper) — VANARAUD FB event 820457767723378 (Thu 4 Feb – Sun 7 Feb 2027) + AllEvents Tallinn; howlsofwinter.eu ise ei kanna kuupaeva, ainult 'Tickets: TBA'. | ⚠ 09.09.2026 PARANDUS (Silveri leid): `v` oli endiselt \"TBA\", KUIGI selle kirje enda 24.08 nb utleb \"koht kinnitatud (Rockclub Tapper)\" - 24.08 sweep kirjutas jarelduse markmesse, aga EI kandnud seda vaartuse valja. Nuud v = Rockclub Tapper (FB event 820457767723378 naitab kohaks Rockclub Tapper, Vaari 4, Tallinn). SAMAS jooksus lisatud KOOSSEIS: FB eventis on viis nime (Vortex of End (FR), Curse Upon a Prayer (FI), Faceless Entity (NL), Häxenzijrkell (DE), Folteraar (NL)) + \"...more to be unveiled\" -> koosseis_tba JÄÄB. Piletid endiselt TBA (howlsofwinter.eu: \"pre-sale starts in the September, prices TBA\"). ÕPPETUND: 09.09 sweepi samm 2b nagi seda kirjet poolikute nimekirjas, aga EI AVANUD selle `ou`-d - juhend nouab su JA ou avamist, mina vaatasin ainult `su` (howlsofwinter.eu), mis on tuhi leht. | ⚠ 09.09.2026 TEINE PARANDUS samas kirjes: d2 oli 07.02, sest 24.08 sweep luges selle FB eventi LOPUAJAST (Feb 4 6 PM - Feb 7 1 AM). See on tapselt sama loks nagu Hard Rock Laagril: FB lopuaeg on viimase oo lopp, mitte kavapaev. FB eventi enda tekst utleb \"Three days of pure black metal underground\" ja algus on 04.02 -> kavapaevad on 04., 05. ja 06.02.2027. d2 parandatud 07.02 -> 06.02 (= algne 04.-06.02, mille 24.08 sweep ekslikult \"parandas\"). REEGEL: mitmepaevase urituse kestus votta korraldaja TEKSTIST, mitte FB timestamp'ist. | 02.10.2026 sweep: howlsofwinter.eu koosseisu lisandus NEGATIVE PLANE (US); FB event (Black Revalia) 04.–07.02.2027. | 30.10.2026 sweep: rikastatud (b). | 20.11.2026 sweep: +Thromos (DE) howlsofwinter.eu koosseisust (10 nime, „more to be unveiled“). | 04.12.2026 sweep: lisatud b+Flail (FI) | 25.12.2026 sweep: howlsofwinter.eu koosseisus lisaks Necrobode (PT) -> lisatud.",
    "ou": "https://www.facebook.com/events/820457767723378",
    "on_": "Facebook event",
    "koosseis_tba": 1,
@@ -711,6 +816,7 @@
    "ou": "https://www.metal-battle.com/estonia/",
    "lisatud": "2026-12-21",
    "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + metal-battle.com/estonia (13.02.2027 Tapper). Piletiinfot veel pole; finalistid lisada, kui avalikustatakse.",
+   "img": "pildid/wackenmetalbattleestonia2027finaal.webp",
    "vu": "https://www.tapper.ee/"
   },
   {
@@ -827,6 +933,26 @@
    "vu": "https://helitehas.ee/"
   },
   {
+   "d": "2027-03-06",
+   "t": "kontsert",
+   "n": "Baltic Metal Battle 2027 – Eesti eelvoor",
+   "a": "Eesti Raskemuusikaliidu bändivõistluse Eesti poolfinaal; algus 18.00; võistlejad avaldamata",
+   "b": [],
+   "koosseis_tba": 1,
+   "v": "Rockclub Tapper",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "raskemuusika.ee",
+   "su": "https://raskemuusika.ee/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1476257714617963/",
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: Raskemuusikaliidu FB event + raskemuusika.ee esileht (LAU 6. märts 18:00 Tapper). Finaal TMW-l 10.04 on eraldi kirjena olemas.",
+   "vu": "https://www.tapper.ee/"
+  },
+  {
    "d": "2027-03-07",
    "t": "kontsert",
    "n": "Party Cannon (SCT) + Internal Bleeding (US) + Guttural Slug (DK)",
@@ -864,7 +990,8 @@
    "a": "Damn.Loud Agency esitleb; algus 19.00",
    "b": [
     "Brujeria (US)",
-    "Criminal (CL)"
+    "Criminal (CL)",
+    "Intrepid"
    ],
    "v": "Paavli Kultuurivabrik",
    "c": "Tallinn",
@@ -876,7 +1003,7 @@
    "su": "https://paavli.ee/sundmused/",
    "pu": "https://fienta.com/et/brujeria-tallinn-paavli",
    "lisatud": "2026-10-02",
-   "nb": "lisatud sweepis 02.10.2026. Kaks allikat: paavli.ee kava + Fienta piletileht (T 09.03.2027 19:00). Žanr Fienta tekstist (deathgrind). FB eventi ei leidnud (Damn.Loud events-tab näitab ainult 8 esimest) → ou tühi. | 16.10.2026 sweep: rikastatud (ou).",
+   "nb": "lisatud sweepis 02.10.2026. Kaks allikat: paavli.ee kava + Fienta piletileht (T 09.03.2027 19:00). Žanr Fienta tekstist (deathgrind). FB eventi ei leidnud (Damn.Loud events-tab näitab ainult 8 esimest) → ou tühi. | 16.10.2026 sweep: rikastatud (ou). | 25.12.2026 sweep: Intrepid lisatud (Fienta pealkiri 'Brujeria (US), Criminal (CL), Intrepid').",
    "img": "pildid/brujeriauscriminalcl.webp",
    "ou": "https://www.facebook.com/events/1398240485793699/",
    "on_": "Facebook event",
@@ -1013,7 +1140,8 @@
    "ou": "https://tmw.ee/events/metal-stage",
    "pu": "https://www.piletilevi.ee/piletid/BZEK7LK64S/tmw-2027-metal-lava",
    "lisatud": "2026-12-21",
-   "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + tmw.ee ürituseleht (08.04 19.00 Roheline saal, artistid TBA). Hinda lehel pole. Uudiskirja FB event: https://fb.me/e/5hv4rtCbE"
+   "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + tmw.ee ürituseleht (08.04 19.00 Roheline saal, artistid TBA). Hinda lehel pole. Uudiskirja FB event: https://fb.me/e/5hv4rtCbE",
+   "img": "pildid/tmw2027metalstagemetallava.webp"
   },
   {
    "d": "2027-04-10",
@@ -1032,7 +1160,8 @@
    "ou": "https://tmw.ee/events/baltic-metal-battle-finals",
    "pu": "https://www.piletilevi.ee/en/tickets/ZKIZXLJGTU/tmw-2027-baltic-metal-battle",
    "lisatud": "2026-12-21",
-   "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + tmw.ee ürituseleht. Varasem nimi Heavy Music Band Battle. Eesti eelvoor märtsis (ainult liidu liikmed, registreerimine 21.12.2026–08.01.2027). Uudiskirja FB event: https://fb.me/e/7I72UGxCf"
+   "nb": "lisatud postkastijooksus 21.12.2026 (samm 2b). Kaks allikat: Raskemuusikaliidu uudiskiri + tmw.ee ürituseleht. Varasem nimi Heavy Music Band Battle. Eesti eelvoor märtsis (ainult liidu liikmed, registreerimine 21.12.2026–08.01.2027). Uudiskirja FB event: https://fb.me/e/7I72UGxCf",
+   "img": "pildid/tmw2027balticmetalbattlefinaal.webp"
   },
   {
    "d": "2027-04-16",
@@ -1092,7 +1221,9 @@
    "t": "kontsert",
    "n": "Tarja: Frisson tuur",
    "b": [
-    "Tarja"
+    "Tarja",
+    "My Own Ghost",
+    "Serpentyne"
    ],
    "v": "Helitehas",
    "c": "Tallinn",
@@ -1104,7 +1235,7 @@
    "su": "https://metalstorm.net/events/event.php?event_id=235453",
    "img": "pildid/tarjafrissontuur.webp",
    "pu": "https://www.piletilevi.ee/piletid/742VYAAXHI/tarja-turunen-tallinn",
-   "nb": "10.08.2026 sweep: piletilink lisatud (Piletilevi) | 02.10.2026 järelkontroll: FB event `ou`-sse (leitud google.ee kaudu; agregaator jääb `su`-le).",
+   "nb": "10.08.2026 sweep: piletilink lisatud (Piletilevi) | 02.10.2026 järelkontroll: FB event `ou`-sse (leitud google.ee kaudu; agregaator jääb `su`-le). | 25.12.2026 sweep: erikülalised My Own Ghost + Serpentyne (FB event + Bandsintown).",
    "on_": "Facebook event",
    "ou": "https://www.facebook.com/events/1482771706923000/",
    "vu": "https://helitehas.ee/"

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "entries": [
   {
    "d": "2026-10-09",
@@ -18,7 +18,8 @@
    "on_": "Spotify",
    "ou": "https://open.spotify.com/album/3uATmM3RoCwxvcgdfLu1pf",
    "lisatud": "2026-12-24",
-   "nb": "lisatud 24.12.2026 Silveri otsusega (,1 sees', otsustuspunkt heleza-mis-oleks-voinud-olla-2026). Allikad: Rada7 uudiskiri 24.12 (Ivo Kiviorgi aasta TOP-2) + Spotify albumileht (release 2026-10-09). Zanr Last.fm-i jargi eksperimentaalne pop; rap-saidile Silveri otsusel."
+   "nb": "lisatud 24.12.2026 Silveri otsusega (,1 sees', otsustuspunkt heleza-mis-oleks-voinud-olla-2026). Allikad: Rada7 uudiskiri 24.12 (Ivo Kiviorgi aasta TOP-2) + Spotify albumileht (release 2026-10-09). Zanr Last.fm-i jargi eksperimentaalne pop; rap-saidile Silveri otsusel.",
+   "img": "pildid/helezamisoleksvoinudolla.webp"
   },
   {
    "d": "2026-12-02",
@@ -85,6 +86,8 @@
    },
    "nb": "lisatud postkastijooksus 24.12.2026 kell 11 (samm 2c). Kaks allikat: kluub.ee (žanrisilt HIP-HOP) + FB event (N 31.12 17:00, korraldaja Legendaarne Raadio, Krulli 2b). Hip-hop DJ-pidu, Check One Two pretsedent.",
    "lisatud": "2026-12-24",
+   "img": "pildid/legendaarneaastavahetuslegendaarneraadio.webp",
+   "img_src": "fb:1683947233476774",
    "vu": "https://www.facebook.com/LegendaarneRaadio"
   },
   {
@@ -115,6 +118,32 @@
    "lisatud": "2026-12-11",
    "img": "pildid/35maffiaalbumiesikasd3.webp",
    "vu": "https://www.d-3.ee/"
+  },
+  {
+   "d": "2027-02-05",
+   "t": "kontsert",
+   "n": "Heleza — «mis oleks võinud olla?» esitluskontsert",
+   "a": "debüütalbumi esitlus; uksed 19.00, algus 20.00; vanusepiiranguta",
+   "b": [
+    "Heleza"
+   ],
+   "v": "Maison Dio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "Rada7 FB events-tab",
+   "su": "https://www.facebook.com/rada7.ee/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1175539618536422/",
+   "pu": "https://www.ticketer.ee/heleza-mis-oleks-voinud-olla-esitluskontsert",
+   "hind": {
+    "praegu": "25 € (+ Ticketeri tasu 1,45 €)",
+    "allikas": "Ticketer, 25.12.2026"
+   },
+   "lisatud": "2026-12-25",
+   "nb": "lisatud sweepis 25.12.2026. Kaks allikat: Heleza FB event + Ticketer (R 05.02.2027 20:00, korraldaja Kurvad Uudised Records).",
+   "img": "pildid/helezamisoleksvoinudollaesitluskontsert.webp"
   },
   {
    "d": "2027-02-26",

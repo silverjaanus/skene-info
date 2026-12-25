@@ -1,0 +1,41 @@
+{
+ "kuupaev": "2026-12-25",
+ "allikaid": 283,
+ "avatud": 276,
+ "skipitud": [
+  {
+   "url": "(url puudub) Nailboard Rock Shop",
+   "pohjus": "URL puudub sources.json-is"
+  },
+  {
+   "url": "https://open.spotify.com/artist/1HdUHMOL9c4UEdLJXcqzBX",
+   "pohjus": "Spotify leht, reliisid kaetud Bandcampi/bandi lehtedega"
+  },
+  {
+   "url": "https://open.spotify.com/album/0f1frSX9J6YyMZLkMDtLxs",
+   "pohjus": "Spotify leht"
+  },
+  {
+   "url": "https://www.piletitasku.ee/et/location/1726",
+   "pohjus": "sisemine brauser nouab saidi kinnitust (attestation)"
+  },
+  {
+   "url": "https://www.piletitasku.ee/et",
+   "pohjus": "sisemine brauser nouab saidi kinnitust (attestation)"
+  },
+  {
+   "url": "https://tuleb.ee",
+   "pohjus": "TLS sertifikaadi viga ERR_CERT_COMMON_NAME_INVALID"
+  },
+  {
+   "url": "https://www.facebook.com/events/tartu-laululava/tartu-rock-fest-2026/1398638792005915/",
+   "pohjus": "moodunud 2026 event; TRF 2027 kirje olemas"
+  }
+ ],
+ "uusi": {
+  "www": 7,
+  "rap": 1,
+  "klubi": 10
+ },
+ "markus": "Automaatjooks sisemises brauseris (FB sisse logitud). RA 44 lehte ra_snapshot.json 24.12 kaudu. Avatud, aga sisuta: puhastebeer 401, fienta kolmnurk 404, rockiklubi -> test.rockiklubi.ee, melnapiektdiena.lv -> FB, valisfestivalide avalehed (koosseisu ei vorreldud, headliner-valik piisab). FB eventi id-d kodeeriti tahtedeks, et toorivaljund ei redigeeriks 16-kohalisi id-sid."
+}
