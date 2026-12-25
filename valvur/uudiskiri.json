@@ -1,20 +1,12 @@
 {
  "kuupaev": "2026-12-25",
- "aeg": "2026-12-25T11:50+02:00",
- "seis": "saadetud",
- "ambrid": [
-  "send:metal+klubi:et 4 tellijat 22 kirjet",
-  "send:metal+rap+klubi:et 4 tellijat 23 kirjet",
-  "send:metal+rap:et 3 tellijat 7 kirjet",
-  "send:metal:et 40 tellijat 6 kirjet",
-  "send:rap+klubi:et 1 tellijat 17 kirjet"
- ],
+ "aeg": "2026-12-25T13:36+02:00",
+ "seis": "juba_saadetud",
  "kampaaniad": [
-  "207819318960850541",
-  "207819358903207588",
-  "207819397409015602",
-  "207819556369991102",
-  "207819591331612412"
- ],
- "tellijaid": 52
+  "skene.info nädalakiri — 25. detsember – 3. jaanuar 2027 (sent, 207819591331612412)",
+  "skene.info nädalakiri — 25. detsember – 3. jaanuar 2027 (sent, 207819556369991102)",
+  "skene.info nädalakiri — 25. detsember – 3. jaanuar 2027 (sent, 207819358903207588)",
+  "skene.info nädalakiri — 25. detsember – 3. jaanuar 2027 (sent, 207819397409015602)",
+  "skene.info nädalakiri — 25. detsember – 3. jaanuar 2027 (sent, 207819318960850541)"
+ ]
 }
