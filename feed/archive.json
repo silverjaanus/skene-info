@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 863,
+ "count": 866,
  "entries": [
   {
    "sait": "www",
@@ -212,6 +212,27 @@
    "su": "https://fuzzolini.bandcamp.com/album/beauty-exists-in-everyone-2",
    "nb": "lisatud 02.08.2026 kontaktivormi kaudu (Valter Nõmm, valter.nomm@gmail.com, 02.08 06:49 — saabus PÄRAST hommikust inbox-checki 05:06). Kuupäev 20.03.2026 loetud Bandcampi albumilehelt; žanrisõnastus ('post-punk, noise-rock, psychedelic rock') ja bändikirjeldus on saatja omad. NB: reliis on ~4,5 kuud vana, aga Silveri otsus 02.08: lisada, sest vanadele asjadele on nähtavust vaja. Vormil oli link katki kleebitud ('https://httpshttps://...://fb.me/...') — õige aadress tuvastatud käsitsi. | 02.08.2026 (inbox-check, hiline jooks): sama reliis tuli kontaktivormi kaudu TEIST korda. Kuupäev 20.03.2026 sai teise sõltumatu kinnituse — Discogsi vinüülikirje r36834973 (2026) ja 24.03.2026 ilmunud arvustus thoughtswordsaction.com-is —, seega kahe allika reegel on täidetud ja Bandcampi kuupäev EI ole platseholder (Tharaphita-lõks välistatud). Vormis olnud katkine link peitis ka fb.me/e/5GPBPtWLw = 03.04.2026 albumiesitlus Paavli Kultuurivabrikus — möödas, ei lisatud. NB vanuse kohta: archive_split.py _featured arvestab 30-päevast akent 'lisatud', mitte 'd' järgi, seega kirje püsib esilehel 02.08–01.09 ja kolib siis ise arhiivi.",
    "img": "https://www.skene.info/pildid/fuzzolinibeautyexistsineveryone.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-04-06",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Mammumaria — «Esemed!»",
+   "a": "punk / egg punk / garage, Tallinn",
+   "b": [
+    "Mammumaria"
+   ],
+   "g": [
+    "punk"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://mammumaria.bandcamp.com/album/esemed",
+   "on_": "Bandcamp",
+   "ou": "https://mammumaria.bandcamp.com/album/esemed",
+   "lisatud": "2026-04-06",
+   "nb": "lisatud sweepis 25.12.2026. Vanem reliis (released April 6, 2026, Bandcampi albumilehelt) -> lisatud = d (REEGLID 6), esilehe ribale ei lähe.",
+   "img": "https://www.skene.info/pildid/mammumariaesemed.webp"
   },
   {
    "sait": "www",
@@ -18283,6 +18304,28 @@
   },
   {
    "sait": "klubi",
+   "d": "2026-11-18",
+   "t": "reliis",
+   "rel": 1,
+   "n": "dj lumi — «Promises Pt.II»",
+   "a": "hard house / trance, Tallinn",
+   "b": [
+    "dj lumi"
+   ],
+   "g": [
+    "house",
+    "trance"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://xdjlumi.bandcamp.com/album/promises-pt-ii",
+   "on_": "Bandcamp",
+   "ou": "https://xdjlumi.bandcamp.com/album/promises-pt-ii",
+   "lisatud": "2026-11-18",
+   "nb": "lisatud sweepis 25.12.2026. Vanem reliis (released November 18, 2026) -> lisatud = d (REEGLID 6).",
+   "img": "https://klubi.skene.info/pildid/djlumipromisesptii.webp"
+  },
+  {
+   "sait": "klubi",
    "d": "2026-11-19",
    "t": "reliis",
    "rel": 1,
@@ -23513,7 +23556,8 @@
     "allikas": "GateMe ürituse leht, kontrollitud 19.12.2026"
    },
    "nb": "lisatud postkastijooksus 19.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (+ FB event) ja GateMe piletileht (korraldaja Music Academy OÜ). Sildid house + disco ürituse kirjeldusest ('elutuba house'i ja disko päralt').",
-   "lisatud": "2026-12-19"
+   "lisatud": "2026-12-19",
+   "img": "https://klubi.skene.info/pildid/4therecordklubineli.webp"
   },
   {
    "sait": "www",
@@ -23974,6 +24018,38 @@
    "nb": "rikastatud sweepis 11.12.2026: Krypti auto-kirje manuaaliks (FB event + Fienta pilet), et nädalapildil oleks pisipilt.",
    "img": "https://www.skene.info/pildid/darkchristmasmarket.webp",
    "vu": "https://www.thekrypt.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-24",
+   "t": "klubi",
+   "n": "360° @ Club NINE (Boiler Room | 360°)",
+   "b": [
+    "G11",
+    "SILM",
+    "Noise",
+    "Elizah",
+    "Rans",
+    "Slimmah"
+   ],
+   "v": "Club NINE",
+   "c": "Tallinn",
+   "g": [
+    "bass",
+    "dnb",
+    "experimental"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/c116f0ad-654f-4011-90d6-84cd35b472a7",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1526165849407199",
+   "a": "uksed 23.30, 18+; DJ-d keset publikut (360°), sügav bass ja eksperimentaalsed helid",
+   "hind": {
+    "praegu": "10 €",
+    "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (sildid Bass, Experimental) + FB event (korraldajad Club NINE, drumandbassestonia, Katlaruum). 'dnb' silt kaaskorraldaja drumandbassestonia järgi. Pealkirjas 'Boiler Room' – ei paista olevat ametlik Boiler Roomi üritus."
   }
  ]
 }
