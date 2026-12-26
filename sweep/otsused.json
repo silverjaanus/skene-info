@@ -20,5 +20,27 @@
    "https://www.facebook.com/konservatoorium/events"
   ],
   "kontekst": "Miks küsin: kahe allika reegel. FB eventil (Konservatoorium + Kaleo Ghidora) on koosseis Absolutais Maksimums (LV), Huiabella Fantastica, Vigri, VKS, Halb Päev, Embus, Kättemaksucuntor; Rada7 jagab sama FB eventi. Piletimüüjat ega teist veebilehte google.ee ei leidnud."
+ },
+ {
+  "oid": "baaslaager-2026-12-30",
+  "lisatud": "2026-12-26",
+  "kysimus": "Baaslaager · K 30.12.2026 20.00 · Angervaksa garaažikultuurikeskus (Angervaksa 10, Tallinn) · Galaktlan (live), Aivar Tõnso, Lotte Jürjendal, !!וֹוֹ + residendid. Kas lisan klubi-saidile ainult FB eventi põhjal?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa klubi manual.json-i (FB event + korraldaja enda kontaktivorm; sildid techno, minimal, ambient)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja, kuni teine sõltumatu allikas tekib"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-29",
+  "lingid": [
+   "https://www.facebook.com/events/2293270994565843/",
+   "https://www.facebook.com/groups/1227489269103106/"
+  ],
+  "kontekst": "Miks küsin: kahe allika reegel. Kontaktivormi saatis korraldaja Björn Piibur (žanriväli: Experimental, Minimal techno, Ambient – REEGLID §1 järgi korraldaja žanriväide loeb). FB event kinnitab kuupäeva, kellaaja, koha ja korraldajad (Björn Piibur, Kaarel Künnap, Taavi Laatsit = Galaktlan jt), 124 vastajat. Korraldajad on eraisikud ja venue on FB-grupp, mitte leht; piletimüüjat, kluub.ee kirjet ega muud veebiallikat ei leidnud. Hind teadmata. Tähtaeg enne üritust, sest üritus on 30.12."
  }
 ]
