@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 154,
+ "count": 156,
  "entries": [
   {
    "sait": "rap",
@@ -1134,6 +1134,33 @@
   },
   {
    "sait": "klubi",
+   "d": "2026-12-30",
+   "t": "klubi",
+   "n": "Baaslaager",
+   "a": "algus 20.00; eksperimentaal, minimal techno, ambient",
+   "b": [
+    "Galaktlan (live)",
+    "Aivar Tõnso (dj)",
+    "Lotte Jürjendal (dj live)",
+    "!!וֹוֹ (dj)",
+    "Angervaksa residendid"
+   ],
+   "v": "Angervaksa garaažikultuurikeskus",
+   "c": "Tallinn",
+   "g": [
+    "techno",
+    "minimal",
+    "ambient"
+   ],
+   "sn": "kontaktivorm",
+   "su": "https://www.facebook.com/groups/1227489269103106/",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2293270994565843/",
+   "lisatud": "2026-12-26",
+   "nb": "kontaktivormist 26.12.2026 (korraldaja Björn Piibur; žanrid korraldaja vormiväljalt). Ainult FB event + vorm — lisatud Silveri otsusega 26.12.2026 (1a, kahe allika reegli erand). Hind teadmata."
+  },
+  {
+   "sait": "klubi",
    "d": "2026-12-31",
    "t": "klubi",
    "n": "Aastavahetus Kurbadega: maria kallastu LIVE x Klämmar",
@@ -1635,6 +1662,39 @@
    "lisatud": "2026-12-11",
    "img": "https://klubi.skene.info/pildid/raulojamaaagainandagainandagainesitluskontsert.webp",
    "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2027-01-16",
+   "t": "kontsert",
+   "n": "Sakala Punk 2027",
+   "a": "algus 19.00",
+   "b": [
+    "Absolutais Maksimums (LV)",
+    "Huiabella Fantastica",
+    "Vigri",
+    "VKS",
+    "Halb Päev",
+    "Embus",
+    "Kättemaksucuntor"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "linn": "Viljandi",
+   "g": [
+    "punk"
+   ],
+   "sn": "Konservatoorium FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2422406841837110/",
+   "hind": {
+    "praegu": "10 € sularahas",
+    "allikas": "FB event, 25.12.2026"
+   },
+   "lisatud": "2026-12-26",
+   "nb": "Ainult FB event (Konservatoorium + Kaleo Ghidora; Rada7 jagab sama eventi) — lisatud Silveri otsusega 26.12.2026 (2a, kahe allika reegli erand).",
+   "vu": "https://www.facebook.com/konservatoorium"
   },
   {
    "sait": "www",
