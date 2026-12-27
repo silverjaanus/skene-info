@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "entries": [
   {
    "d": "2026-10-18",
@@ -294,60 +294,6 @@
    "lisatud": "2026-12-25",
    "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (released December 21, 2026).",
    "img": "pildid/enditianinimlikrumalus.webp"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "kontsert",
-   "n": "Sõpruse Puiestee + Vennaskond: aastalõpukontsert Tartus",
-   "a": "uksed 18.00; Reffiller 18.30, Sõpruse Puiestee 19.30, Vennaskond 21.00",
-   "b": [
-    "Sõpruse Puiestee",
-    "Vennaskond",
-    "Reffiller"
-   ],
-   "v": "Loomelava",
-   "c": "Tartu",
-   "g": [
-    "rock",
-    "punk"
-   ],
-   "sn": "Hetk FB events-tab",
-   "su": "https://www.facebook.com/Hetkelamused/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/3073711516293651/",
-   "pu": "https://www.piletitasku.ee/et/event/10628",
-   "nb": "lisatud sweepis 06.11.2026; 2. allikas Piletitasku",
-   "lisatud": "2026-11-06",
-   "img": "pildid/soprusepuiesteevennaskondaastalopukontserttartus.webp"
-  },
-  {
-   "d": "2026-12-26",
-   "t": "kontsert",
-   "n": "Tapperi aastalõpukas: Deceitome + Humanity jt",
-   "a": "uksed 19.00; vanusepiiranguta; koosseisule lisandub veel bände",
-   "b": [
-    "Deceitome",
-    "Humanity"
-   ],
-   "v": "Rockclub Tapper",
-   "c": "Tallinn",
-   "g": [
-    "death",
-    "metal"
-   ],
-   "sn": "Rockclub Tapper FB events-tab",
-   "su": "https://www.facebook.com/rockclubtapper/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/959058557289563/",
-   "pu": "https://fienta.com/et/221378",
-   "hind": {
-    "praegu": "15 € (Fienta), uksel 20 €",
-    "allikas": "Fienta, 11.12.2026"
-   },
-   "nb": "lisatud sweepis 11.12.2026. FB event (Rockclub Tapper + Humanity) + Fienta piletileht.",
-   "lisatud": "2026-12-11",
-   "img": "pildid/tapperiaastalopukasdeceitomehumanityjt.webp",
-   "vu": "https://www.tapper.ee/"
   },
   {
    "d": "2026-12-31",

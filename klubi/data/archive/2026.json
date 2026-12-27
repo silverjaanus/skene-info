@@ -9308,6 +9308,128 @@
    },
    "lisatud": "2026-12-20",
    "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (sildid Bass, Experimental) + FB event (korraldajad Club NINE, drumandbassestonia, Katlaruum). 'dnb' silt kaaskorraldaja drumandbassestonia järgi. Pealkirjas 'Boiler Room' – ei paista olevat ametlik Boiler Roomi üritus."
+  },
+  {
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "Lights Out @ Fonoteek",
+   "b": [
+    "Slin",
+    "Remi",
+    "Nora",
+    "Olivar",
+    "Funkomatik"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "house",
+    "garage"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/21757259-6122-447d-9b87-0a02e4f7daa2",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1166755202736276",
+   "pu": "https://gateme.com/fonoteek/104701-lights-out-2612-fonoteek/",
+   "a": "maja avatud 19.00, DJ-d 23.00–04.00, 20+; house, UK garage",
+   "hind": {
+    "praegu": "5–10 €",
+    "mark": "FB Going kuni 00.00 5 €, terve öö 7 €; tavapilet 10 €",
+    "allikas": "GateMe, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee + GateMe piletileht (korraldaja Foonika OÜ, L 26.12 kl 23–04). Žanr 'House, UK Garage' ürituse enda tekstis.",
+   "img": "pildid/lightsoutfonoteek.webp",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "Open Decks Eri: Kivi parimad DJ-d",
+   "b": [
+    "Morten",
+    "Mari",
+    "Tommy T"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "techno",
+    "house",
+    "breaks",
+    "dnb"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/91b63b34-10e6-448b-873b-3d0f36b9ee01",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1832420421305345",
+   "a": "uksed 20.00, DJ-d 22.00–04.00; tech-house, techno, breakbeat, jungle, DnB",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanrid ürituse enda tekstist.",
+   "img": "pildid/opendeckserikiviparimaddjd.webp",
+   "img_src": "fb:1832420421305345"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "GOOD TIMES ROLL! | Klubi Neli",
+   "b": [
+    "Mowka",
+    "Studios",
+    "Kalev K"
+   ],
+   "v": "Klubi Neli",
+   "c": "Tartu",
+   "g": [
+    "dnb",
+    "bass"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/55bc603a-2ec8-4441-b952-2975f050de98",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1514022974015054",
+   "pu": "https://gateme.com/et/klubineli/104710-good-times-roll-klubi-neli-2612/",
+   "a": "kell 21.00–05.00, avatud ainult Club Side; jungle, bass ja drum & bass, heli KV2",
+   "hind": {
+    "praegu": "21–23 tasuta, 23–01 5 €, alates 01 9 €, Fast Track 15 €",
+    "allikas": "GateMe, kontrollitud 21.12.2026"
+   },
+   "lisatud": "2026-12-21",
+   "nb": "lisatud postkastijooksus 21.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (sildid Jungle, Bass, Drum & Bass) + GateMe piletileht ('jungle, bass ja drum & bass'). 20.12 jooksus jäi ekslikult välja.",
+   "img": "pildid/goodtimesrollklubineli.webp"
+  },
+  {
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "Steeldime Party Night",
+   "a": "kell 23.00–04.00, Genialistide Klubi I korrus; DJ Kristi Steel ja peosari Steeldime, downtempo, house ja drum & bass",
+   "b": [
+    "Kristi Steel"
+   ],
+   "v": "Genialistide Klubi",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "dnb",
+    "ambient"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/7412c627-6d73-4c67-9ab7-66819ad6be9b",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1874088197122220",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee, kontrollitud 24.12.2026"
+   },
+   "lisatud": "2026-12-24",
+   "nb": "lisatud 24.12.2026 Silveri otsusega (,2 sisse', otsustuspunkt steeldime-genklubi-2026-12-26). Kaks allikat: kluub.ee Tartu + Genialistide Klubi FB event (kuupaev/koht). Zanr kluub.ee siltidest (downtempo, house, dnb, breakz), FB tekst zanri ei nimeta.",
+   "img": "pildid/steeldimepartynight.webp",
+   "img_src": "fb:1874088197122220",
+   "vu": "https://genklubi.ee/"
   }
  ]
 }

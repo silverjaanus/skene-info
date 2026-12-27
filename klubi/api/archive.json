@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 866,
+ "count": 872,
  "entries": [
   {
    "sait": "www",
@@ -24050,6 +24050,188 @@
    },
    "lisatud": "2026-12-20",
    "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee (sildid Bass, Experimental) + FB event (korraldajad Club NINE, drumandbassestonia, Katlaruum). 'dnb' silt kaaskorraldaja drumandbassestonia järgi. Pealkirjas 'Boiler Room' – ei paista olevat ametlik Boiler Roomi üritus."
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "GOOD TIMES ROLL! | Klubi Neli",
+   "b": [
+    "Mowka",
+    "Studios",
+    "Kalev K"
+   ],
+   "v": "Klubi Neli",
+   "c": "Tartu",
+   "g": [
+    "dnb",
+    "bass"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/55bc603a-2ec8-4441-b952-2975f050de98",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1514022974015054",
+   "pu": "https://gateme.com/et/klubineli/104710-good-times-roll-klubi-neli-2612/",
+   "a": "kell 21.00–05.00, avatud ainult Club Side; jungle, bass ja drum & bass, heli KV2",
+   "hind": {
+    "praegu": "21–23 tasuta, 23–01 5 €, alates 01 9 €, Fast Track 15 €",
+    "allikas": "GateMe, kontrollitud 21.12.2026"
+   },
+   "lisatud": "2026-12-21",
+   "nb": "lisatud postkastijooksus 21.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee (sildid Jungle, Bass, Drum & Bass) + GateMe piletileht ('jungle, bass ja drum & bass'). 20.12 jooksus jäi ekslikult välja.",
+   "img": "https://klubi.skene.info/pildid/goodtimesrollklubineli.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "Lights Out @ Fonoteek",
+   "b": [
+    "Slin",
+    "Remi",
+    "Nora",
+    "Olivar",
+    "Funkomatik"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "house",
+    "garage"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/21757259-6122-447d-9b87-0a02e4f7daa2",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1166755202736276",
+   "pu": "https://gateme.com/fonoteek/104701-lights-out-2612-fonoteek/",
+   "a": "maja avatud 19.00, DJ-d 23.00–04.00, 20+; house, UK garage",
+   "hind": {
+    "praegu": "5–10 €",
+    "mark": "FB Going kuni 00.00 5 €, terve öö 7 €; tavapilet 10 €",
+    "allikas": "GateMe, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tallinn). Kaks allikat: kluub.ee + GateMe piletileht (korraldaja Foonika OÜ, L 26.12 kl 23–04). Žanr 'House, UK Garage' ürituse enda tekstis.",
+   "img": "https://klubi.skene.info/pildid/lightsoutfonoteek.webp",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "Open Decks Eri: Kivi parimad DJ-d",
+   "b": [
+    "Morten",
+    "Mari",
+    "Tommy T"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "techno",
+    "house",
+    "breaks",
+    "dnb"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/91b63b34-10e6-448b-873b-3d0f36b9ee01",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1832420421305345",
+   "a": "uksed 20.00, DJ-d 22.00–04.00; tech-house, techno, breakbeat, jungle, DnB",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanrid ürituse enda tekstist.",
+   "img": "https://klubi.skene.info/pildid/opendeckserikiviparimaddjd.webp",
+   "img_src": "fb:1832420421305345"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-26",
+   "t": "klubi",
+   "n": "Steeldime Party Night",
+   "a": "kell 23.00–04.00, Genialistide Klubi I korrus; DJ Kristi Steel ja peosari Steeldime, downtempo, house ja drum & bass",
+   "b": [
+    "Kristi Steel"
+   ],
+   "v": "Genialistide Klubi",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "dnb",
+    "ambient"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/7412c627-6d73-4c67-9ab7-66819ad6be9b",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1874088197122220",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee, kontrollitud 24.12.2026"
+   },
+   "lisatud": "2026-12-24",
+   "nb": "lisatud 24.12.2026 Silveri otsusega (,2 sisse', otsustuspunkt steeldime-genklubi-2026-12-26). Kaks allikat: kluub.ee Tartu + Genialistide Klubi FB event (kuupaev/koht). Zanr kluub.ee siltidest (downtempo, house, dnb, breakz), FB tekst zanri ei nimeta.",
+   "img": "https://klubi.skene.info/pildid/steeldimepartynight.webp",
+   "img_src": "fb:1874088197122220",
+   "vu": "https://genklubi.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-26",
+   "t": "kontsert",
+   "n": "Sõpruse Puiestee + Vennaskond: aastalõpukontsert Tartus",
+   "a": "uksed 18.00; Reffiller 18.30, Sõpruse Puiestee 19.30, Vennaskond 21.00",
+   "b": [
+    "Sõpruse Puiestee",
+    "Vennaskond",
+    "Reffiller"
+   ],
+   "v": "Loomelava",
+   "c": "Tartu",
+   "g": [
+    "rock",
+    "punk"
+   ],
+   "sn": "Hetk FB events-tab",
+   "su": "https://www.facebook.com/Hetkelamused/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/3073711516293651/",
+   "pu": "https://www.piletitasku.ee/et/event/10628",
+   "nb": "lisatud sweepis 06.11.2026; 2. allikas Piletitasku",
+   "lisatud": "2026-11-06",
+   "img": "https://www.skene.info/pildid/soprusepuiesteevennaskondaastalopukontserttartus.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-26",
+   "t": "kontsert",
+   "n": "Tapperi aastalõpukas: Deceitome + Humanity jt",
+   "a": "uksed 19.00; vanusepiiranguta; koosseisule lisandub veel bände",
+   "b": [
+    "Deceitome",
+    "Humanity"
+   ],
+   "v": "Rockclub Tapper",
+   "c": "Tallinn",
+   "g": [
+    "death",
+    "metal"
+   ],
+   "sn": "Rockclub Tapper FB events-tab",
+   "su": "https://www.facebook.com/rockclubtapper/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/959058557289563/",
+   "pu": "https://fienta.com/et/221378",
+   "hind": {
+    "praegu": "15 € (Fienta), uksel 20 €",
+    "allikas": "Fienta, 11.12.2026"
+   },
+   "nb": "lisatud sweepis 11.12.2026. FB event (Rockclub Tapper + Humanity) + Fienta piletileht.",
+   "lisatud": "2026-12-11",
+   "img": "https://www.skene.info/pildid/tapperiaastalopukasdeceitomehumanityjt.webp",
+   "vu": "https://www.tapper.ee/"
   }
  ]
 }
