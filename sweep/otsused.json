@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "oid": "frat-nye-d3-2026-12-31",
+  "kysimus": "FRAT NYE · N 31.12.2026 23.00–04.00 · D3 (Telliskivi 62, Tallinn) · triibupasta (hybrid set), vd&killi, siur · pilet 25–35 €. Žanrit üritusel pole: kas lisan rap-saidile (triibupasta = Eesti räppar), klubi-saidile või jätan välja?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa rap manual.json-i (sildid räpp, hiphop)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (žanr kinnitamata, tõenäoliselt üldine peoõhtu)"
+   },
+   {
+    "id": "c",
+    "tekst": "lisa klubi manual.json-i (g tühi, žanr kinnitamata)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2026-12-30",
+  "lingid": [
+   "https://www.facebook.com/events/1132543126056119",
+   "https://gateme.com/et/D3Tallinn/104636-frat-nye-i-3112-i-d3/",
+   "https://www.kluub.ee/et/events/tallinn/2cb7419f-dd5e-4a02-8a8c-a3b61540ec02"
+  ],
+  "kontekst": "Miks küsin: kaks allikat on olemas (kluub.ee + GateMe + FB event), aga ei kluub.ee, GateMe ega kirjeldus nimeta žanrit – ainus stiilisõna on triibupasta 'hybrid set'. triibupasta on rap-saidil juba Eesti Suure Räpilaulupeo (29.07.2027) koosseisus. vd&killi ja siur on tundmatud DJ-d. FRAT on D3 korduv peoõhtu (FRAT-särgiga tasuta sissepääs teistel õhtutel). Hinnad GateMe-lt 28.12: Late Bird 25 €, Priority 35 € (12/15/20 € välja müüdud). Tähtaeg enne üritust.",
+  "lisatud": "2026-12-28"
+ }
+]
