@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 872,
+ "count": 883,
  "entries": [
   {
    "sait": "www",
@@ -16099,6 +16099,27 @@
    "vu": "https://www.facebook.com/halltallinn"
   },
   {
+   "sait": "klubi",
+   "d": "2026-11-06",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Junga — «Drum Quest»",
+   "a": "jungle / drum & bass, Tallinn",
+   "b": [
+    "Junga"
+   ],
+   "g": [
+    "dnb"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://junga.bandcamp.com/album/drum-quest",
+   "on_": "Bandcamp",
+   "ou": "https://junga.bandcamp.com/album/drum-quest",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 6, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/jungadrumquest.webp"
+  },
+  {
    "sait": "www",
    "d": "2026-11-06",
    "t": "kontsert",
@@ -17510,6 +17531,27 @@
   {
    "sait": "klubi",
    "d": "2026-11-13",
+   "t": "reliis",
+   "rel": 1,
+   "n": "TWONSKI — «CÖPY ERR0R»",
+   "a": "deconstructed club / jersey club / bass, Shelter, Tallinn",
+   "b": [
+    "TWONSKI"
+   ],
+   "g": [
+    "bass"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://sheltertln.bandcamp.com/album/c-py-err0r",
+   "on_": "Bandcamp",
+   "ou": "https://sheltertln.bandcamp.com/album/c-py-err0r",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 13, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/twonskicopyerr0r.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-13",
    "t": "klubi",
    "n": "Tartu Massive: PRIMATE (BE)",
    "a": "jump-up drum & bass; 23.00–04.00, 18+",
@@ -17555,6 +17597,27 @@
    "lisatud": "2026-11-20",
    "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 13, 2026).",
    "img": "https://www.skene.info/pildid/vkskassittvoimoos.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-13",
+   "t": "reliis",
+   "rel": 1,
+   "n": "West Coast Swingaz — «Slammin’ EP»",
+   "a": "deep / disco / funky house",
+   "b": [
+    "West Coast Swingaz"
+   ],
+   "g": [
+    "house"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://westcoastswingaz.bandcamp.com/album/slammin-ep",
+   "on_": "Bandcamp",
+   "ou": "https://westcoastswingaz.bandcamp.com/album/slammin-ep",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 13, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/westcoastswingazslamminep.webp"
   },
   {
    "sait": "www",
@@ -18307,6 +18370,28 @@
    "d": "2026-11-18",
    "t": "reliis",
    "rel": 1,
+   "n": "Until I Drown — «Distained Tunes» [PBG002]",
+   "a": "breakbeat / jungle / lofi, Pobeg, Tallinn",
+   "b": [
+    "Until I Drown"
+   ],
+   "g": [
+    "breaks",
+    "dnb"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://pobegrecords.bandcamp.com/album/distained-tunes-pbg002",
+   "on_": "Bandcamp",
+   "ou": "https://pobegrecords.bandcamp.com/album/distained-tunes-pbg002",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 18, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/untilidrowndistainedtunespbg002.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-18",
+   "t": "reliis",
+   "rel": 1,
    "n": "dj lumi — «Promises Pt.II»",
    "a": "hard house / trance, Tallinn",
    "b": [
@@ -18346,6 +18431,27 @@
    "lisatud": "2026-11-20",
    "nb": "lisatud sweepis 20.11.2026. Kuupäev Bandcampi albumilehelt (released November 19, 2026).",
    "img": "https://klubi.skene.info/pildid/darthphaderandaazasaunasaundi.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-19",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Falling Horizon — «The Static Within Us»",
+   "a": "liquid drum & bass, Pärnu",
+   "b": [
+    "Falling Horizon"
+   ],
+   "g": [
+    "dnb"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://fallinghorizon.bandcamp.com/album/the-static-within-us",
+   "on_": "Bandcamp",
+   "ou": "https://fallinghorizon.bandcamp.com/album/the-static-within-us",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 19, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/fallinghorizonthestaticwithinus.webp"
   },
   {
    "sait": "klubi",
@@ -18426,6 +18532,28 @@
    "lisatud": "2026-10-30",
    "img": "https://www.skene.info/pildid/mordhorstsyndicatede.webp",
    "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-19",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Riivo — «Until We’re All Dead»",
+   "a": "DSBM / post-metal / post-rock, Pärnu",
+   "b": [
+    "Riivo"
+   ],
+   "g": [
+    "post",
+    "black"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://riivo.bandcamp.com/album/until-were-all-dead",
+   "on_": "Bandcamp",
+   "ou": "https://riivo.bandcamp.com/album/until-were-all-dead",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 19, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/riivountilwerealldead.webp"
   },
   {
    "sait": "klubi",
@@ -18809,6 +18937,28 @@
   {
    "sait": "klubi",
    "d": "2026-11-20",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Oudeis — «Surmounters»",
+   "a": "industrial techno / drone, Tallinn",
+   "b": [
+    "Oudeis"
+   ],
+   "g": [
+    "industrial",
+    "techno"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://oudeis.bandcamp.com/album/surmounters-2",
+   "on_": "Bandcamp",
+   "ou": "https://oudeis.bandcamp.com/album/surmounters-2",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 20, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/oudeissurmounters.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-20",
    "t": "klubi",
    "n": "PARADISO by Maison Dio w/ Marshall Jefferson",
    "a": "disco house, vocal/soulful house; Chicago house'i pioneer Marshall Jefferson (US); algus 21.00",
@@ -18831,6 +18981,28 @@
    "lisatud": "2026-10-23",
    "nb": "lisatud sweepis 23.10.2026 Fienta API diffist; piletimüügi leht (REEGLID §3 erand). Žanr Fienta tekstist.",
    "img": "https://klubi.skene.info/pildid/paradisobymaisondiowmarshalljefferson.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-20",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Phalaka — «Tides»",
+   "a": "IDM / electronica, Tartu",
+   "b": [
+    "Phalaka"
+   ],
+   "g": [
+    "ambient",
+    "electro"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://phalaka.bandcamp.com/album/tides",
+   "on_": "Bandcamp",
+   "ou": "https://phalaka.bandcamp.com/album/tides",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 20, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/phalakatides.webp"
   },
   {
    "sait": "rap",
@@ -18910,6 +19082,29 @@
    "lisatud": "2026-11-19",
    "nb": "lisatud postkastijooksus 19.11.2026 (samm 2c). Kaks allikat: kluub.ee urituseleht + GateMe piletileht (R 20.11 21:00 @ Klubi Neli, 5 € pilet). Zanr kluub.ee siltidest Deep House/House. FB event ei avanenud serverist.",
    "img": "https://klubi.skene.info/pildid/rulersofthedeepklubineli.webp"
+  },
+  {
+   "sait": "www",
+   "d": "2026-11-20",
+   "t": "reliis",
+   "rel": 1,
+   "n": "The Weeping Abyss — «End Me»",
+   "a": "black / death / doom / post-metal, Tallinn",
+   "b": [
+    "The Weeping Abyss"
+   ],
+   "g": [
+    "black",
+    "death",
+    "doom"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://theweepingabyss.bandcamp.com/album/end-me",
+   "on_": "Bandcamp",
+   "ou": "https://theweepingabyss.bandcamp.com/album/end-me",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 20, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://www.skene.info/pildid/theweepingabyssendme.webp"
   },
   {
    "sait": "klubi",
@@ -19356,6 +19551,27 @@
    "lisatud": "2026-11-22",
    "nb": "LISATUD 22.11.2026 check_bandcamp.py alerti peale. Silveri otsus 22.11.2026 (vastus vestluses). Allikas: labeli enda Bandcampi albumileht (\"releases November 25, 2026\", datePublished 25 Nov 2026); seksound.com on sama Bandcampi peegel, mitte sõltumatu allikas. Bandcampi sildid: dreampop, indie pop, indie rock, shoegaze. Kuupäev kontrolli üle väljalaskel (REEGLID §6 Bandcampi-lõks).",
    "img": "https://www.skene.info/pildid/reinfuksmateginjunalja.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-26",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Alex Wulf — «Pärtel Vissak - Müra2000 Metall»",
+   "a": "dark / melodic techno, Tallinn",
+   "b": [
+    "Alex Wulf"
+   ],
+   "g": [
+    "techno"
+   ],
+   "sn": "Bandcamp (Eesti tag-otsing)",
+   "su": "https://alexwulf.bandcamp.com/album/p-rtel-vissak-m-ra2000-metall",
+   "on_": "Bandcamp",
+   "ou": "https://alexwulf.bandcamp.com/album/p-rtel-vissak-m-ra2000-metall",
+   "nb": "lisatud sweepis 27.11.2026. Kuupäev Bandcampi albumilehelt (released November 26, 2026).",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/alexwulfpartelvissakmura2000metall.webp"
   },
   {
    "sait": "www",
@@ -19917,6 +20133,27 @@
    "nb": "lisatud sweepi ülekontrollis 20.11.2026. Piletimüüja leht (REEGLID §3 erand: piletileht piisab) + Klubi Neli GateMe-koondleht; žanrid ürituse kirjeldusest.",
    "lisatud": "2026-11-20",
    "img": "https://klubi.skene.info/pildid/piidivabrikklubineli.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-11-27",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Planeet — «Kosmosesse Kaasa»",
+   "a": "kolmas album; drum & bass, Tartu",
+   "b": [
+    "Planeet"
+   ],
+   "g": [
+    "dnb"
+   ],
+   "sn": "Tartu Massive FB event",
+   "su": "https://www.facebook.com/events/1163632999553065/",
+   "on_": "Spotify",
+   "ou": "https://open.spotify.com/prerelease/1fweBBetrvxctJQwyqqsIN",
+   "nb": "lisatud sweepis 27.11.2026. Ilmumiskuupäev 27.11 Tartu Massive FB eventi tekstist; Spotify eelsalvestus; esitlus 11.12 D3 ja 19.12 Gutenberg.",
+   "lisatud": "2026-11-27",
+   "img": "https://klubi.skene.info/pildid/planeetkosmosessekaasa.webp"
   },
   {
    "sait": "www",
