@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "entries": [
   {
    "d": "2026-10-18",
@@ -397,6 +397,23 @@
    "vu": "https://www.facebook.com/saarcult"
   },
   {
+   "d": "2027-01-15",
+   "t": "kontsert",
+   "n": "Rock Friday: NIGHT FLIES (EE) + STRANDED JENNY (LV)",
+   "b": [],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%b9%f0%9d%92%90%f0%9d%92%84%f0%9d%92%8c-%f0%9d%91%ad%f0%9d%92%93%f0%9d%92%8a%f0%9d%92%85%f0%9d%92%82%f0%9d%92%9a-night-flies-ee-stranded-jenny-lv/",
+   "on_": "thekrypt.ee",
+   "ou": "https://www.thekrypt.ee/events",
+   "lisatud": "2026-12-29",
+   "vu": "https://www.thekrypt.ee/"
+  },
+  {
    "d": "2027-01-16",
    "t": "kontsert",
    "n": "Sakala Punk 2027",
@@ -427,6 +444,26 @@
    "lisatud": "2026-12-26",
    "nb": "Ainult FB event (Konservatoorium + Kaleo Ghidora; Rada7 jagab sama eventi) — lisatud Silveri otsusega 26.12.2026 (2a, kahe allika reegli erand).",
    "vu": "https://www.facebook.com/konservatoorium"
+  },
+  {
+   "d": "2027-01-16",
+   "t": "kontsert",
+   "n": "Black Metal Saturday: NOCTURNAL EXORCISM (FI) + GROM",
+   "b": [
+    "NOCTURNAL EXORCISM (FI)",
+    "GROM"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%a9%f0%9d%92%8d%f0%9d%92%82%f0%9d%92%84%f0%9d%92%8c-%f0%9d%91%b4%f0%9d%92%86%f0%9d%92%95%f0%9d%92%82%f0%9d%92%8d-%f0%9d%91%ba%f0%9d%92%82%f0%9d%92%95%f0%9d%92%96%f0%9d%92%93%f0%9d%92%85/",
+   "on_": "thekrypt.ee",
+   "ou": "https://www.thekrypt.ee/events",
+   "lisatud": "2026-12-29",
+   "vu": "https://www.thekrypt.ee/"
   },
   {
    "d": "2027-01-18",
@@ -565,6 +602,28 @@
    "nb": "lisatud sweepis 25.12.2026. Kaks allikat: Fienta piletileht + FB event (leitud google.ee kaudu; ka minesinna.ee).",
    "linn": "Pärnu",
    "vu": "https://postipoiss.ee/"
+  },
+  {
+   "d": "2027-01-22",
+   "t": "kontsert",
+   "n": "Doomed Friday: TAAK + CARDINALS FOLLY + SPIRITUS MORTIS + CASKETS OPEN",
+   "b": [
+    "TAAK",
+    "CARDINALS FOLLY",
+    "SPIRITUS MORTIS",
+    "CASKETS OPEN"
+   ],
+   "v": "The Krypt",
+   "c": "Tallinn",
+   "g": [
+    "metal"
+   ],
+   "sn": "thekrypt.ee",
+   "su": "https://www.thekrypt.ee/event/%f0%9d%91%ab%f0%9d%92%90%f0%9d%92%90%f0%9d%92%8e%f0%9d%92%86%f0%9d%92%85-%f0%9d%91%ad%f0%9d%92%93%f0%9d%92%8a%f0%9d%92%85%f0%9d%92%82%f0%9d%92%9a-taak-cardinals-folly-spiritus-mortis-caskets-op/",
+   "on_": "thekrypt.ee",
+   "ou": "https://www.thekrypt.ee/events",
+   "lisatud": "2026-12-29",
+   "vu": "https://www.thekrypt.ee/"
   },
   {
    "d": "2027-01-23",
@@ -1990,6 +2049,6 @@
   }
  ],
  "log": [
-  "krypt: 2"
+  "krypt: 6"
  ]
 }
