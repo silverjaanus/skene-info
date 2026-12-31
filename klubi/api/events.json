@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "_meta": {
   "info": "skene.info avalik API - tulevased + varsked kirjed. Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 144,
+ "count": 143,
  "entries": [
   {
    "sait": "rap",
@@ -712,33 +712,6 @@
    "lisatud": "2026-12-25",
    "nb": "lisatud sweepis 25.12.2026. Kuupäev Bandcampi albumilehelt (releases December 28, 2026).",
    "img": "https://klubi.skene.info/pildid/rolandkarlsonundefined.webp"
-  },
-  {
-   "sait": "klubi",
-   "d": "2026-12-30",
-   "t": "klubi",
-   "n": "Baaslaager",
-   "a": "algus 20.00; eksperimentaal, minimal techno, ambient",
-   "b": [
-    "Galaktlan (live)",
-    "Aivar Tõnso (dj)",
-    "Lotte Jürjendal (dj live)",
-    "!!וֹוֹ (dj)",
-    "Angervaksa residendid"
-   ],
-   "v": "Angervaksa garaažikultuurikeskus",
-   "c": "Tallinn",
-   "g": [
-    "techno",
-    "minimal",
-    "ambient"
-   ],
-   "sn": "kontaktivorm",
-   "su": "https://www.facebook.com/groups/1227489269103106/",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/2293270994565843/",
-   "lisatud": "2026-12-26",
-   "nb": "kontaktivormist 26.12.2026 (korraldaja Björn Piibur; žanrid korraldaja vormiväljalt). Ainult FB event + vorm — lisatud Silveri otsusega 26.12.2026 (1a, kahe allika reegli erand). Hind teadmata."
   },
   {
    "sait": "klubi",
