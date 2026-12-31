@@ -1,8 +1,4 @@
 {
-  "2026-10-13": {
-    "media_id": "18121303288902188",
-    "image_url": "https://www.skene.info/ig/story-2026-10-13.jpg"
-  },
   "2026-10-15": {
     "media_id": "18028492532858192",
     "image_url": "https://www.skene.info/ig/story-2026-10-15.jpg"
@@ -216,6 +212,18 @@
       {
         "media_id": "18259621492309102",
         "image_url": "https://www.skene.info/ig/story-2026-12-29.jpg"
+      }
+    ]
+  },
+  "2026-12-31": {
+    "postitused": [
+      {
+        "media_id": "18082131518767890",
+        "image_url": "https://www.skene.info/ig/story-2026-12-31-esile.jpg"
+      },
+      {
+        "media_id": "17910889176350759",
+        "image_url": "https://www.skene.info/ig/story-2026-12-31.jpg"
       }
     ]
   }
