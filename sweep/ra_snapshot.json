@@ -1,86 +1,13 @@
 {
- "tommatud": "2026-12-31",
+ "tommatud": "2027-01-01",
  "aken": {
-  "algus": "2026-12-31",
-  "lopp": "2027-03-01"
+  "algus": "2027-01-01",
+  "lopp": "2027-03-02"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 15,
+ "kirjeid": 10,
  "kirjed": [
-  {
-   "d": "2026-12-31",
-   "n": "HALL NYE: The Last & The First",
-   "algus": "2026-12-31T23:59:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Micaela Saraceno",
-    "Meelis Vili",
-    "no-a"
-   ],
-   "g": [
-    "Techno",
-    "House"
-   ],
-   "url": "https://ra.co/events/2608733",
-   "pilet": true
-  },
-  {
-   "d": "2026-12-31",
-   "n": "SPECIAL EVENT: SKY PLUS AFTERPARTY! - NEW YEARS EVE",
-   "algus": "2026-12-31T23:00:00.000",
-   "v": "Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Disco",
-    "Pop"
-   ],
-   "url": "https://ra.co/events/2551721",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-31",
-   "n": "Aastavahetus Kurbadega - maria kallastu LIVE x Klämmar",
-   "algus": "2026-12-31T23:59:00.000",
-   "v": "Fonoteek",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "House"
-   ],
-   "url": "https://ra.co/events/2610696",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-31",
-   "n": "NYE 2027 - Afro Chill × Afro Sunday - 31.12",
-   "algus": "2026-12-31T23:00:00.000",
-   "v": "Tallinn Afro Empire",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Amapiano",
-    "Afrobeats"
-   ],
-   "url": "https://ra.co/events/2597475",
-   "pilet": false
-  },
-  {
-   "d": "2026-12-31",
-   "n": "Paavli NYE'27",
-   "algus": "2026-12-31T23:00:00.000",
-   "v": "Paavli Kultuurivabrik",
-   "ala": "Tallinn",
-   "b": [
-    "Alt666",
-    "Squash"
-   ],
-   "g": [],
-   "url": "https://ra.co/events/2614156",
-   "pilet": false
-  },
   {
    "d": "2027-01-01",
    "n": "First Contact 2027: compress rave x Hall",
