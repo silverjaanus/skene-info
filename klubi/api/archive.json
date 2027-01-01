@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "_meta": {
   "info": "skene.info avalik API - arhiiv (moodunud kirjed). Eesti alternatiivmuusika: kontserdid, festivalid, klubiohtud, reliisid, merch.",
   "kasutus": "Tasuta. Palume viidata allikale (skene.info) ja sailitada kirjete allikaviited (ou/su/pu). Kirjete andmed ET keeles.",
@@ -35,7 +35,7 @@
    "nb": "vabatekstiline markus"
   }
  },
- "count": 884,
+ "count": 894,
  "entries": [
   {
    "sait": "www",
@@ -24496,6 +24496,303 @@
    "ou": "https://www.facebook.com/events/2293270994565843/",
    "lisatud": "2026-12-26",
    "nb": "kontaktivormist 26.12.2026 (korraldaja Björn Piibur; žanrid korraldaja vormiväljalt). Ainult FB event + vorm — lisatud Silveri otsusega 26.12.2026 (1a, kahe allika reegli erand). Hind teadmata."
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "Aastavahetus Kurbadega: maria kallastu LIVE x Klämmar",
+   "a": "Fonoteegi aastavahetus; maria kallastu live + Klämmar; algus 23.59",
+   "b": [
+    "maria kallastu",
+    "Klämmar"
+   ],
+   "v": "Fonoteek",
+   "c": "Tallinn",
+   "g": [
+    "house"
+   ],
+   "sn": "RA snapshot",
+   "su": "https://ra.co/events/2610696",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1910073430026511/",
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring, sisemine brauser). Kaks allikat: RA 2610696 + kluub.ee Tallinn (23.59–05.00). FB eventi ei leidnud (Fonoteegi events-tabil polnud). | 25.12.2026 sweep: FB event leitud Fonoteegi events-tabist: https://www.facebook.com/events/1910073430026511/ (ou jääb RA-le).",
+   "img": "https://klubi.skene.info/pildid/aastavahetuskurbadegamariakallastulivexklammar.webp",
+   "img_src": "fb:1910073430026511",
+   "vu": "https://fonoteek.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "Aastavahetus kahes saalis • Seik Baar",
+   "b": [
+    "HØMI",
+    "GrexRa"
+   ],
+   "v": "Seik Baar",
+   "c": "Tartu",
+   "g": [
+    "dnb",
+    "techno",
+    "house"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/8f39c0fd-c092-402d-9d1b-12044e5ec8a5",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1694514942182022",
+   "a": "uksed 22.00, kuni 05.00; Seiga saal: HØMI jt (dnb, house, techno); Pööningu saal: GrexRa (2010ndate tantsuhitid, pop)",
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Seik Baar, Rüütli 12). Hind TBA. NB: teine saal (Pööning) on pop/hitid – lisatud põhisaali (dnb/techno) tõttu."
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "FRAT NYE @ D3",
+   "a": "23.00–04.00; aastavahetuse pidu D3-s, triibupasta hybrid set; 18+",
+   "b": [
+    "triibupasta (hybrid set)",
+    "vd&killi",
+    "siur"
+   ],
+   "v": "D3",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/2cb7419f-dd5e-4a02-8a8c-a3b61540ec02",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1132543126056119",
+   "pu": "https://gateme.com/et/D3Tallinn/104636-frat-nye-i-3112-i-d3/",
+   "hind": {
+    "praegu": "25 € (Late Bird), 35 € (Priority)",
+    "allikas": "GateMe, 28.12.2026"
+   },
+   "lisatud": "2026-12-29",
+   "nb": "lisatud 29.12.2026 Silveri otsusega 1a (otsus frat-nye-d3-2026-12-31). kluub.ee + FB event + GateMe; žanri üritus ei nimeta, rap-saidile triibupasta (Eesti räppar) põhjal.",
+   "img": "https://rap.skene.info/pildid/fratnyed3.webp",
+   "vu": "https://www.d-3.ee/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "HALL NYE: The Last & The First",
+   "a": "HALLi aastavahetus kahel tantsupõrandal, 31.12 23.55 kuni 01.01 12.00; koosseis avaldamata",
+   "b": [],
+   "koosseis_tba": 1,
+   "v": "HALL",
+   "c": "Tallinn",
+   "g": [
+    "techno",
+    "house"
+   ],
+   "sn": "RA snapshot + HALL FB events-tab",
+   "su": "https://ra.co/events/2608733",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1596740792284279/",
+   "pu": "https://gateme.com/halltallinn/104688-hall-nye-the-last-the-first",
+   "hind": {
+    "praegu": "17€ / 22€ / 26€",
+    "mark": "Blind Ticket 17€ (enne koosseisu avaldamist), eelmüük I 22€, eelmüük II 26€",
+    "allikas": "GateMe, kontrollitud 18.12.2026"
+   },
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kolm allikat: RA 2608733 + FB event (HALL) + GateMe. 11.12 sweepis oli VÄLJA (üks allikas, koosseis puudus).",
+   "img": "https://klubi.skene.info/pildid/hallnyethelastthefirst.webp",
+   "vu": "https://www.facebook.com/halltallinn"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-31",
+   "t": "kontsert",
+   "n": "Hell NYE 27",
+   "a": "uksed 20.00; pärast südaööd vabalava, DJ ja karaoke; 4. artist teatatakse 31.12",
+   "b": [
+    "Mandarones",
+    "Son Come Home",
+    "Narkots"
+   ],
+   "v": "Hell",
+   "c": "Tartu",
+   "g": [
+    "punk",
+    "rock"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/f7eedd6a-cccd-4211-a83b-4db8675694ef",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1182370791040757",
+   "hind": {
+    "praegu": "5 € esimesel tunnil, siis 10 €",
+    "allikas": "FB event, 30.12.2026"
+   },
+   "lisatud": "2026-12-30",
+   "nb": "Lisatud Silveri otsusega 30.12.2026 (1a, otsustuspunkt hell-nye-2026-12-31). Kaks allikat: kluub.ee Tartu + Helli FB event (kuupäev, koht, koosseis, hind kattuvad). Žanr FB eventi kirjeldusest: Mandarones eksperimentaalne 'compost rock', Son Come Home country-punk, Narkots underground räpp.",
+   "vu": "https://www.facebook.com/punknrollhell/"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "Kivi aastavahetus '27",
+   "b": [
+    "Heiti",
+    "Recursive kid",
+    "Apsik",
+    "Tom"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "techno",
+    "breaks",
+    "dnb",
+    "bass"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/a39c5626-2ed5-46a7-bec7-21c070ea7cc2",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1199778982585350",
+   "a": "uksed 20.00, kuni 05.00; techno, hard techno, tech house, dubstep, breakbeat, UKG, jungle, DnB; viimane aastavahetus nendes ruumides",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "FB event + kluub.ee, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-20",
+   "nb": "lisatud postkastijooksus 20.12.2026 kell 11 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar). Žanrid ürituse enda tekstist.",
+   "img": "https://klubi.skene.info/pildid/kiviaastavahetus27.webp",
+   "img_src": "fb:1199778982585350"
+  },
+  {
+   "sait": "rap",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "Legendaarne Aastavahetus @ Legendaarne Raadio",
+   "a": "uksed 17.00, DJ-d alates 22.00; aastavahetuse pidu Legendaarne Raadio baaris, plaadimängijatel TOPS ja BIG O",
+   "b": [
+    "TOPS",
+    "BIG O"
+   ],
+   "v": "Legendaarne Raadio",
+   "c": "Tallinn",
+   "g": [
+    "räpp"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/fe5a7111-33ed-424b-a3fb-9dfaf226e63b",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1683947233476774",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "kluub.ee + FB event, 24.12.2026"
+   },
+   "nb": "lisatud postkastijooksus 24.12.2026 kell 11 (samm 2c). Kaks allikat: kluub.ee (žanrisilt HIP-HOP) + FB event (N 31.12 17:00, korraldaja Legendaarne Raadio, Krulli 2b). Hip-hop DJ-pidu, Check One Two pretsedent.",
+   "lisatud": "2026-12-24",
+   "img": "https://rap.skene.info/pildid/legendaarneaastavahetuslegendaarneraadio.webp",
+   "img_src": "fb:1683947233476774",
+   "vu": "https://www.facebook.com/LegendaarneRaadio"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "NYE27: KUMA x TOLM",
+   "a": "23.59–08.00; kaks lava, house & techno; koosseis TBA",
+   "b": [
+    "alabama",
+    "Brett",
+    "Cask",
+    "Katjakova",
+    "Kulon",
+    "MYSTY",
+    "Neevits",
+    "Paul Lepasson",
+    "Tanel",
+    "UUU",
+    "Harbinmoths"
+   ],
+   "v": "Samelin",
+   "c": "Tartu",
+   "g": [
+    "house",
+    "techno"
+   ],
+   "sn": "TOLM FB events-tab",
+   "su": "https://www.facebook.com/tolm.trt/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1123768683826984/",
+   "pu": "https://fienta.com/et/nye27-kuma-x-tolm",
+   "nb": "lisatud sweepis 11.12.2026. FB event (KAUGE / TOLM) + Fienta. | 18.12.2026 sweep: täiskoosseis Fienta lehelt (11 artisti), koosseis_tba maha.",
+   "lisatud": "2026-12-11",
+   "img": "https://klubi.skene.info/pildid/nye27kumaxtolm.webp"
+  },
+  {
+   "sait": "klubi",
+   "d": "2026-12-31",
+   "t": "klubi",
+   "n": "PAAVLI NYE'27",
+   "b": [
+    "ANCA B2B ALT666",
+    "BUBBLECUM",
+    "ERROR ERROR",
+    "MIA B2B KERSTEN KÕRGE",
+    "SQUASH"
+   ],
+   "v": "Paavli Kultuurivabrik",
+   "c": "Tallinn",
+   "g": [],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tallinn/cdc72050-be17-43a2-a5af-fc1b19bcccc7",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1134110226091559",
+   "pu": "https://fienta.com/et/paavli-nye-27",
+   "a": "kell 23.00–06.00, 18+; DJ-d, terve öö karaoke MOD-is, ennustamine ja põletusrituaal",
+   "hind": {
+    "praegu": "7 € (Flash Sale), tudeng 5 €",
+    "allikas": "Fienta, kontrollitud 20.12.2026"
+   },
+   "lisatud": "2026-12-21",
+   "nb": "Silveri otsus 21.12.2026 (vastus '1a'): lisatud klubi-saidile. Kaks allikat: kluub.ee + Fienta (+ FB event). Ürituse lehed žanrit ei nimeta ('DJs, karaoke') -> žanrisildid jäetud tühjaks (REEGLID §1: ei arva). ERROR! ERROR! = Sveta Baari pidajad, BUBBLECUM = IDA Raadio sari.",
+   "img": "https://klubi.skene.info/pildid/paavlinye27.webp",
+   "img_src": "fb:1134110226091559",
+   "vu": "https://www.kultuurivabrik.ee/"
+  },
+  {
+   "sait": "www",
+   "d": "2026-12-31",
+   "t": "kontsert",
+   "n": "Ülase uusaasta: Halb Päev + Zahir + Meelu Keeme",
+   "a": "18.00 K6VN (tasuta vabalava/kirjandusõhtu), 21.00 Teeleteele (ornitoloogiateemaline film/kuuldemäng/kontsert), 22.00 Halb Päev, 23.00 Zahir, 01.00 Meelu Keeme, 02.00 karaoke",
+   "b": [
+    "Halb Päev",
+    "Zahir",
+    "Meelu Keeme",
+    "Teeleteele"
+   ],
+   "v": "Ülase12",
+   "c": "Tallinn",
+   "g": [
+    "rock",
+    "alt"
+   ],
+   "sn": "Rada7 FB events-tab",
+   "su": "https://www.facebook.com/anemon12tln/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2085839212135032/",
+   "hind": {
+    "praegu": "5 / 7 €",
+    "mark": "K6VN tasuta, edasi annetus ('ohver') 5/7 €",
+    "allikas": "FB event, kontrollitud 18.12.2026"
+   },
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (teine ring, sisemine brauser). Kaks allikat: FB event (Anemon12) + kluub.ee Tallinn.",
+   "img": "https://www.skene.info/pildid/ulaseuusaastahalbpaevzahirmeelukeeme.webp",
+   "img_src": "fb:2085839212135032",
+   "vu": "https://www.facebook.com/anemon12tln"
   }
  ]
 }

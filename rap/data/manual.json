@@ -426,6 +426,64 @@
    "allikas": "GateMe, 28.12.2026"
   },
   "lisatud": "2026-12-29",
-  "nb": "lisatud 29.12.2026 Silveri otsusega 1a (otsus frat-nye-d3-2026-12-31). kluub.ee + FB event + GateMe; žanri üritus ei nimeta, rap-saidile triibupasta (Eesti räppar) põhjal."
+  "nb": "lisatud 29.12.2026 Silveri otsusega 1a (otsus frat-nye-d3-2026-12-31). kluub.ee + FB event + GateMe; žanri üritus ei nimeta, rap-saidile triibupasta (Eesti räppar) põhjal.",
+  "img": "pildid/fratnyed3.webp"
+ },
+ {
+  "d": "2027-06-11",
+  "t": "kontsert",
+  "n": "NELI PEATUST: nublu x SADU — Haapsalu",
+  "a": "uksed 19.00; soojendus 20.00, nublu & Tief City 44 21.00, SADU 22.30",
+  "b": [
+   "nublu",
+   "SADU",
+   "Tief City 44"
+  ],
+  "v": "Haapsalu piiskopilinnuse varemed",
+  "c": "mujal",
+  "linn": "Haapsalu",
+  "g": [
+   "hiphop",
+   "räpp"
+  ],
+  "sn": "nublu FB events-tab",
+  "su": "https://www.facebook.com/nublufy/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1172033908855444/",
+  "pu": "https://www.nelipeatust.ee/",
+  "hind": {
+   "praegu": "tavapilet alates 29 €",
+   "allikas": "nelipeatust.ee, 01.01.2027"
+  },
+  "lisatud": "2027-01-01",
+  "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kaks allikat: FB event (SADU + nublu) + nelipeatust.ee. Tuuril neli peatust, kaks ülejäänut (30.07 ja 06.08) avalikustatakse 2027 alguses — lisa siis eraldi kirjetena. Eesti räppari peaesinetud tuur (REEGLID §1 5MIINUST-pretsedent).",
+  "img": "pildid/nelipeatustnubluxsaduhaapsalu.webp",
+  "img_src": "fb:1172033908855444"
+ },
+ {
+  "d": "2027-07-24",
+  "t": "kontsert",
+  "n": "NELI PEATUST: nublu x SADU — Tartu",
+  "a": "uksed 19.00; soojendus 20.00, nublu & Tief City 44 21.00, SADU 22.30",
+  "b": [
+   "nublu",
+   "SADU",
+   "Tief City 44"
+  ],
+  "v": "Tartu lauluväljak",
+  "c": "Tartu",
+  "g": [
+   "hiphop",
+   "räpp"
+  ],
+  "sn": "nublu FB events-tab",
+  "su": "https://www.facebook.com/nublufy/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1361532909369776/",
+  "pu": "https://www.nelipeatust.ee/",
+  "lisatud": "2027-01-01",
+  "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kaks allikat: FB event + nelipeatust.ee (Tartu 24.07.2027 Tartu lauluväljak). Ajakava eeldatud sama mis Haapsalus (FB eventi 'sõiduplaan'); hind Tartu kohta lehel kontrollimata.",
+  "img": "pildid/nelipeatustnubluxsadutartu.webp",
+  "img_src": "fb:1361532909369776"
  }
 ]

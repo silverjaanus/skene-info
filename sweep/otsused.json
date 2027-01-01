@@ -1,1 +1,67 @@
-[]
+[
+ {
+  "oid": "2027-01-05-ulase12-nhpo",
+  "kysimus": "N.H.P.O. + Konnahaldjas + Thousand Hands + Dehumanizer — T 05.01.2027 kl 19.00, Ülase 12 (Tallinn), 7 € / õpilased-vanurid 5 €. Ürituse leht žanrit ei nimeta (ainult 'muusika on pigem kuri ja vali'). Kas lisame www-le?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa www-le sildiga punk (Thousand Hands on saidil varem punk/sludge)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (žanr ürituse lehel puudub)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2027-01-04",
+  "lingid": [
+   "https://www.facebook.com/events/3428866363966300/",
+   "https://www.facebook.com/anemon12tln/events"
+  ],
+  "kontekst": "Sweep 01.01.2027: Anemon12 (Ülase 12) FB events-tab + FB event = kaks allikat (TESA 18.09 pretsedent). Žanr puudub: tekst 'kuulata erinevaid muusikat tegevaid bände kodumaalt ja soomest ... muusika on pigem kuri ja vali'. Thousand Hands oli saidil 2026 kirjetes sildiga punk/sludge (SFP 23.07, Kevin ja Kõrp 10.08, TESA 29.09, Last Penance 22.10), teised bändid saidil tundmatud. REEGLID §1: žanrit ei tuletata, küsime.",
+  "lisatud": "2027-01-01"
+ },
+ {
+  "oid": "2027-01-22-genklubi-ss-robot-pedigree",
+  "kysimus": "Tantsuõhtu: SS Robot ja Pedigree — R 22.01.2027 kl 20.00, Genialistide Klubi (Tartu), pilet 15 € (Fienta). Ürituse leht žanrit ei nimeta. Kas lisame www-le?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa www-le sildiga rock (Pedigree on saidil Electric Storm Springfestil)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja (žanr ürituse lehel puudub)"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2027-01-06",
+  "lingid": [
+   "https://www.facebook.com/events/1742000500631094/",
+   "https://fienta.com/et/ss-robot-pedigree-at-genialistide-klubi"
+  ],
+  "kontekst": "Sweep 01.01.2027: Genialistide Klubi FB events-tab + FB event + Fienta piletileht. Üritus ütleb ainult 'Tantsuõhtu Genialistide klubis: esinevad ansamblid SS Robot ja Pedigree'. Pedigree on www-s Electric Storm Springfest 2027 koosseisus (sildid punk/death/dub/experimental). SS Robot saidil tundmatu. REEGLID §1: žanrit ei tuletata, küsime.",
+  "lisatud": "2027-01-01"
+ },
+ {
+  "oid": "2026-12-28-wolfsangel-voice-of-war",
+  "kysimus": "Wolfsangel — «The Voice of War» (reliis, Bandcamp, ilmunud 28.12.2026), black metal, Kuressaare. Sama artisti varasemad albumid kannavad nimesid «Solstice» ja «Opfer für Wotan». Kas lisame www reliisiks?",
+  "valikud": [
+   {
+    "id": "a",
+    "tekst": "lisa www reliisiks (black, pagan)"
+   },
+   {
+    "id": "b",
+    "tekst": "jäta välja"
+   }
+  ],
+  "vaikeotsus": "b",
+  "tahtaeg": "2027-01-06",
+  "lingid": [
+   "https://wolfsangel25.bandcamp.com/album/the-voice-of-war"
+  ],
+  "kontekst": "Leitud Bandcamp discover (Eesti, metal + black-metal) 01.01.2027. Bandcamp sildid: atmospheric/melodic/raw/pagan black metal, Kuressaare. Žanr sobib www-le, aga nimi 'Wolfsangel' on ka äärmusparempoolsete kasutatud sümbol ja varasem album on «Opfer für Wotan» — ideoloogiat ei kontrollinud, seepärast ei lisanud ise. Teist allikat (Metal Archives, label) ei otsinud.",
+  "lisatud": "2027-01-01"
+ }
+]

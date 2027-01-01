@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "entries": [
   {
    "d": "2026-10-18",
@@ -253,36 +253,44 @@
    "img": "pildid/enditianinimlikrumalus.webp"
   },
   {
-   "d": "2026-12-31",
-   "t": "kontsert",
-   "n": "Ülase uusaasta: Halb Päev + Zahir + Meelu Keeme",
-   "a": "18.00 K6VN (tasuta vabalava/kirjandusõhtu), 21.00 Teeleteele (ornitoloogiateemaline film/kuuldemäng/kontsert), 22.00 Halb Päev, 23.00 Zahir, 01.00 Meelu Keeme, 02.00 karaoke",
+   "d": "2026-12-26",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Kevin — «Ma proovisin tähistada jõule, aga jõuluvana ei anna oma päkapikkudele jõulupuhkust»",
    "b": [
-    "Halb Päev",
-    "Zahir",
-    "Meelu Keeme",
-    "Teeleteele"
+    "Kevin"
    ],
-   "v": "Ülase12",
-   "c": "Tallinn",
    "g": [
-    "rock",
-    "alt"
+    "punk",
+    "folk"
    ],
-   "sn": "Rada7 FB events-tab",
-   "su": "https://www.facebook.com/anemon12tln/events",
-   "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/2085839212135032/",
-   "hind": {
-    "praegu": "5 / 7 €",
-    "mark": "K6VN tasuta, edasi annetus ('ohver') 5/7 €",
-    "allikas": "FB event, kontrollitud 18.12.2026"
-   },
-   "lisatud": "2026-12-18",
-   "nb": "lisatud sweepis 18.12.2026 (teine ring, sisemine brauser). Kaks allikat: FB event (Anemon12) + kluub.ee Tallinn.",
-   "img": "pildid/ulaseuusaastahalbpaevzahirmeelukeeme.webp",
-   "img_src": "fb:2085839212135032",
-   "vu": "https://www.facebook.com/anemon12tln"
+   "sn": "Bandcamp discover (Eesti, punk)",
+   "su": "https://bandcamp.com/discover/estonia?tags=punk&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://kevinifolkpunk.bandcamp.com/album/ma-proovisin-t-histada-j-ule-aga-j-uluvana-ei-anna-oma-p-kapikkudele-j-ulupuhkust",
+   "lisatud": "2027-01-01",
+   "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Artisti Bandcamp (released December 26, 2026; sildid folk punk, Tallinn) + Bandcamp discover. Sama artist kui «Klassisõda ja töölissaabas» (arhiiv 22.09.2026).",
+   "img": "pildid/kevinmaproovisintahistadajouleagajouluvanaeiannaomapakapikkudelejoulupuhkust.webp"
+  },
+  {
+   "d": "2026-12-29",
+   "t": "reliis",
+   "rel": 1,
+   "n": "Kiil — «hallid/pilved/andsid/mulle/päikese/piste»",
+   "b": [
+    "Kiil"
+   ],
+   "g": [
+    "punk",
+    "indie"
+   ],
+   "sn": "Bandcamp discover (Eesti, punk)",
+   "su": "https://bandcamp.com/discover/estonia?tags=punk&s=new",
+   "on_": "Bandcamp",
+   "ou": "https://benziinx.bandcamp.com/album/hallid-pilved-andsid-mulle-p-ikese-piste",
+   "lisatud": "2027-01-01",
+   "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Artisti Bandcamp (released December 29, 2026; sildid punk, emo punk, garage punk, indie rock, Estonia) + Bandcamp discover.",
+   "img": "pildid/kiilhallidpilvedandsidmullepaikesepiste.webp"
   },
   {
    "d": "2026-12-31",
@@ -306,32 +314,61 @@
    "img": "pildid/andreiscottandthechinagirlsbackin.webp"
   },
   {
-   "d": "2026-12-31",
+   "d": "2027-01-02",
    "t": "kontsert",
-   "n": "Hell NYE 27",
-   "a": "uksed 20.00; pärast südaööd vabalava, DJ ja karaoke; 4. artist teatatakse 31.12",
+   "n": "VALUS: Huiabella Fantastica + I Am Bob",
+   "a": "19.00–23.45; lisaks 'keegi veel' (vabalava)",
    "b": [
-    "Mandarones",
-    "Son Come Home",
-    "Narkots"
+    "Huiabella Fantastica",
+    "I Am Bob"
    ],
-   "v": "Hell",
-   "c": "Tartu",
+   "v": "MOD (Paavli 9)",
+   "c": "Tallinn",
    "g": [
     "punk",
-    "rock"
+    "alt"
    ],
-   "sn": "kluub.ee",
-   "su": "https://www.kluub.ee/et/events/tartu/f7eedd6a-cccd-4211-a83b-4db8675694ef",
+   "sn": "Damn.Loud Agency FB events-tab",
+   "su": "https://www.facebook.com/we.are.too.damn.loud/events",
    "on_": "Facebook event",
-   "ou": "https://www.facebook.com/events/1182370791040757",
+   "ou": "https://www.facebook.com/events/1736942984655269/",
    "hind": {
-    "praegu": "5 € esimesel tunnil, siis 10 €",
-    "allikas": "FB event, 30.12.2026"
+    "praegu": "annetuspõhine sissepääs",
+    "allikas": "FB event, 01.01.2027"
    },
-   "lisatud": "2026-12-30",
-   "nb": "Lisatud Silveri otsusega 30.12.2026 (1a, otsustuspunkt hell-nye-2026-12-31). Kaks allikat: kluub.ee Tartu + Helli FB event (kuupäev, koht, koosseis, hind kattuvad). Žanr FB eventi kirjeldusest: Mandarones eksperimentaalne 'compost rock', Son Come Home country-punk, Narkots underground räpp.",
-   "vu": "https://www.facebook.com/punknrollhell/"
+   "lisatud": "2027-01-01",
+   "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kaks allikat: FB event (Damn.Loud + I Am Bob; ka MOD.tln events-tabis) + Damn.Loud IG plakat 30.12.2026 (märgib @mod.tln, @iambob.band, @huiabella_fantastica). Žanr FB eventist: Huiabella Fantastica = straight edge punkansambel; I Am Bob = müra-trio (bandcamp).",
+   "img": "pildid/valushuiabellafantasticaiambob.webp",
+   "img_src": "fb:1736942984655269"
+  },
+  {
+   "d": "2027-01-08",
+   "t": "kontsert",
+   "n": "Eetridraakonid @ Viljandi",
+   "a": "20.00–23.45",
+   "b": [
+    "Eetridraakonid"
+   ],
+   "v": "Konservatoorium",
+   "c": "mujal",
+   "linn": "Viljandi",
+   "g": [
+    "punk"
+   ],
+   "sn": "Konservatooriumi FB events-tab",
+   "su": "https://www.facebook.com/konservatoorium/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/1693828809102105/",
+   "hind": {
+    "praegu": "tasuta / vabatahtlik annetus",
+    "mark": "'enne kuula, pärast maksa'",
+    "allikas": "FB event, 01.01.2027"
+   },
+   "lisatud": "2027-01-01",
+   "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kaks allikat: FB event (Eetridraakonid + Konservatoorium + Martti Muda) + Konservatooriumi events-tab (TESA 18.09 pretsedent: event + venue events-tab). Žanr FB eventist: 'psühhedeelne punk Põlvast'.",
+   "img": "pildid/eetridraakonidviljandi.webp",
+   "img_src": "fb:1693828809102105",
+   "vu": "https://www.facebook.com/konservatoorium"
   },
   {
    "d": "2027-01-09",
@@ -427,6 +464,39 @@
   {
    "d": "2027-01-15",
    "t": "kontsert",
+   "n": "KOOSOLENG 4",
+   "a": "uksed 18.00",
+   "b": [
+    "Tüse Asi",
+    "Korts ja Kaos",
+    "Aknool",
+    "Hieroglüüf",
+    "Fucktor",
+    "Udukuplid"
+   ],
+   "v": "Rockclub Tapper",
+   "c": "Tallinn",
+   "g": [
+    "punk"
+   ],
+   "sn": "Rockclub Tapper FB events-tab",
+   "su": "https://www.facebook.com/rockclubtapper/events",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/714580271733068/",
+   "hind": {
+    "praegu": "15 €",
+    "mark": "sissepääs sularahas",
+    "allikas": "FB event, 01.01.2027"
+   },
+   "lisatud": "2027-01-01",
+   "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kaks allikat: FB event (korraldaja eraisik Janek Meerents) + Rockclub Tapper FB events-tab (TESA 18.09 ja Aluk Todolo 13.09 pretsedent). Täiskoosseis ja žanr (punk, punk/folk/rock) FB eventi kirjeldusest.",
+   "img": "pildid/koosoleng4.webp",
+   "img_src": "fb:714580271733068",
+   "vu": "https://www.tapper.ee/"
+  },
+  {
+   "d": "2027-01-15",
+   "t": "kontsert",
    "n": "Rock Friday: NIGHT FLIES (EE) + STRANDED JENNY (LV)",
    "b": [],
    "v": "The Krypt",
@@ -470,6 +540,8 @@
    },
    "lisatud": "2026-12-26",
    "nb": "Ainult FB event (Konservatoorium + Kaleo Ghidora; Rada7 jagab sama eventi) — lisatud Silveri otsusega 26.12.2026 (2a, kahe allika reegli erand).",
+   "img": "pildid/sakalapunk2027.webp",
+   "img_src": "fb:2422406841837110",
    "vu": "https://www.facebook.com/konservatoorium"
   },
   {
@@ -627,6 +699,8 @@
    "lisatud": "2026-12-25",
    "nb": "lisatud sweepis 25.12.2026. Kaks allikat: Fienta piletileht + FB event (leitud google.ee kaudu; ka minesinna.ee).",
    "linn": "Pärnu",
+   "img": "pildid/postipunk27jmkekojameesandthegang.webp",
+   "img_src": "fb:1809499660108828",
    "vu": "https://postipoiss.ee/"
   },
   {
@@ -778,7 +852,9 @@
     "Thromos (DE)",
     "Hasswald",
     "Kerzenlicht (FIN)",
-    "Flail (FI)"
+    "Flail (FI)",
+    "Funeral Vulva (PL)",
+    "Hail Conjurer (FIN)"
    ],
    "v": "Rockclub Tapper",
    "c": "Tallinn",
@@ -787,7 +863,7 @@
    ],
    "sn": "howlsofwinter.eu",
    "su": "https://howlsofwinter.eu/",
-   "nb": "Piletid: eelmüük septembris 2026, hinnad TBA; kava veel avaldamata | 07.08.2026 sweep: howlsofwinter.eu endiselt ainult \"Tickets: TBA (pre-sale starts in the September, prices TBA)\" — koosseisu ega piletiinfot pole. | 24.08.2026: `tba` VOETUD MAHA — vali tahendab koodis 'kuupaev pole kinnitatud' (index.html fmt), mitte 'koosseis avaldamata'. Kuupaev on allikaga kinnitatud; koosseis on endiselt avaldamata (b tuhi = ulevaatuskoht, HANDOVER §1). | 24.08.2026: kuupaev PARANDATUD 04.–06.02 -> 04.–07.02.2027 ja koht kinnitatud (Rockclub Tapper) — VANARAUD FB event 820457767723378 (Thu 4 Feb – Sun 7 Feb 2027) + AllEvents Tallinn; howlsofwinter.eu ise ei kanna kuupaeva, ainult 'Tickets: TBA'. | ⚠ 09.09.2026 PARANDUS (Silveri leid): `v` oli endiselt \"TBA\", KUIGI selle kirje enda 24.08 nb utleb \"koht kinnitatud (Rockclub Tapper)\" - 24.08 sweep kirjutas jarelduse markmesse, aga EI kandnud seda vaartuse valja. Nuud v = Rockclub Tapper (FB event 820457767723378 naitab kohaks Rockclub Tapper, Vaari 4, Tallinn). SAMAS jooksus lisatud KOOSSEIS: FB eventis on viis nime (Vortex of End (FR), Curse Upon a Prayer (FI), Faceless Entity (NL), Häxenzijrkell (DE), Folteraar (NL)) + \"...more to be unveiled\" -> koosseis_tba JÄÄB. Piletid endiselt TBA (howlsofwinter.eu: \"pre-sale starts in the September, prices TBA\"). ÕPPETUND: 09.09 sweepi samm 2b nagi seda kirjet poolikute nimekirjas, aga EI AVANUD selle `ou`-d - juhend nouab su JA ou avamist, mina vaatasin ainult `su` (howlsofwinter.eu), mis on tuhi leht. | ⚠ 09.09.2026 TEINE PARANDUS samas kirjes: d2 oli 07.02, sest 24.08 sweep luges selle FB eventi LOPUAJAST (Feb 4 6 PM - Feb 7 1 AM). See on tapselt sama loks nagu Hard Rock Laagril: FB lopuaeg on viimase oo lopp, mitte kavapaev. FB eventi enda tekst utleb \"Three days of pure black metal underground\" ja algus on 04.02 -> kavapaevad on 04., 05. ja 06.02.2027. d2 parandatud 07.02 -> 06.02 (= algne 04.-06.02, mille 24.08 sweep ekslikult \"parandas\"). REEGEL: mitmepaevase urituse kestus votta korraldaja TEKSTIST, mitte FB timestamp'ist. | 02.10.2026 sweep: howlsofwinter.eu koosseisu lisandus NEGATIVE PLANE (US); FB event (Black Revalia) 04.–07.02.2027. | 30.10.2026 sweep: rikastatud (b). | 20.11.2026 sweep: +Thromos (DE) howlsofwinter.eu koosseisust (10 nime, „more to be unveiled“). | 04.12.2026 sweep: lisatud b+Flail (FI) | 25.12.2026 sweep: howlsofwinter.eu koosseisus lisaks Necrobode (PT) -> lisatud.",
+   "nb": "Piletid: eelmüük septembris 2026, hinnad TBA; kava veel avaldamata | 07.08.2026 sweep: howlsofwinter.eu endiselt ainult \"Tickets: TBA (pre-sale starts in the September, prices TBA)\" — koosseisu ega piletiinfot pole. | 24.08.2026: `tba` VOETUD MAHA — vali tahendab koodis 'kuupaev pole kinnitatud' (index.html fmt), mitte 'koosseis avaldamata'. Kuupaev on allikaga kinnitatud; koosseis on endiselt avaldamata (b tuhi = ulevaatuskoht, HANDOVER §1). | 24.08.2026: kuupaev PARANDATUD 04.–06.02 -> 04.–07.02.2027 ja koht kinnitatud (Rockclub Tapper) — VANARAUD FB event 820457767723378 (Thu 4 Feb – Sun 7 Feb 2027) + AllEvents Tallinn; howlsofwinter.eu ise ei kanna kuupaeva, ainult 'Tickets: TBA'. | ⚠ 09.09.2026 PARANDUS (Silveri leid): `v` oli endiselt \"TBA\", KUIGI selle kirje enda 24.08 nb utleb \"koht kinnitatud (Rockclub Tapper)\" - 24.08 sweep kirjutas jarelduse markmesse, aga EI kandnud seda vaartuse valja. Nuud v = Rockclub Tapper (FB event 820457767723378 naitab kohaks Rockclub Tapper, Vaari 4, Tallinn). SAMAS jooksus lisatud KOOSSEIS: FB eventis on viis nime (Vortex of End (FR), Curse Upon a Prayer (FI), Faceless Entity (NL), Häxenzijrkell (DE), Folteraar (NL)) + \"...more to be unveiled\" -> koosseis_tba JÄÄB. Piletid endiselt TBA (howlsofwinter.eu: \"pre-sale starts in the September, prices TBA\"). ÕPPETUND: 09.09 sweepi samm 2b nagi seda kirjet poolikute nimekirjas, aga EI AVANUD selle `ou`-d - juhend nouab su JA ou avamist, mina vaatasin ainult `su` (howlsofwinter.eu), mis on tuhi leht. | ⚠ 09.09.2026 TEINE PARANDUS samas kirjes: d2 oli 07.02, sest 24.08 sweep luges selle FB eventi LOPUAJAST (Feb 4 6 PM - Feb 7 1 AM). See on tapselt sama loks nagu Hard Rock Laagril: FB lopuaeg on viimase oo lopp, mitte kavapaev. FB eventi enda tekst utleb \"Three days of pure black metal underground\" ja algus on 04.02 -> kavapaevad on 04., 05. ja 06.02.2027. d2 parandatud 07.02 -> 06.02 (= algne 04.-06.02, mille 24.08 sweep ekslikult \"parandas\"). REEGEL: mitmepaevase urituse kestus votta korraldaja TEKSTIST, mitte FB timestamp'ist. | 02.10.2026 sweep: howlsofwinter.eu koosseisu lisandus NEGATIVE PLANE (US); FB event (Black Revalia) 04.–07.02.2027. | 30.10.2026 sweep: rikastatud (b). | 20.11.2026 sweep: +Thromos (DE) howlsofwinter.eu koosseisust (10 nime, „more to be unveiled“). | 04.12.2026 sweep: lisatud b+Flail (FI) | 25.12.2026 sweep: howlsofwinter.eu koosseisus lisaks Necrobode (PT) -> lisatud. | 01.01.2027 sweep: howlsofwinter.eu loetleb 14 bändi + \"…more to be unveiled\"; lisatud Funeral Vulva (PL), Hail Conjurer (FIN).",
    "ou": "https://www.facebook.com/events/820457767723378",
    "on_": "Facebook event",
    "koosseis_tba": 1,

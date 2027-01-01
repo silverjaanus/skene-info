@@ -237,7 +237,8 @@
   "ou": "https://www.facebook.com/events/1607124810756619/",
   "pu": "https://shop.tmw.ee/product-category/station-narva",
   "nb": "lisatud sweepis 06.11.2026; 2026. aasta väljaanne oli klubis",
-  "lisatud": "2026-11-06"
+  "lisatud": "2026-11-06",
+  "img": "pildid/stationnarva2027.webp"
  },
  {
   "d": "2027-03-12",
@@ -1817,6 +1818,115 @@
    "allikas": "FB event + kluub.ee, kontrollitud 31.12.2026"
   },
   "lisatud": "2026-12-31",
-  "nb": "lisatud postkastijooksus 31.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanr 'hard techno' ürituse enda tekstist."
+  "nb": "lisatud postkastijooksus 31.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanr 'hard techno' ürituse enda tekstist.",
+  "img": "pildid/djm2ddixkivibaar.webp",
+  "img_src": "fb:3076566902735832"
+ },
+ {
+  "d": "2027-01-08",
+  "t": "klubi",
+  "n": "Rulers Of The Deep — Best of House 2026 @ Fonoteek",
+  "a": "uksed 19.00, DJ-d 23.00–04.00; 20+",
+  "b": [
+   "Meri",
+   "P. Julm"
+  ],
+  "v": "Fonoteek",
+  "c": "Tallinn",
+  "g": [
+   "house"
+  ],
+  "sn": "RA snapshot",
+  "su": "https://ra.co/events/2619462",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1529327169260709/",
+  "pu": "https://gateme.com/fonoteek/104751-rulers-of-the-deep-0801-fonoteek",
+  "hind": {
+   "praegu": "5 € / 7 € (FB Going) · tavapilet 10 €",
+   "allikas": "FB event, 01.01.2027"
+  },
+  "lisatud": "2027-01-01",
+  "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kolm allikat: RA 2619462 (Deep House) + FB event (Fonoteek + Rulers of The Deep) + GateMe.",
+  "img": "pildid/rulersofthedeepbestofhouse2026fonoteek.webp"
+ },
+ {
+  "d": "2027-01-08",
+  "t": "klubi",
+  "n": "PRESSURE // ROUND 2 @ Kivi",
+  "a": "uksed 20.00, DJ-d 22.00–04.00",
+  "b": [
+   "Studios",
+   "SSS"
+  ],
+  "v": "Kivi baar",
+  "c": "Tartu",
+  "g": [
+   "dnb",
+   "jungle",
+   "bass"
+  ],
+  "sn": "Kivi baar FB events-tab",
+  "su": "https://www.facebook.com/kivibaar/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/1222257970130431/",
+  "hind": {
+   "praegu": "tasuta",
+   "allikas": "FB event, 01.01.2027"
+  },
+  "lisatud": "2027-01-01",
+  "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kaks allikat: FB event + Kivi baari events-tab. Žanr FB eventist: 'Dnb, jungle ja veidi bassline'i'.",
+  "img": "pildid/pressureround2kivi.webp",
+  "img_src": "fb:1222257970130431"
+ },
+ {
+  "d": "2027-01-15",
+  "t": "klubi",
+  "n": "Machine Nation x White Noise pres. OVERDRIVE Pärnu",
+  "a": "23.00–04.00; 18+",
+  "b": [
+   "Merimell",
+   "Kirsmøde",
+   "Karnage",
+   "Wasserfeld",
+   "K3nt"
+  ],
+  "v": "Kultuuriklubi Tempel",
+  "c": "mujal",
+  "linn": "Pärnu",
+  "g": [
+   "techno",
+   "dnb"
+  ],
+  "sn": "Fienta",
+  "su": "https://fienta.com/et/overdriveparnu",
+  "pu": "https://fienta.com/et/overdriveparnu",
+  "lisatud": "2027-01-01",
+  "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Piletimüüja leht (REEGLID §3 erand 09.10.2026): Fienta annab kuupäeva, koha, täiskoosseisu ja žanri ('Techno, DnB ja Raw Rave'). 25.12 sweep jättis selle 'ainult Fienta' põhjusel välja — erand lubab. Hind Fienta lehe tekstist välja ei tulnud."
+ },
+ {
+  "d": "2027-01-16",
+  "t": "klubi",
+  "n": "VOLUME NONE // Rebel Cause @ Kivi",
+  "a": "uksed 20.00, DJ 23.00–05.00",
+  "b": [
+   "Volume None"
+  ],
+  "v": "Kivi baar",
+  "c": "Tartu",
+  "g": [
+   "dnb"
+  ],
+  "sn": "Kivi baar FB events-tab",
+  "su": "https://www.facebook.com/kivibaar/events",
+  "on_": "Facebook event",
+  "ou": "https://www.facebook.com/events/41018875367760180/",
+  "hind": {
+   "praegu": "tasuta",
+   "allikas": "FB event, 01.01.2027"
+  },
+  "lisatud": "2027-01-01",
+  "nb": "lisatud sweepis 01.01.2027 (sisemine brauser, FB sisse logitud). Kaks allikat: FB event + Kivi baari events-tab. Žanr FB eventist: drum and bass (Volume None = 1/4 kollektiivist Rebel Cause).",
+  "img": "pildid/volumenonerebelcausekivi.webp",
+  "img_src": "fb:41018875367760180"
  }
 ]

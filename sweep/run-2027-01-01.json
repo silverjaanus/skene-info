@@ -1,0 +1,41 @@
+{
+ "kuupaev": "2027-01-01",
+ "allikaid": 284,
+ "avatud": 277,
+ "skipitud": [
+  {
+   "url": "(url puudub) Nailboard Rock Shop",
+   "pohjus": "URL puudub sources.json-is"
+  },
+  {
+   "url": "https://open.spotify.com/artist/1HdUHMOL9c4UEdLJXcqzBX",
+   "pohjus": "Spotify leht, reliisid kaetud Bandcampi/bandi lehtedega"
+  },
+  {
+   "url": "https://open.spotify.com/album/0f1frSX9J6YyMZLkMDtLxs",
+   "pohjus": "Spotify leht"
+  },
+  {
+   "url": "https://www.piletitasku.ee/et/location/1726",
+   "pohjus": "sisemine brauser nouab saidi kinnitust (attestation)"
+  },
+  {
+   "url": "https://www.piletitasku.ee/et",
+   "pohjus": "sisemine brauser nouab saidi kinnitust (attestation)"
+  },
+  {
+   "url": "https://tuleb.ee",
+   "pohjus": "TLS sertifikaadi viga ERR_CERT_COMMON_NAME_INVALID"
+  },
+  {
+   "url": "https://www.facebook.com/events/tartu-laululava/tartu-rock-fest-2026/1398638792005915/",
+   "pohjus": "moodunud 2026 event; TRF 2027 kirje olemas (onlinepilet.ee kinnitas 6.-7.08.2027)"
+  }
+ ],
+ "uusi": {
+  "www": 5,
+  "rap": 2,
+  "klubi": 4
+ },
+ "markus": "Automaatjooks sisemises brauseris (FB sisse logitud, ~115 FB events-tabi JS-kogujaga). RA 44 lehte ra_snapshot.json 31.12 kaudu. Avatud, aga sisuta/muutunud: psyhhoteek FB leht tuhi, White Noise/Prime Moments/Cabaret Volta 0 yritust, rockiklubi -> test.rockiklubi.ee, Wunderbaar sulges 2026 lopus (tulevasi kirjeid polnud), raskemuusika.ee/uritused suunab esilehele, tourmotor.net tuhi. Rikastus: Howls of Winter +Funeral Vulva +Hail Conjurer. 3 otsustuspunkti (otsused.json)."
+}
