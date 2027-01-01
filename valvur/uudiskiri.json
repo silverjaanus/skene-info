@@ -1,20 +1,12 @@
 {
  "kuupaev": "2027-01-01",
- "aeg": "2027-01-01T11:50+02:00",
- "seis": "saadetud",
- "ambrid": [
-  "send:metal+klubi:et 5 tellijat 12 kirjet",
-  "send:metal+rap+klubi:et 4 tellijat 13 kirjet",
-  "send:metal+rap:et 3 tellijat 8 kirjet",
-  "send:metal:et 39 tellijat 7 kirjet",
-  "send:rap+klubi:et 1 tellijat 6 kirjet"
- ],
+ "aeg": "2027-01-01T14:53+02:00",
+ "seis": "juba_saadetud",
  "kampaaniad": [
-  "208453491634472663",
-  "208453529393694387",
-  "208453566217586044",
-  "208453731654567863",
-  "208453765923079951"
- ],
- "tellijaid": 52
+  "skene.info nädalakiri — 1.–10. jaanuar 2027 (sent, 208453731654567863)",
+  "skene.info nädalakiri — 1.–10. jaanuar 2027 (sent, 208453765923079951)",
+  "skene.info nädalakiri — 1.–10. jaanuar 2027 (sent, 208453529393694387)",
+  "skene.info nädalakiri — 1.–10. jaanuar 2027 (sent, 208453566217586044)",
+  "skene.info nädalakiri — 1.–10. jaanuar 2027 (sent, 208453491634472663)"
+ ]
 }
