@@ -1,0 +1,72 @@
+{
+ "year": 2027,
+ "entries": [
+  {
+   "d": "2027-01-01",
+   "t": "klubi",
+   "n": "First Contact 2027: Compress Rave x HALL",
+   "a": "Compress Rave ja Planet Groove: Main Stage ainult techno (23.00–07.00), Mesila house/progressive (23.00–13.00)",
+   "b": [
+    "Lene Ma Rue (DE)",
+    "Sugar Rody",
+    "Meelis Vili",
+    "L21 (GE)",
+    "SassBass",
+    "BertanxCan (TR)",
+    "Laiva Maikule (LV)",
+    "Wataru Yoshimoto (JP)",
+    "Miles Wild",
+    "Acid Grooves (GE)",
+    "Lisette",
+    "DJ Zaks",
+    "An3"
+   ],
+   "v": "HALL",
+   "c": "Tallinn",
+   "g": [
+    "techno",
+    "house"
+   ],
+   "sn": "RA snapshot + HALL FB events-tab",
+   "su": "https://ra.co/events/2609165",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/2355493245290739/",
+   "pu": "https://gateme.com/event/104708/",
+   "hind": {
+    "praegu": "15€ / 20€ / 25€",
+    "mark": "First Drop 15€, Second Drop 20€ (enne 2026 lõppu), Final Call 25€; Super Pass 80€ (kõik 2027 Compress Rave ja Planet Groove üritused)",
+    "allikas": "GateMe, kontrollitud 18.12.2026"
+   },
+   "lisatud": "2026-12-18",
+   "nb": "lisatud sweepis 18.12.2026 (sisemine brauser, Chrome-laiendus oli ühendamata). Kolm allikat: RA 2609165 + FB event (HALL + Compress) + GateMe; täiskoosseis FB event kirjeldusest.",
+   "img": "pildid/firstcontact2027compressravexhall.webp",
+   "vu": "https://www.facebook.com/halltallinn"
+  },
+  {
+   "d": "2027-01-01",
+   "t": "klubi",
+   "n": "DJ M2DDiX @ Kivi baar",
+   "b": [
+    "DJ M2DDiX"
+   ],
+   "v": "Kivi baar",
+   "c": "Tartu",
+   "g": [
+    "techno"
+   ],
+   "sn": "kluub.ee",
+   "su": "https://www.kluub.ee/et/events/tartu/7aef5991-42af-4f67-824b-2e11295a37cc",
+   "on_": "Facebook event",
+   "ou": "https://www.facebook.com/events/3076566902735832",
+   "a": "22.00–05.00; hard techno",
+   "hind": {
+    "praegu": "tasuta",
+    "allikas": "FB event + kluub.ee, kontrollitud 31.12.2026"
+   },
+   "lisatud": "2026-12-31",
+   "nb": "lisatud postkastijooksus 31.12.2026 kell 17 (samm 2c, kluub.ee Tartu). Kaks allikat: kluub.ee + FB event (korraldaja Kivi baar, Rüütli 13). Žanr 'hard techno' ürituse enda tekstist.",
+   "img": "pildid/djm2ddixkivibaar.webp",
+   "img_src": "fb:3076566902735832"
+  }
+ ]
+}

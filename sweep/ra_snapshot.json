@@ -1,46 +1,13 @@
 {
- "tommatud": "2027-01-01",
+ "tommatud": "2027-01-02",
  "aken": {
-  "algus": "2027-01-01",
-  "lopp": "2027-03-02"
+  "algus": "2027-01-02",
+  "lopp": "2027-03-03"
  },
  "allikas": "ra.co/graphql, area 184 (All Estonia)",
  "nb": "Toorandmed sweep-agendile: EI lahe automaatselt saidile. Skoop (peavoolu kommertsklubid VALJA), kahe allika reegel ja rikastamine jaavad kureerimise osaks.",
- "kirjeid": 10,
+ "kirjeid": 8,
  "kirjed": [
-  {
-   "d": "2027-01-01",
-   "n": "First Contact 2027: compress rave x Hall",
-   "algus": "2027-01-01T23:00:00.000",
-   "v": "Hall",
-   "ala": "Tallinn",
-   "b": [
-    "Lene Ma Rue",
-    "Sugar Rody",
-    "Meelis Vili",
-    "Laiva Maikule"
-   ],
-   "g": [
-    "Techno",
-    "House"
-   ],
-   "url": "https://ra.co/events/2609165",
-   "pilet": false
-  },
-  {
-   "d": "2027-01-01",
-   "n": "2027 – LET´S GET STARTED",
-   "algus": "2027-01-01T23:00:00.000",
-   "v": "TBA - Venus Club",
-   "ala": "Tallinn",
-   "b": [],
-   "g": [
-    "Disco",
-    "Pop"
-   ],
-   "url": "https://ra.co/events/2618360",
-   "pilet": false
-  },
   {
    "d": "2027-01-02",
    "n": "CLUB CLASSICS",
